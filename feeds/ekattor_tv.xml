@@ -1,160 +1,130 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss version="2.0">
   <channel>
     <title>একাত্তর - আরএসএস ফিড</title>
     <link>https://ekattor.tv/</link>
     <description>একাত্তর এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 07:08:55 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 30 Nov 2026 20:58:14 +0000</lastBuildDate>
     <item>
-      <title>বিশ্ব কম্পিউটার নিরাপত্তা দিবস : কতটা সুরক্ষিত আমাদের ডিজিটাল জীবন?</title>
-      <link>https://ekattor.tv/technology/98707/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC-%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%95%E0%A6%A4%E0%A6%9F%E0%A6%BE-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4</link>
-      <guid isPermaLink="true">https://ekattor.tv/technology/98707/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC-%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%95%E0%A6%A4%E0%A6%9F%E0%A6%BE-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4</guid>
-      <pubDate>Mon, 30 Nov 2026 13:06:51 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/ca4bf15baa162c67b990f46c96272fe8-6b0d1f1a9ce32.jpg?jadewits_media_id=66288" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/ca4bf15baa162c67b990f46c96272fe8-6b0d1f1a9ce32.jpg?jadewits_media_id=66288" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/ca4bf15baa162c67b990f46c96272fe8-6b0d1f1a9ce32.jpg?jadewits_media_id=66288" style="max-width:100%;height:auto;margin-bottom:10px;" alt="বিশ্ব কম্পিউটার নিরাপত্তা দিবস : কতটা সুরক্ষিত আমাদের ডিজিটাল জীবন?" /&gt;&lt;/p&gt;&lt;p&gt;ব্যক্তিগত ছবি, সামাজিক যোগাযোগমাধ্যমের অ্যাকাউন্ট, ব্যাংকিং লেনদেন কিংবা দাপ্তরিক নথি—সবকিছুই এখন ডিজিটাল মাধ্যমে সংরক্ষিত। প্রযুক্তির ওপর নির্ভরতা যত বাড়ছে, পাল্লা দিয়ে বাড়ছে তথ্য চুরি, হ্যাকিং ও সাইবার হামলার ঝুঁকি। একটি অসতর্ক ক্লিক, দুর্বল পাসওয়ার্ড কিংবা ভুয়া লিংক মুহূর্তেই বিপর্যস্ত করতে পারে &lt;/p&gt;</description>
-      <source url="https://ekattor.tv/technology/98707/%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC-%E0%A6%95%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%89%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A7%8D%E0%A6%A4%E0%A6%BE-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%95%E0%A6%A4%E0%A6%9F%E0%A6%BE-%E0%A6%B8%E0%A7%81%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%BF%E0%A6%A4">একাত্তর</source>
+      <title>● সোশ্যাল মিডিয়া</title>
+      <link>https://ekattor.tv/menu/317</link>
+      <guid isPermaLink="true">https://ekattor.tv/menu/317</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>● সোশ্যাল মিডিয়া</description>
+      <source url="https://ekattor.tv/menu/317">একাত্তর</source>
     </item>
     <item>
-      <title>গোপালগঞ্জে যৌথ বাহিনীর টহল গাড়িতে হামলা, চার গাড়ি ভাঙচুর</title>
-      <link>https://ekattor.tv/country/dhaka/98706/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF</link>
-      <guid isPermaLink="true">https://ekattor.tv/country/dhaka/98706/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF</guid>
-      <pubDate>Mon, 30 Nov 2026 12:58:28 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/a288b1c2069fb126d9b47bbf71b1c402-6b0d1e831efe8.jpg?jadewits_media_id=66287" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/a288b1c2069fb126d9b47bbf71b1c402-6b0d1e831efe8.jpg?jadewits_media_id=66287" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/a288b1c2069fb126d9b47bbf71b1c402-6b0d1e831efe8.jpg?jadewits_media_id=66287" style="max-width:100%;height:auto;margin-bottom:10px;" alt="গোপালগঞ্জে যৌথ বাহিনীর টহল গাড়িতে হামলা, চার গাড়ি ভাঙচুর" /&gt;&lt;/p&gt;&lt;p&gt;গোপালগঞ্জের কাশিয়ানী উপজেলায় যৌথ বাহিনীর টহল গাড়িতে হামলা ও ভাঙচুরের ঘটনা ঘটেছে। এতে নির্বাহী ম্যাজিস্ট্রেট, বিজিবি ও স্পেশাল রেসপন্স ব্যাটালিয়নের (এসআরবি) গাড়িসহ চারটি গাড়ি ক্ষতিগ্রস্ত হয়েছে। 						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/country/dhaka/98706/%E0%A6%97%E0%A7%8B%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AF%E0%A7%8C%E0%A6%A5-%E0%A6%AC%E0%A6%BE%E0%A6%B9%E0%A6%BF%E0%A6%A8%E0%A7%80%E0%A6%B0-%E0%A6%9F%E0%A6%B9%E0%A6%B2-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%B2%E0%A6%BE-%E0%A6%9A%E0%A6%BE%E0%A6%B0-%E0%A6%97%E0%A6%BE%E0%A7%9C%E0%A6%BF">একাত্তর</source>
+      <title>মিয়ানমারে পাচারকালে ২২ হাজার কেজি সারসহ আটক ১০</title>
+      <link>https://ekattor.tv/news/351946</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351946</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>মিয়ানমারে পাচারকালে ২২ হাজার কেজি সারসহ আটক ১০</description>
+      <source url="https://ekattor.tv/news/351946">একাত্তর</source>
     </item>
     <item>
-      <title>চাঁপাইনবাবগঞ্জে বিপুল হেরোইনসহ মাদক কারবারি গ্রেপ্তার</title>
-      <link>https://ekattor.tv/country/rajshahi/98705/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B2-%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A7%8B%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A6%B9-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%BF</link>
-      <guid isPermaLink="true">https://ekattor.tv/country/rajshahi/98705/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B2-%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A7%8B%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A6%B9-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%BF</guid>
-      <pubDate>Mon, 30 Nov 2026 12:36:00 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/f7c5a135670a22def03da89a4c931253-6b0d167ab963d.jpg?jadewits_media_id=66286" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/f7c5a135670a22def03da89a4c931253-6b0d167ab963d.jpg?jadewits_media_id=66286" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/f7c5a135670a22def03da89a4c931253-6b0d167ab963d.jpg?jadewits_media_id=66286" style="max-width:100%;height:auto;margin-bottom:10px;" alt="চাঁপাইনবাবগঞ্জে বিপুল হেরোইনসহ মাদক কারবারি গ্রেপ্তার" /&gt;&lt;/p&gt;&lt;p&gt;চাঁপাইনবাবগঞ্জে আট কেজি ৫১৫ গ্রাম হেরোইনসহ এক মাদক কারবারিকে আটক করেছে স্পেশাল রেসপন্স ব্যাটালিয়ন (এসআরবি)-৫, রাজশাহী। সংস্থাটি বলছে, উদ্ধার করা হেরোইনের বাজারমূল্য প্রায় আট কোটি ৫১ লাখ ৫০ হাজার টাকা।						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/country/rajshahi/98705/%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%AA%E0%A6%BE%E0%A6%87%E0%A6%A8%E0%A6%AC%E0%A6%BE%E0%A6%AC%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A7%81%E0%A6%B2-%E0%A6%B9%E0%A7%87%E0%A6%B0%E0%A7%8B%E0%A6%87%E0%A6%A8%E0%A6%B8%E0%A6%B9-%E0%A6%AE%E0%A6%BE%E0%A6%A6%E0%A6%95-%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A6%AC%E0%A6%BE%E0%A6%B0%E0%A6%BF">একাত্তর</source>
+      <title>জানুয়ারিতেই গাজায় ঢুকছে আন্তর্জাতিক শান্তিরক্ষী বাহিনী</title>
+      <link>https://ekattor.tv/news/351945</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351945</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>জানুয়ারিতেই গাজায় ঢুকছে আন্তর্জাতিক শান্তিরক্ষী বাহিনী</description>
+      <source url="https://ekattor.tv/news/351945">একাত্তর</source>
     </item>
     <item>
-      <title>ঢাকাসহ ৯ জেলায় ১৩০ প্লাটুন বিজিবি মোতায়েন, সর্বোচ্চ ৫৭ গোপালগঞ্জে</title>
-      <link>https://ekattor.tv/national/98704/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B8%E0%A6%B9-%E0%A7%AF-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A7%A7%E0%A7%A9%E0%A7%A6-%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%9F%E0%A7%81%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A7%8B%E0%A6%A4%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%A8</link>
-      <guid isPermaLink="true">https://ekattor.tv/national/98704/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B8%E0%A6%B9-%E0%A7%AF-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A7%A7%E0%A7%A9%E0%A7%A6-%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%9F%E0%A7%81%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A7%8B%E0%A6%A4%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%A8</guid>
-      <pubDate>Mon, 30 Nov 2026 12:21:33 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/f47183914ae6bd2a17b7684d19d7a73b-6b0d159723319.jpg?jadewits_media_id=66285" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/f47183914ae6bd2a17b7684d19d7a73b-6b0d159723319.jpg?jadewits_media_id=66285" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/f47183914ae6bd2a17b7684d19d7a73b-6b0d159723319.jpg?jadewits_media_id=66285" style="max-width:100%;height:auto;margin-bottom:10px;" alt="ঢাকাসহ ৯ জেলায় ১৩০ প্লাটুন বিজিবি মোতায়েন, সর্বোচ্চ ৫৭ গোপালগঞ্জে" /&gt;&lt;/p&gt;&lt;p&gt;আইনশৃঙ্খলা পরিস্থিতি স্বাভাবিক রাখা এবং জননিরাপত্তা নিশ্চিত করতে ঢাকাসহ দেশের নয়টি জেলায় মোট ১৩০ প্লাটুন বর্ডার গার্ড বাংলাদেশ (বিজিবি) সদস্য মোতায়েন করা হয়েছে। এর মধ্যে সবচেয়ে বেশি ৫৭ প্লাটুন বিজিবি মোতায়েন রয়েছে গোপালগঞ্জে। এছাড়া পরিস্থিতি বিবেচনায় আরও তিন প্লাটুন বিজিবি সদস্যকে প্রস্তুত রাখা হয়েছ&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/national/98704/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%B8%E0%A6%B9-%E0%A7%AF-%E0%A6%9C%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A7%A7%E0%A7%A9%E0%A7%A6-%E0%A6%AA%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%9F%E0%A7%81%E0%A6%A8-%E0%A6%AC%E0%A6%BF%E0%A6%9C%E0%A6%BF%E0%A6%AC%E0%A6%BF-%E0%A6%AE%E0%A7%8B%E0%A6%A4%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%A8">একাত্তর</source>
+      <title>ভারতে মুক্তি পাচ্ছে না পাকিস্তানি সিরিজ, বিতর্কে নেটফ্লিক্স</title>
+      <link>https://ekattor.tv/news/351944</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351944</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>ভারতে মুক্তি পাচ্ছে না পাকিস্তানি সিরিজ, বিতর্কে নেটফ্লিক্স</description>
+      <source url="https://ekattor.tv/news/351944">একাত্তর</source>
+    </item>
+    <item>
+      <title>এআই চিপের ব্যবহার নজরদারিতে নতুন প্রযুক্তি আনছে এনভিডিয়া</title>
+      <link>https://ekattor.tv/news/351943</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351943</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>এআই চিপের ব্যবহার নজরদারিতে নতুন প্রযুক্তি আনছে এনভিডিয়া</description>
+      <source url="https://ekattor.tv/news/351943">একাত্তর</source>
+    </item>
+    <item>
+      <title>এক বছরের জন্য বিচারিক ক্ষমতা দেয়া হলো নির্বাহী ম্যাজিস্ট্রেটদের</title>
+      <link>https://ekattor.tv/news/351941</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351941</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>এক বছরের জন্য বিচারিক ক্ষমতা দেয়া হলো নির্বাহী ম্যাজিস্ট্রেটদের</description>
+      <source url="https://ekattor.tv/news/351941">একাত্তর</source>
+    </item>
+    <item>
+      <title>তৃতীয় কর্মসংস্থান বিপ্লবের দিকে এগিয়ে যেতে চায় সরকার: ড. তিতুমীর</title>
+      <link>https://ekattor.tv/news/351939</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351939</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>তৃতীয় কর্মসংস্থান বিপ্লবের দিকে এগিয়ে যেতে চায় সরকার: ড. তিতুমীর</description>
+      <source url="https://ekattor.tv/news/351939">একাত্তর</source>
+    </item>
+    <item>
+      <title>ভারতের মধ্যপ্রদেশে বাস-ট্রাকের সংঘর্ষে নিহত অন্তত ২৬</title>
+      <link>https://ekattor.tv/news/351934</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351934</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>ভারতের মধ্যপ্রদেশে বাস-ট্রাকের সংঘর্ষে নিহত অন্তত ২৬</description>
+      <source url="https://ekattor.tv/news/351934">একাত্তর</source>
+    </item>
+    <item>
+      <title>দেশীয় প্রযুক্তির বাণিজ্যিকীকরণে উদ্যোগ নেওয়ার নির্দেশ প্রধানমন্ত্রীর</title>
+      <link>https://ekattor.tv/news/351919</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351919</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>দেশীয় প্রযুক্তির বাণিজ্যিকীকরণে উদ্যোগ নেওয়ার নির্দেশ প্রধানমন্ত্রীর</description>
+      <source url="https://ekattor.tv/news/351919">একাত্তর</source>
+    </item>
+    <item>
+      <title>কপ-৩১ সম্মেলন থেকে কী পেলো বাংলাদেশ, জানালেন পরিবেশমন্ত্রী</title>
+      <link>https://ekattor.tv/news/351921</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351921</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>কপ-৩১ সম্মেলন থেকে কী পেলো বাংলাদেশ, জানালেন পরিবেশমন্ত্রী</description>
+      <source url="https://ekattor.tv/news/351921">একাত্তর</source>
+    </item>
+    <item>
+      <title>মালয়েশিয়ার প্রধানমন্ত্রীর সফর স্থগিত নিয়ে যা বললেন শামা ওবায়েদ</title>
+      <link>https://ekattor.tv/news/351929</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351929</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>মালয়েশিয়ার প্রধানমন্ত্রীর সফর স্থগিত নিয়ে যা বললেন শামা ওবায়েদ</description>
+      <source url="https://ekattor.tv/news/351929">একাত্তর</source>
+    </item>
+    <item>
+      <title>ভারতের সহযোগিতায় শেখ হাসিনার ফেরা সম্ভব নয়: রিজভী</title>
+      <link>https://ekattor.tv/news/351914</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351914</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>ভারতের সহযোগিতায় শেখ হাসিনার ফেরা সম্ভব নয়: রিজভী</description>
+      <source url="https://ekattor.tv/news/351914">একাত্তর</source>
+    </item>
+    <item>
+      <title>গোপালগঞ্জ নিয়ে মাথা ঘামাতে চাই না, জবাব এক ডিসেম্বর: মির্জা আব্বাস</title>
+      <link>https://ekattor.tv/news/351924</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351924</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>গোপালগঞ্জ নিয়ে মাথা ঘামাতে চাই না, জবাব এক ডিসেম্বর: মির্জা আব্বাস</description>
+      <source url="https://ekattor.tv/news/351924">একাত্তর</source>
     </item>
     <item>
       <title>পাকিস্তান সফর নিয়ে যা বললেন স্পিকার হাফিজ উদ্দিন আহমদ</title>
-      <link>https://ekattor.tv/national/98703/%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-%E0%A6%B8%E0%A6%AB%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%9C-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8</link>
-      <guid isPermaLink="true">https://ekattor.tv/national/98703/%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-%E0%A6%B8%E0%A6%AB%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%9C-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8</guid>
-      <pubDate>Mon, 30 Nov 2026 12:15:06 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/bad496a133ce73e14b9d8ffba46baa4c-6b0d146518ee0.jpg?jadewits_media_id=66284" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/bad496a133ce73e14b9d8ffba46baa4c-6b0d146518ee0.jpg?jadewits_media_id=66284" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/bad496a133ce73e14b9d8ffba46baa4c-6b0d146518ee0.jpg?jadewits_media_id=66284" style="max-width:100%;height:auto;margin-bottom:10px;" alt="পাকিস্তান সফর নিয়ে যা বললেন স্পিকার হাফিজ উদ্দিন আহমদ" /&gt;&lt;/p&gt;&lt;p&gt;পাকিস্তানের স্পিকারের আমন্ত্রণে সফর করাটি ছিলো একটি সৌজন্য সফর এবং এর মূল উদ্দেশ্য ছিলো দুই দেশের আইনপ্রণেতাদের মধ্যে সম্পর্ক বৃদ্ধি করা—এমন মন্তব্য করেছেন স্পিকার হাফিজ উদ্দিন আহমদ বীর বিক্রম। একই সঙ্গে ভারতকে নিয়ে দেওয়া নিজের আগের বক্তব্যের পক্ষে অবস্থান নিয়ে নতুন করে নানা যুক্তি ও অভিযোগ তুলে ধরে&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/national/98703/%E0%A6%AA%E0%A6%BE%E0%A6%95%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A8-%E0%A6%B8%E0%A6%AB%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%AF%E0%A6%BE-%E0%A6%AC%E0%A6%B2%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%B9%E0%A6%BE%E0%A6%AB%E0%A6%BF%E0%A6%9C-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%A6%E0%A6%BF%E0%A6%A8">একাত্তর</source>
+      <link>https://ekattor.tv/news/351910</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351910</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>পাকিস্তান সফর নিয়ে যা বললেন স্পিকার হাফিজ উদ্দিন আহমদ</description>
+      <source url="https://ekattor.tv/news/351910">একাত্তর</source>
     </item>
     <item>
-      <title>ভোটের আস্থা ফেরাতে ইসি অনেকাংশেই সফল: সিইসি</title>
-      <link>https://ekattor.tv/national/98702/%E0%A6%AD%E0%A7%8B%E0%A6%9F%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%87%E0%A6%B8%E0%A6%BF-%E0%A6%85%E0%A6%A8%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%AB%E0%A6%B2-%E0%A6%B8%E0%A6%BF%E0%A6%87%E0%A6%B8%E0%A6%BF</link>
-      <guid isPermaLink="true">https://ekattor.tv/national/98702/%E0%A6%AD%E0%A7%8B%E0%A6%9F%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%87%E0%A6%B8%E0%A6%BF-%E0%A6%85%E0%A6%A8%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%AB%E0%A6%B2-%E0%A6%B8%E0%A6%BF%E0%A6%87%E0%A6%B8%E0%A6%BF</guid>
-      <pubDate>Mon, 30 Nov 2026 11:37:04 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/34c939ed19403b51b64eb70aafeb9812-6b0d0b283a202.jpg?jadewits_media_id=66283" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/34c939ed19403b51b64eb70aafeb9812-6b0d0b283a202.jpg?jadewits_media_id=66283" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/30/34c939ed19403b51b64eb70aafeb9812-6b0d0b283a202.jpg?jadewits_media_id=66283" style="max-width:100%;height:auto;margin-bottom:10px;" alt="ভোটের আস্থা ফেরাতে ইসি অনেকাংশেই সফল: সিইসি" /&gt;&lt;/p&gt;&lt;p&gt;স্থানীয় সরকার নির্বাচন অনুষ্ঠানের বিষয়ে বিভিন্ন মহলের দাবি ও আইনের প্রতি দায়বদ্ধতা থেকে ইউনিয়ন পরিষদ (ইউপি) নির্বাচন দিয়ে স্থানীয় নির্বাচন শুরু করতে যাচ্ছে নির্বাচন কমিশন (ইসি)। আসন্ন এই নির্বাচন সুষ্ঠু ও সুন্দরভাবে সম্পন্ন করতে রাজনৈতিক দলগুলোর সহযোগিতা চেয়েছেন প্রধান নির্বাচন কমিশনার (সিইসি)।		&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/national/98702/%E0%A6%AD%E0%A7%8B%E0%A6%9F%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE-%E0%A6%AB%E0%A7%87%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A7%87-%E0%A6%87%E0%A6%B8%E0%A6%BF-%E0%A6%85%E0%A6%A8%E0%A7%87%E0%A6%95%E0%A6%BE%E0%A6%82%E0%A6%B6%E0%A7%87%E0%A6%87-%E0%A6%B8%E0%A6%AB%E0%A6%B2-%E0%A6%B8%E0%A6%BF%E0%A6%87%E0%A6%B8%E0%A6%BF">একাত্তর</source>
-    </item>
-    <item>
-      <title>বরগুনায় স্বর্ণ ও চাল ব্যবসায়ীর বাসায় ডাকাতির হুমকি দিয়ে চিরকুট</title>
-      <link>https://ekattor.tv/country/barishal/98701/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%93-%E0%A6%9A%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B0</link>
-      <guid isPermaLink="true">https://ekattor.tv/country/barishal/98701/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%93-%E0%A6%9A%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B0</guid>
-      <pubDate>Sun, 29 Nov 2026 20:27:34 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/6c13e6cfc423e067e45834d492289359-6b0c36493ddd4.jpg?jadewits_media_id=66282" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/6c13e6cfc423e067e45834d492289359-6b0c36493ddd4.jpg?jadewits_media_id=66282" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/6c13e6cfc423e067e45834d492289359-6b0c36493ddd4.jpg?jadewits_media_id=66282" style="max-width:100%;height:auto;margin-bottom:10px;" alt="বরগুনায় স্বর্ণ ও চাল ব্যবসায়ীর বাসায় ডাকাতির হুমকি দিয়ে চিরকুট" /&gt;&lt;/p&gt;&lt;p&gt;বরগুনা পৌর শহরের গার্লস স্কুল সড়কে তিন ব্যবসায়ীর বাসার সামনে ডাকাতির হুমকি দিয়ে চিরকুট রেখে যাওয়ার ঘটনা ঘটেছে। চিরকুটে লেখা ছিল, ‘আজকে রাতে এখানে ডাকাতি করা হবে, রেডি থাকবেন।’ চিরকুটের শেষে কার্টুন আকৃতির একটি ছবিও আঁকা ছিলো।						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/country/barishal/98701/%E0%A6%AC%E0%A6%B0%E0%A6%97%E0%A7%81%E0%A6%A8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A3-%E0%A6%93-%E0%A6%9A%E0%A6%BE%E0%A6%B2-%E0%A6%AC%E0%A7%8D%E0%A6%AF%E0%A6%AC%E0%A6%B8%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%80%E0%A6%B0-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%A1%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B0">একাত্তর</source>
-    </item>
-    <item>
-      <title>রাশিয়ায় জিওগ্রাফি অলিম্পিয়াডে বিশ্বে দ্বিতীয় বাংলাদেশ, সঙ্গে ছিলো মিনিস্টার-মাইওয়ান</title>
-      <link>https://ekattor.tv/others/98700/%E0%A6%B0%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A6%BF%E0%A6%93%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BF-%E0%A6%85%E0%A6%B2%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A1%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC</link>
-      <guid isPermaLink="true">https://ekattor.tv/others/98700/%E0%A6%B0%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A6%BF%E0%A6%93%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BF-%E0%A6%85%E0%A6%B2%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A1%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC</guid>
-      <pubDate>Sun, 29 Nov 2026 19:44:01 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/25a04be9549230a92f76423b8513b359-6b0c2c1889ce8.jpg?jadewits_media_id=66281" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/25a04be9549230a92f76423b8513b359-6b0c2c1889ce8.jpg?jadewits_media_id=66281" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/25a04be9549230a92f76423b8513b359-6b0c2c1889ce8.jpg?jadewits_media_id=66281" style="max-width:100%;height:auto;margin-bottom:10px;" alt="রাশিয়ায় জিওগ্রাফি অলিম্পিয়াডে বিশ্বে দ্বিতীয় বাংলাদেশ, সঙ্গে ছিলো মিনিস্টার-মাইওয়ান" /&gt;&lt;/p&gt;&lt;p&gt;রাশিয়ার সোচিতে অনুষ্ঠিত মাল্টিন্যাশনাল ইয়ুথ জিওগ্রাফি অলিম্পিয়াডে (এমওয়াই-জিইও ২০২৬) অসাধারণ সাফল্য অর্জন করেছে বাংলাদেশ। আন্তর্জাতিক এই প্রতিযোগিতায় দলীয়ভাবে বিশ্বে দ্বিতীয় স্থান অর্জনের পাশাপাশি ব্যক্তিগত পর্যায়ে পাঁচটি পদক জিতেছেন বাংলাদেশের তরুণ প্রতিযোগীরা।						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/others/98700/%E0%A6%B0%E0%A6%BE%E0%A6%B6%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%AF%E0%A6%BC-%E0%A6%9C%E0%A6%BF%E0%A6%93%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AB%E0%A6%BF-%E0%A6%85%E0%A6%B2%E0%A6%BF%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%BE%E0%A6%A1%E0%A7%87-%E0%A6%AC%E0%A6%BF%E0%A6%B6%E0%A7%8D%E0%A6%AC%E0%A7%87-%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A6%BF%E0%A6%A4%E0%A7%80%E0%A6%AF%E0%A6%BC">একাত্তর</source>
-    </item>
-    <item>
-      <title>মার্কেট-দোকান খোলা রাখার নতুন সময়সূচি নির্ধারণ</title>
-      <link>https://ekattor.tv/business/trade-business/98699/%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%96%E0%A7%8B%E0%A6%B2%E0%A6%BE-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%AE%E0%A7%9F%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3</link>
-      <guid isPermaLink="true">https://ekattor.tv/business/trade-business/98699/%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%96%E0%A7%8B%E0%A6%B2%E0%A6%BE-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%AE%E0%A7%9F%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3</guid>
-      <pubDate>Sun, 29 Nov 2026 19:11:27 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/57e93c3ce1ddf82b089e284a3ab13823-6b0c24769835e.jpg?jadewits_media_id=66280" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/57e93c3ce1ddf82b089e284a3ab13823-6b0c24769835e.jpg?jadewits_media_id=66280" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/57e93c3ce1ddf82b089e284a3ab13823-6b0c24769835e.jpg?jadewits_media_id=66280" style="max-width:100%;height:auto;margin-bottom:10px;" alt="মার্কেট-দোকান খোলা রাখার নতুন সময়সূচি নির্ধারণ" /&gt;&lt;/p&gt;&lt;p&gt;সপ্তাহে তিন দিন রাত ১০টা এবং বাকি তিন দিন রাত আটটা পর্যন্ত মার্কেট, বিপণি বিতান ও দোকানপাট খোলা রাখা যাবে। এছাড়া মার্কেটে সোলার প্যানেল স্থাপনে পাঁচ শতাংশ সুদে পাঁচ থেকে সাত বছর মেয়াদে ঋণ দেবে সরকার।						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/business/trade-business/98699/%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A7%8D%E0%A6%95%E0%A7%87%E0%A6%9F-%E0%A6%A6%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%A8-%E0%A6%96%E0%A7%8B%E0%A6%B2%E0%A6%BE-%E0%A6%B0%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%B8%E0%A6%AE%E0%A7%9F%E0%A6%B8%E0%A7%82%E0%A6%9A%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A7%E0%A6%BE%E0%A6%B0%E0%A6%A3">একাত্তর</source>
-    </item>
-    <item>
-      <title>৪৬তম বিসিএসে নিয়োগ পেলেন ১৪১৬ জন</title>
-      <link>https://ekattor.tv/national/98698/%E0%A7%AA%E0%A7%AC%E0%A6%A4%E0%A6%AE-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97-%E0%A6%AA%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%A7%E0%A7%AA%E0%A7%A7%E0%A7%AC-%E0%A6%9C%E0%A6%A8</link>
-      <guid isPermaLink="true">https://ekattor.tv/national/98698/%E0%A7%AA%E0%A7%AC%E0%A6%A4%E0%A6%AE-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97-%E0%A6%AA%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%A7%E0%A7%AA%E0%A7%A7%E0%A7%AC-%E0%A6%9C%E0%A6%A8</guid>
-      <pubDate>Sun, 29 Nov 2026 18:49:26 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2025/12/15/2c4e1a78b51877cf843c8eaabfc43637-6940149f7d57f.jpg?jadewits_media_id=45326" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2025/12/15/2c4e1a78b51877cf843c8eaabfc43637-6940149f7d57f.jpg?jadewits_media_id=45326" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2025/12/15/2c4e1a78b51877cf843c8eaabfc43637-6940149f7d57f.jpg?jadewits_media_id=45326" style="max-width:100%;height:auto;margin-bottom:10px;" alt="৪৬তম বিসিএসে নিয়োগ পেলেন ১৪১৬ জন" /&gt;&lt;/p&gt;&lt;p&gt;৪৬তম বিসিএসের চূড়ান্ত ফলাফলের ভিত্তিতে বিভিন্ন ক্যাডারে এক হাজার ৪১৬ জন প্রার্থীকে নিয়োগ দিয়ে গেজেট প্রকাশ করেছে জনপ্রশাসন মন্ত্রণালয়। নিয়োগপ্রাপ্তদের আগামী ২১ ডিসেম্বরের মধ্যে সংশ্লিষ্ট মন্ত্রণালয় বা বিভাগ নির্ধারিত কার্যালয়ে যোগ দিতে বলা হয়েছে।						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/national/98698/%E0%A7%AA%E0%A7%AC%E0%A6%A4%E0%A6%AE-%E0%A6%AC%E0%A6%BF%E0%A6%B8%E0%A6%BF%E0%A6%8F%E0%A6%B8%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%8B%E0%A6%97-%E0%A6%AA%E0%A7%87%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%A7%E0%A7%AA%E0%A7%A7%E0%A7%AC-%E0%A6%9C%E0%A6%A8">একাত্তর</source>
-    </item>
-    <item>
-      <title>তরুণ উদ্যোক্তাদের মিলনমেলায় পরিণত হয়েছিল এসএমই ফেয়ার</title>
-      <link>https://ekattor.tv/business/98697/%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A3%E0%A6%A4-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AE%E0%A6%87</link>
-      <guid isPermaLink="true">https://ekattor.tv/business/98697/%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A3%E0%A6%A4-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AE%E0%A6%87</guid>
-      <pubDate>Sun, 29 Nov 2026 18:36:04 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/8d26ba356712552f8deee839e7f85811-6b0c1bc2f2fd1.jpg?jadewits_media_id=66279" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/8d26ba356712552f8deee839e7f85811-6b0c1bc2f2fd1.jpg?jadewits_media_id=66279" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/8d26ba356712552f8deee839e7f85811-6b0c1bc2f2fd1.jpg?jadewits_media_id=66279" style="max-width:100%;height:auto;margin-bottom:10px;" alt="তরুণ উদ্যোক্তাদের মিলনমেলায় পরিণত হয়েছিল এসএমই ফেয়ার" /&gt;&lt;/p&gt;&lt;p&gt;সফল উদ্যোক্তাদের মিলনমেলায় পরিণত হয়েছিলো এবারের এসএমই ফেয়ার। মাত্র পাঁচশো কিংবা ৩ হাজার টাকার স্বল্প পুঁজিতে তাদের কেউ কেউ গড়ে তুলেছেন সম্ভাবনার নতুন দিগন্ত। সেসব পণ্য দেশের গণ্ডি পেরিয়ে রপ্তানি হচ্ছে বিদেশে।						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/business/98697/%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%89%E0%A6%A6%E0%A7%8D%E0%A6%AF%E0%A7%8B%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%BF%E0%A6%B2%E0%A6%A8%E0%A6%AE%E0%A7%87%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%A3%E0%A6%A4-%E0%A6%B9%E0%A7%9F%E0%A7%87%E0%A6%9B%E0%A6%BF%E0%A6%B2-%E0%A6%8F%E0%A6%B8%E0%A6%8F%E0%A6%AE%E0%A6%87">একাত্তর</source>
-    </item>
-    <item>
-      <title>বাকেরগঞ্জে বাস-বাইক মুখোমুখি সংঘর্ষে দুই শ্রমিক নিহত</title>
-      <link>https://ekattor.tv/country/barishal/98696/%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8-%E0%A6%AC%E0%A6%BE%E0%A6%87-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95</link>
-      <guid isPermaLink="true">https://ekattor.tv/country/barishal/98696/%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8-%E0%A6%AC%E0%A6%BE%E0%A6%87-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95</guid>
-      <pubDate>Sun, 29 Nov 2026 18:11:18 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/c1d7077f17fcfb78f30efa74a5d83d93-6b0c1578e8c05.jpg?jadewits_media_id=66278" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/c1d7077f17fcfb78f30efa74a5d83d93-6b0c1578e8c05.jpg?jadewits_media_id=66278" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/c1d7077f17fcfb78f30efa74a5d83d93-6b0c1578e8c05.jpg?jadewits_media_id=66278" style="max-width:100%;height:auto;margin-bottom:10px;" alt="বাকেরগঞ্জে বাস-বাইক মুখোমুখি সংঘর্ষে দুই শ্রমিক নিহত" /&gt;&lt;/p&gt;&lt;p&gt;বরিশালের বাকেরগঞ্জে যাত্রীবাহী বাসের সঙ্গে মোটরসাইকেলের মুখোমুখি সংঘর্ষে দুই যুবক নিহত হয়েছেন। তারা দুইজনই পেশায় শ্রমিক ছিলেন।						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/country/barishal/98696/%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%87%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C%E0%A7%87-%E0%A6%AC%E0%A6%BE%E0%A6%B8-%E0%A6%AC%E0%A6%BE%E0%A6%87-%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A7%8B%E0%A6%AE%E0%A7%81%E0%A6%96%E0%A6%BF-%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A6%B0%E0%A7%8D%E0%A6%B7%E0%A7%87-%E0%A6%A6%E0%A7%81%E0%A6%87-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%AE%E0%A6%BF%E0%A6%95">একাত্তর</source>
-    </item>
-    <item>
-      <title>শান্তিপূর্ণভাবে পরিস্থিতি সামাল দেওয়ার চেষ্টাকে শেখ হাসিনা দুর্বলতা ভাবছেন: রিজভী</title>
-      <link>https://ekattor.tv/politics/98695/%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A7%87</link>
-      <guid isPermaLink="true">https://ekattor.tv/politics/98695/%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A7%87</guid>
-      <pubDate>Sun, 29 Nov 2026 17:49:50 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/fcd15db19e673cec3c491df5bde3d03a-6b0c1155685fe.jpg?jadewits_media_id=66277" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/fcd15db19e673cec3c491df5bde3d03a-6b0c1155685fe.jpg?jadewits_media_id=66277" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/fcd15db19e673cec3c491df5bde3d03a-6b0c1155685fe.jpg?jadewits_media_id=66277" style="max-width:100%;height:auto;margin-bottom:10px;" alt="শান্তিপূর্ণভাবে পরিস্থিতি সামাল দেওয়ার চেষ্টাকে শেখ হাসিনা দুর্বলতা ভাবছেন: রিজভী" /&gt;&lt;/p&gt;&lt;p&gt;পদ্মা সেতুর ওপারে সৃষ্ট অরাজকতা আইনশৃঙ্খলা রক্ষাকারী বাহিনী শান্তিপূর্ণভাবে সামাল দেওয়ার চেষ্টা করছে, তবে শেখ হাসিনা এটিকে দুর্বলতা মনে করছেন বলে মন্তব্য করেছেন বিএনপির ভারপ্রাপ্ত মহাসচিব রুহুল কবির রিজভী।						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/politics/98695/%E0%A6%B6%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A6%BF%E0%A6%AA%E0%A7%82%E0%A6%B0%E0%A7%8D%E0%A6%A3%E0%A6%AD%E0%A6%BE%E0%A6%AC%E0%A7%87-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B2-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A6%B0-%E0%A6%9A%E0%A7%87%E0%A6%B7%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%95%E0%A7%87">একাত্তর</source>
-    </item>
-    <item>
-      <title>‘জমি দখল’ ও ‘চাঁদা না দেওয়ায়’ গেটে তালা, ১২ ঘণ্টা পর উদ্ধার দুই পরিবার</title>
-      <link>https://ekattor.tv/country/chittagong/98694/%E2%80%98%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A6%E0%A6%96%E0%A6%B2%E2%80%99-%E0%A6%93-%E2%80%98%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F%E2%80%99-%E0%A6%97%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BE-%E0%A7%A7%E0%A7%A8-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE</link>
-      <guid isPermaLink="true">https://ekattor.tv/country/chittagong/98694/%E2%80%98%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A6%E0%A6%96%E0%A6%B2%E2%80%99-%E0%A6%93-%E2%80%98%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F%E2%80%99-%E0%A6%97%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BE-%E0%A7%A7%E0%A7%A8-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE</guid>
-      <pubDate>Sun, 29 Nov 2026 17:48:41 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/059c7e87b089f8886aa9b774c02686c2-6b0c0dd17d726.jpg?jadewits_media_id=66274" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/059c7e87b089f8886aa9b774c02686c2-6b0c0dd17d726.jpg?jadewits_media_id=66274" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/059c7e87b089f8886aa9b774c02686c2-6b0c0dd17d726.jpg?jadewits_media_id=66274" style="max-width:100%;height:auto;margin-bottom:10px;" alt="‘জমি দখল’ ও ‘চাঁদা না দেওয়ায়’ গেটে তালা, ১২ ঘণ্টা পর উদ্ধার দুই পরিবার" /&gt;&lt;/p&gt;&lt;p&gt;লক্ষ্মীপুরে বাড়ির প্রধান ফটকে তালা লাগিয়ে ও প্রবেশপথে বালুর বস্তা ফেলে দুটি পরিবারকে অবরুদ্ধ করে রাখার ১২ ঘণ্টা পর ১৩ জনকে উদ্ধার করেছে পুলিশ। উদ্ধার হওয়া ব্যক্তিদের মধ্যে ৯ জন নারী, তিনটি শিশু ও একজন বৃদ্ধ রয়েছেন।						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/country/chittagong/98694/%E2%80%98%E0%A6%9C%E0%A6%AE%E0%A6%BF-%E0%A6%A6%E0%A6%96%E0%A6%B2%E2%80%99-%E0%A6%93-%E2%80%98%E0%A6%9A%E0%A6%BE%E0%A6%81%E0%A6%A6%E0%A6%BE-%E0%A6%A8%E0%A6%BE-%E0%A6%A6%E0%A7%87%E0%A6%93%E0%A7%9F%E0%A6%BE%E0%A7%9F%E2%80%99-%E0%A6%97%E0%A7%87%E0%A6%9F%E0%A7%87-%E0%A6%A4%E0%A6%BE%E0%A6%B2%E0%A6%BE-%E0%A7%A7%E0%A7%A8-%E0%A6%98%E0%A6%A3%E0%A7%8D%E0%A6%9F%E0%A6%BE">একাত্তর</source>
-    </item>
-    <item>
-      <title>আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে, সেনা মোতায়েনের পরিকল্পনা নেই: স্বরাষ্ট্রমন্ত্রী</title>
-      <link>https://ekattor.tv/national/98693/%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE-%E0%A6%AE%E0%A7%8B%E0%A6%A4%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%87%E0%A6%B0</link>
-      <guid isPermaLink="true">https://ekattor.tv/national/98693/%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE-%E0%A6%AE%E0%A7%8B%E0%A6%A4%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%87%E0%A6%B0</guid>
-      <pubDate>Sun, 29 Nov 2026 17:18:15 +0600</pubDate>
-      <enclosure url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/1d915e04b5be15d3a359e8b792ddccaf-6b0c098ba4174.jpg?jadewits_media_id=66273" length="0" type="image/jpeg" />
-      <media:content url="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/1d915e04b5be15d3a359e8b792ddccaf-6b0c098ba4174.jpg?jadewits_media_id=66273" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://cdn.ekattorbd.com/contents/cache/images/300x300x1/uploads/media/2026/11/29/1d915e04b5be15d3a359e8b792ddccaf-6b0c098ba4174.jpg?jadewits_media_id=66273" style="max-width:100%;height:auto;margin-bottom:10px;" alt="আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে, সেনা মোতায়েনের পরিকল্পনা নেই: স্বরাষ্ট্রমন্ত্রী" /&gt;&lt;/p&gt;&lt;p&gt;কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ডাকা ৪৮ ঘণ্টার কথিত লকডাউনকে কেন্দ্র করে দেশের সার্বিক আইনশৃঙ্খলা পরিস্থিতি নিয়ন্ত্রণে রয়েছে বলে জানিয়েছেন স্বরাষ্ট্রমন্ত্রী সালাহউদ্দিন আহমদ। পরিস্থিতি মোকাবিলায় এখনই সেনাবাহিনী মোতায়েনের কোনো পরিকল্পনা সরকারের নেই বলেও জানিয়েছেন তিনি।						বিস্তারিত&lt;/p&gt;</description>
-      <source url="https://ekattor.tv/national/98693/%E0%A6%86%E0%A6%87%E0%A6%A8%E0%A6%B6%E0%A7%83%E0%A6%99%E0%A7%8D%E0%A6%96%E0%A6%B2%E0%A6%BE-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%A4%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A6%A3%E0%A7%87-%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A6%BE-%E0%A6%AE%E0%A7%8B%E0%A6%A4%E0%A6%BE%E0%A6%AF%E0%A6%BC%E0%A7%87%E0%A6%A8%E0%A7%87%E0%A6%B0">একাত্তর</source>
+      <title>ঢাকাসহ ৯ জেলায় ১৩০ প্লাটুন বিজিবি মোতায়েন, সর্বোচ্চ ৫৭ গোপালগঞ্জে</title>
+      <link>https://ekattor.tv/news/351909</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351909</guid>
+      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <description>ঢাকাসহ ৯ জেলায় ১৩০ প্লাটুন বিজিবি মোতায়েন, সর্বোচ্চ ৫৭ গোপালগঞ্জে</description>
+      <source url="https://ekattor.tv/news/351909">একাত্তর</source>
     </item>
   </channel>
 </rss>
