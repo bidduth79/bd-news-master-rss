@@ -1,130 +1,138 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>একাত্তর - আরএসএস ফিড</title>
     <link>https://ekattor.tv/</link>
     <description>একাত্তর এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 30 Nov 2026 20:58:14 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 01 Dec 2026 09:51:26 +0000</lastBuildDate>
     <item>
       <title>● সোশ্যাল মিডিয়া</title>
       <link>https://ekattor.tv/menu/317</link>
       <guid isPermaLink="true">https://ekattor.tv/menu/317</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
       <description>● সোশ্যাল মিডিয়া</description>
       <source url="https://ekattor.tv/menu/317">একাত্তর</source>
+    </item>
+    <item>
+      <title>সাবেক উপদেষ্টা মাহফুজের গ্রামের বাড়িতে আগুন, সিসিটিভিতে যা দেখা গেলো</title>
+      <link>https://ekattor.tv/news/351959</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351959</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <description>সাবেক উপদেষ্টা মাহফুজের গ্রামের বাড়িতে আগুন, সিসিটিভিতে যা দেখা গেলো</description>
+      <source url="https://ekattor.tv/news/351959">একাত্তর</source>
+    </item>
+    <item>
+      <title>শেখ হাসিনাকে গ্রেপ্তার করে ‘সারা বিশ্বে ভাইরাল’ হতে চান ওসি</title>
+      <link>https://ekattor.tv/news/351955</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351955</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <description>শেখ হাসিনাকে গ্রেপ্তার করে ‘সারা বিশ্বে ভাইরাল’ হতে চান ওসি</description>
+      <source url="https://ekattor.tv/news/351955">একাত্তর</source>
+    </item>
+    <item>
+      <title>আসেনি বিএনপি ও জামায়াত, স্থানীয় নির্বাচনে শঙ্কায় দলগুলো</title>
+      <link>https://ekattor.tv/news/351953</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351953</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <description>আসেনি বিএনপি ও জামায়াত, স্থানীয় নির্বাচনে শঙ্কায় দলগুলো</description>
+      <source url="https://ekattor.tv/news/351953">একাত্তর</source>
+    </item>
+    <item>
+      <title>দেশের সঙ্কটকে হালকা করে দেখার সুযোগ নেই: রাষ্ট্রপতি</title>
+      <link>https://ekattor.tv/news/351952</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351952</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <description>দেশের সঙ্কটকে হালকা করে দেখার সুযোগ নেই: রাষ্ট্রপতি</description>
+      <source url="https://ekattor.tv/news/351952">একাত্তর</source>
+    </item>
+    <item>
+      <title>ভোটে সেনাবাহিনী-বিজিবি মোতায়েনের কথা বিদেশিদের বলতে লজ্জা লাগে: সিইসি</title>
+      <link>https://ekattor.tv/news/351948</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351948</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <description>ভোটে সেনাবাহিনী-বিজিবি মোতায়েনের কথা বিদেশিদের বলতে লজ্জা লাগে: সিইসি</description>
+      <source url="https://ekattor.tv/news/351948">একাত্তর</source>
+    </item>
+    <item>
+      <title>ব্রাহ্মণবাড়িয়ায় প্রশিক্ষণের প্রাইভেটকারে বালুর ট্রাকের চাপা, নিহত চার</title>
+      <link>https://ekattor.tv/news/351947</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351947</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <description>ব্রাহ্মণবাড়িয়ায় প্রশিক্ষণের প্রাইভেটকারে বালুর ট্রাকের চাপা, নিহত চার</description>
+      <source url="https://ekattor.tv/news/351947">একাত্তর</source>
     </item>
     <item>
       <title>মিয়ানমারে পাচারকালে ২২ হাজার কেজি সারসহ আটক ১০</title>
       <link>https://ekattor.tv/news/351946</link>
       <guid isPermaLink="true">https://ekattor.tv/news/351946</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
       <description>মিয়ানমারে পাচারকালে ২২ হাজার কেজি সারসহ আটক ১০</description>
       <source url="https://ekattor.tv/news/351946">একাত্তর</source>
     </item>
     <item>
-      <title>জানুয়ারিতেই গাজায় ঢুকছে আন্তর্জাতিক শান্তিরক্ষী বাহিনী</title>
-      <link>https://ekattor.tv/news/351945</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351945</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>জানুয়ারিতেই গাজায় ঢুকছে আন্তর্জাতিক শান্তিরক্ষী বাহিনী</description>
-      <source url="https://ekattor.tv/news/351945">একাত্তর</source>
+      <title>‘অবসরপ্রাপ্ত প্রধান শিক্ষক-অধ্যক্ষদের শিক্ষাপ্রতিষ্ঠানের সভাপতি করুন’</title>
+      <link>https://ekattor.tv/news/351949</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351949</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <description>‘অবসরপ্রাপ্ত প্রধান শিক্ষক-অধ্যক্ষদের শিক্ষাপ্রতিষ্ঠানের সভাপতি করুন’</description>
+      <source url="https://ekattor.tv/news/351949">একাত্তর</source>
     </item>
     <item>
-      <title>ভারতে মুক্তি পাচ্ছে না পাকিস্তানি সিরিজ, বিতর্কে নেটফ্লিক্স</title>
-      <link>https://ekattor.tv/news/351944</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351944</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>ভারতে মুক্তি পাচ্ছে না পাকিস্তানি সিরিজ, বিতর্কে নেটফ্লিক্স</description>
-      <source url="https://ekattor.tv/news/351944">একাত্তর</source>
-    </item>
-    <item>
-      <title>এআই চিপের ব্যবহার নজরদারিতে নতুন প্রযুক্তি আনছে এনভিডিয়া</title>
-      <link>https://ekattor.tv/news/351943</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351943</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>এআই চিপের ব্যবহার নজরদারিতে নতুন প্রযুক্তি আনছে এনভিডিয়া</description>
-      <source url="https://ekattor.tv/news/351943">একাত্তর</source>
+      <title>শেখ হাসিনাকে ট্রাভেল ডকুমেন্ট দেবে না সরকার: তথ্য উপদেষ্টা</title>
+      <link>https://ekattor.tv/news/351951</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351951</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <description>শেখ হাসিনাকে ট্রাভেল ডকুমেন্ট দেবে না সরকার: তথ্য উপদেষ্টা</description>
+      <source url="https://ekattor.tv/news/351951">একাত্তর</source>
     </item>
     <item>
       <title>এক বছরের জন্য বিচারিক ক্ষমতা দেয়া হলো নির্বাহী ম্যাজিস্ট্রেটদের</title>
       <link>https://ekattor.tv/news/351941</link>
       <guid isPermaLink="true">https://ekattor.tv/news/351941</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
       <description>এক বছরের জন্য বিচারিক ক্ষমতা দেয়া হলো নির্বাহী ম্যাজিস্ট্রেটদের</description>
       <source url="https://ekattor.tv/news/351941">একাত্তর</source>
     </item>
     <item>
-      <title>তৃতীয় কর্মসংস্থান বিপ্লবের দিকে এগিয়ে যেতে চায় সরকার: ড. তিতুমীর</title>
-      <link>https://ekattor.tv/news/351939</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351939</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>তৃতীয় কর্মসংস্থান বিপ্লবের দিকে এগিয়ে যেতে চায় সরকার: ড. তিতুমীর</description>
-      <source url="https://ekattor.tv/news/351939">একাত্তর</source>
+      <title>নীরব সংক্রমণ ও তরুনদের ঘিরে নতুন শঙ্কা</title>
+      <link>https://ekattor.tv/news/351961</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351961</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <enclosure url="https://ekattor.tv/2026/12/01/71_76.1796118195_th.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://ekattor.tv/2026/12/01/71_76.1796118195_th.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://ekattor.tv/2026/12/01/71_76.1796118195_th.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="নীরব সংক্রমণ ও তরুনদের ঘিরে নতুন শঙ্কা" /&gt;&lt;/p&gt;&lt;p&gt;নীরব সংক্রমণ ও তরুনদের ঘিরে নতুন শঙ্কা&lt;/p&gt;</description>
+      <source url="https://ekattor.tv/news/351961">একাত্তর</source>
     </item>
     <item>
-      <title>ভারতের মধ্যপ্রদেশে বাস-ট্রাকের সংঘর্ষে নিহত অন্তত ২৬</title>
-      <link>https://ekattor.tv/news/351934</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351934</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>ভারতের মধ্যপ্রদেশে বাস-ট্রাকের সংঘর্ষে নিহত অন্তত ২৬</description>
-      <source url="https://ekattor.tv/news/351934">একাত্তর</source>
+      <title>গভীর রাতে এনসিপির কেন্দ্রীয় নেতার বাড়িতে আগুন, এলাকাবাসীর ধাওয়া</title>
+      <link>https://ekattor.tv/news/351960</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351960</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <enclosure url="https://ekattor.tv/2026/12/01/71_76.1796117184_th.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://ekattor.tv/2026/12/01/71_76.1796117184_th.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://ekattor.tv/2026/12/01/71_76.1796117184_th.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="গভীর রাতে এনসিপির কেন্দ্রীয় নেতার বাড়িতে আগুন, এলাকাবাসীর ধাওয়া" /&gt;&lt;/p&gt;&lt;p&gt;গভীর রাতে এনসিপির কেন্দ্রীয় নেতার বাড়িতে আগুন, এলাকাবাসীর ধাওয়া&lt;/p&gt;</description>
+      <source url="https://ekattor.tv/news/351960">একাত্তর</source>
     </item>
     <item>
-      <title>দেশীয় প্রযুক্তির বাণিজ্যিকীকরণে উদ্যোগ নেওয়ার নির্দেশ প্রধানমন্ত্রীর</title>
-      <link>https://ekattor.tv/news/351919</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351919</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>দেশীয় প্রযুক্তির বাণিজ্যিকীকরণে উদ্যোগ নেওয়ার নির্দেশ প্রধানমন্ত্রীর</description>
-      <source url="https://ekattor.tv/news/351919">একাত্তর</source>
+      <title>টস জিতে ব্যাটিংয়ে বাংলাদেশ, জানসেনের জোড়া আঘাত</title>
+      <link>https://ekattor.tv/news/351958</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351958</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <enclosure url="https://ekattor.tv/2026/12/01/71_76.1796113695_th.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://ekattor.tv/2026/12/01/71_76.1796113695_th.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://ekattor.tv/2026/12/01/71_76.1796113695_th.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="টস জিতে ব্যাটিংয়ে বাংলাদেশ, জানসেনের জোড়া আঘাত" /&gt;&lt;/p&gt;&lt;p&gt;টস জিতে ব্যাটিংয়ে বাংলাদেশ, জানসেনের জোড়া আঘাত&lt;/p&gt;</description>
+      <source url="https://ekattor.tv/news/351958">একাত্তর</source>
     </item>
     <item>
-      <title>কপ-৩১ সম্মেলন থেকে কী পেলো বাংলাদেশ, জানালেন পরিবেশমন্ত্রী</title>
-      <link>https://ekattor.tv/news/351921</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351921</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>কপ-৩১ সম্মেলন থেকে কী পেলো বাংলাদেশ, জানালেন পরিবেশমন্ত্রী</description>
-      <source url="https://ekattor.tv/news/351921">একাত্তর</source>
-    </item>
-    <item>
-      <title>মালয়েশিয়ার প্রধানমন্ত্রীর সফর স্থগিত নিয়ে যা বললেন শামা ওবায়েদ</title>
-      <link>https://ekattor.tv/news/351929</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351929</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>মালয়েশিয়ার প্রধানমন্ত্রীর সফর স্থগিত নিয়ে যা বললেন শামা ওবায়েদ</description>
-      <source url="https://ekattor.tv/news/351929">একাত্তর</source>
-    </item>
-    <item>
-      <title>ভারতের সহযোগিতায় শেখ হাসিনার ফেরা সম্ভব নয়: রিজভী</title>
-      <link>https://ekattor.tv/news/351914</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351914</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>ভারতের সহযোগিতায় শেখ হাসিনার ফেরা সম্ভব নয়: রিজভী</description>
-      <source url="https://ekattor.tv/news/351914">একাত্তর</source>
-    </item>
-    <item>
-      <title>গোপালগঞ্জ নিয়ে মাথা ঘামাতে চাই না, জবাব এক ডিসেম্বর: মির্জা আব্বাস</title>
-      <link>https://ekattor.tv/news/351924</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351924</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>গোপালগঞ্জ নিয়ে মাথা ঘামাতে চাই না, জবাব এক ডিসেম্বর: মির্জা আব্বাস</description>
-      <source url="https://ekattor.tv/news/351924">একাত্তর</source>
-    </item>
-    <item>
-      <title>পাকিস্তান সফর নিয়ে যা বললেন স্পিকার হাফিজ উদ্দিন আহমদ</title>
-      <link>https://ekattor.tv/news/351910</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351910</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>পাকিস্তান সফর নিয়ে যা বললেন স্পিকার হাফিজ উদ্দিন আহমদ</description>
-      <source url="https://ekattor.tv/news/351910">একাত্তর</source>
-    </item>
-    <item>
-      <title>ঢাকাসহ ৯ জেলায় ১৩০ প্লাটুন বিজিবি মোতায়েন, সর্বোচ্চ ৫৭ গোপালগঞ্জে</title>
-      <link>https://ekattor.tv/news/351909</link>
-      <guid isPermaLink="true">https://ekattor.tv/news/351909</guid>
-      <pubDate>Mon, 30 Nov 2026 20:58:14 +0000</pubDate>
-      <description>ঢাকাসহ ৯ জেলায় ১৩০ প্লাটুন বিজিবি মোতায়েন, সর্বোচ্চ ৫৭ গোপালগঞ্জে</description>
-      <source url="https://ekattor.tv/news/351909">একাত্তর</source>
+      <title>পোল্ট্রিখাতে ফিডের কাঁচামালের দাম, কর বৃদ্ধি ও থার্ডপার্টির দৌরাত্ম, সংস্কার দাবি</title>
+      <link>https://ekattor.tv/news/351957</link>
+      <guid isPermaLink="true">https://ekattor.tv/news/351957</guid>
+      <pubDate>Tue, 01 Dec 2026 09:51:26 +0000</pubDate>
+      <enclosure url="https://ekattor.tv/2026/12/01/71_76.1796113549_th.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://ekattor.tv/2026/12/01/71_76.1796113549_th.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://ekattor.tv/2026/12/01/71_76.1796113549_th.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="পোল্ট্রিখাতে ফিডের কাঁচামালের দাম, কর বৃদ্ধি ও থার্ডপার্টির দৌরাত্ম, সংস্কার দাবি" /&gt;&lt;/p&gt;&lt;p&gt;পোল্ট্রিখাতে ফিডের কাঁচামালের দাম, কর বৃদ্ধি ও থার্ডপার্টির দৌরাত্ম, সংস্কার দাবি&lt;/p&gt;</description>
+      <source url="https://ekattor.tv/news/351957">একাত্তর</source>
     </item>
   </channel>
 </rss>
