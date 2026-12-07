@@ -1,92 +1,90 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss version="2.0">
   <channel>
     <title>SATV - আরএসএস ফিড</title>
     <link>https://www.satv.tv</link>
     <description>SATV এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 07 Dec 2026 03:07:41 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:52:38 +0000</lastBuildDate>
     <item>
-      <title>দেশীয় কসমেটিকস শিল্পের অগ্রগতিতে গর্বিত বিএসটিআই</title>
-      <link>https://www.satv.tv/%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%80%e0%a7%9f-%e0%a6%95%e0%a6%b8%e0%a6%ae%e0%a7%87%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%b8-%e0%a6%b6%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%aa%e0%a7%87%e0%a6%b0-%e0%a6%85/</link>
-      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%80%e0%a7%9f-%e0%a6%95%e0%a6%b8%e0%a6%ae%e0%a7%87%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%b8-%e0%a6%b6%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%aa%e0%a7%87%e0%a6%b0-%e0%a6%85/</guid>
-      <pubDate>Sun, 06 Dec 2026 12:45:08 +0000</pubDate>
-      <enclosure url="https://www.satv.tv/wp-content/uploads/2026/12/bsti2-300x169.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://www.satv.tv/wp-content/uploads/2026/12/bsti2-300x169.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://www.satv.tv/wp-content/uploads/2026/12/bsti2-300x169.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="দেশীয় কসমেটিকস শিল্পের অগ্রগতিতে গর্বিত বিএসটিআই" /&gt;&lt;/p&gt;&lt;p&gt;দেশে আন্তর্জাতিক মানের কসমেটিকস ও স্কিনকেয়ার পণ্য উৎপাদনের সক্ষমতা বাড়ছে বলে জানিয়েছে বাংলাদেশ স্ট্যান্ডার্ডস অ্যান্ড টেস্টিং ইনস্টিটিউশন (বিএসটিআই)। সংস্থাটির কর্মকর্তারা জানান, আধুনিক উৎপাদনব্যবস্থা, গবেষণা ও মান নিয়ন্ত্রণে দেশীয় প্রতিষ্ঠানগুলোর বিনিয়োগ দেশের কসমেটিকস শিল্পের সম্ভাবনাকে এগিয়ে নিচ্&lt;/p&gt;</description>
-      <source url="https://www.satv.tv/%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%80%e0%a7%9f-%e0%a6%95%e0%a6%b8%e0%a6%ae%e0%a7%87%e0%a6%9f%e0%a6%bf%e0%a6%95%e0%a6%b8-%e0%a6%b6%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%aa%e0%a7%87%e0%a6%b0-%e0%a6%85/">SATV</source>
+      <title>বাংলাদেশে আধিপত্যবাদীদের কোনো স্থান হবে না: প্রতিমন্ত্রী টুকু</title>
+      <link>https://www.satv.tv/%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%87-%e0%a6%86%e0%a6%a7%e0%a6%bf%e0%a6%aa%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%be%e0%a6%a6%e0%a7%80%e0%a6%a6%e0%a7%87/</link>
+      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%87-%e0%a6%86%e0%a6%a7%e0%a6%bf%e0%a6%aa%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%be%e0%a6%a6%e0%a7%80%e0%a6%a6%e0%a7%87/</guid>
+      <pubDate>Mon, 07 Dec 2026 13:26:48 +0000</pubDate>
+      <description>বাংলাদেশে কোনো আধিপত্যবাদী শক্তির স্থান হবে না বলে মন্তব্য করেছেন বিএনপির কেন্দ্রীয় প্রচার সম্পাদক ও মৎস্য ও প্রাণিসম্পদ প্রতিমন্ত্রী সুলতান সালাউদ্দিন টুকু। তিনি বলেছেন, বাংলাদেশের মানুষ এখন ঐক্যবদ্ধ। দেশ নিয়ে যারা ষড়যন্ত্র করবে, তাদের কোনো ষড়যন্ত্রই সফল হবে না। সোমবার (৭ ডিসেম্বর) বিকেলে রাজধানীর </description>
+      <source url="https://www.satv.tv/%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a7%87-%e0%a6%86%e0%a6%a7%e0%a6%bf%e0%a6%aa%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%be%e0%a6%a6%e0%a7%80%e0%a6%a6%e0%a7%87/">SATV</source>
     </item>
     <item>
-      <title>সাতক্ষীরায় শিশু ধর্ষণ মামলায় প্রতিবেশীর যাবজ্জীবন কারাদণ্ড, ১ লাখ টাকা জরিমানা</title>
-      <link>https://www.satv.tv/%e0%a6%b8%e0%a6%be%e0%a6%a4%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a7%80%e0%a6%b0%e0%a6%be%e0%a7%9f-%e0%a6%b6%e0%a6%bf%e0%a6%b6%e0%a7%81-%e0%a6%a7%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a6%a3-%e0%a6%ae%e0%a6%be/</link>
-      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%b8%e0%a6%be%e0%a6%a4%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a7%80%e0%a6%b0%e0%a6%be%e0%a7%9f-%e0%a6%b6%e0%a6%bf%e0%a6%b6%e0%a7%81-%e0%a6%a7%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a6%a3-%e0%a6%ae%e0%a6%be/</guid>
-      <pubDate>Sun, 06 Dec 2026 10:00:35 +0000</pubDate>
-      <description>সাতক্ষীরায় এক শিশুকে ধর্ষণের দায়ে প্রতিবেশী ফারুক সরদারকে (৪৫) যাবজ্জীবন সশ্রম কারাদণ্ড দিয়েছেন আদালত। একই সঙ্গে তাকে ১ লাখ টাকা অর্থদণ্ড অনাদায়ে আরও ৬ মাসের বিনাশ্রম কারাদণ্ড দেওয়া হয়েছে। রবিবার (৬ নভেম্বর ) শিশু সহিংসতা দমন ট্রাইবুনাল, সাতক্ষীরার বিচারক (জেলা ও দায়রা জজ) আবুবকর সিদ্দিক এই রায় ঘোষণ</description>
-      <source url="https://www.satv.tv/%e0%a6%b8%e0%a6%be%e0%a6%a4%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a7%80%e0%a6%b0%e0%a6%be%e0%a7%9f-%e0%a6%b6%e0%a6%bf%e0%a6%b6%e0%a7%81-%e0%a6%a7%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a6%a3-%e0%a6%ae%e0%a6%be/">SATV</source>
+      <title>জুনিয়র বৃত্তি পরীক্ষা মঙ্গলবার, অংশ নিচ্ছে ৩ লাখ ৮১ হাজার শিক্ষার্থী</title>
+      <link>https://www.satv.tv/%e0%a6%9c%e0%a7%81%e0%a6%a8%e0%a6%bf%e0%a7%9f%e0%a6%b0-%e0%a6%ac%e0%a7%83%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%aa%e0%a6%b0%e0%a7%80%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%be-%e0%a6%ae%e0%a6%99/</link>
+      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%9c%e0%a7%81%e0%a6%a8%e0%a6%bf%e0%a7%9f%e0%a6%b0-%e0%a6%ac%e0%a7%83%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%aa%e0%a6%b0%e0%a7%80%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%be-%e0%a6%ae%e0%a6%99/</guid>
+      <pubDate>Mon, 07 Dec 2026 12:20:09 +0000</pubDate>
+      <description>২০২৬ সালের অষ্টম শ্রেণির জুনিয়র বৃত্তি পরীক্ষা শুরু হচ্ছে মঙ্গলবার (৮ ডিসেম্বর)। দেশের ৯টি সাধারণ শিক্ষা বোর্ডের অধীনে ৬২০টি কেন্দ্রে এ পরীক্ষায় অংশ নেবে ৩ লাখ ৮১ হাজার ৮০২ জন শিক্ষার্থী। প্রতিদিন সকাল ১০টা থেকে দুপুর ১টা পর্যন্ত পরীক্ষা অনুষ্ঠিত হবে। সোমবার (৭ ডিসেম্বর) ঢাকা মাধ্যমিক ও উচ্চমাধ্যমিক</description>
+      <source url="https://www.satv.tv/%e0%a6%9c%e0%a7%81%e0%a6%a8%e0%a6%bf%e0%a7%9f%e0%a6%b0-%e0%a6%ac%e0%a7%83%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%aa%e0%a6%b0%e0%a7%80%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%be-%e0%a6%ae%e0%a6%99/">SATV</source>
     </item>
     <item>
-      <title>কুমিল্লায় আইফোনের জন্য শিশুকে হত্যা, চাচা আটক</title>
-      <link>https://www.satv.tv/%e0%a6%95%e0%a7%81%e0%a6%ae%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a7%9f-%e0%a6%86%e0%a6%87%e0%a6%ab%e0%a7%8b%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%9c%e0%a6%a8%e0%a7%8d%e0%a6%af-%e0%a6%b6/</link>
-      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%95%e0%a7%81%e0%a6%ae%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a7%9f-%e0%a6%86%e0%a6%87%e0%a6%ab%e0%a7%8b%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%9c%e0%a6%a8%e0%a7%8d%e0%a6%af-%e0%a6%b6/</guid>
-      <pubDate>Sun, 06 Dec 2026 09:49:34 +0000</pubDate>
-      <description>কুমিল্লার বুড়িচংয়ে আইফোন-১৬ মোবাইল ফোন ছিনিয়ে নিতে আট বছর বয়সী ভাতিজাকে শ্বাসরোধে হত্যার অভিযোগ উঠেছে শিশুটির চাচার বিরুদ্ধে। হত্যার পর শিশুটির মরদেহ বাড়ির পাশের পুকুরে ফেলে দেওয়া হয়। এ ঘটনায় অভিযুক্ত চাচা জহিরুল ইসলামকে (৩৫) আটক করে পুলিশের কাছে সোপর্দ করেছেন স্থানীয় লোকজন। গতকাল শনিবার (৬ ডিসেম্বর</description>
-      <source url="https://www.satv.tv/%e0%a6%95%e0%a7%81%e0%a6%ae%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a7%9f-%e0%a6%86%e0%a6%87%e0%a6%ab%e0%a7%8b%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%9c%e0%a6%a8%e0%a7%8d%e0%a6%af-%e0%a6%b6/">SATV</source>
+      <title>স্থানীয় সরকার নির্বাচনে সেনা মোতায়েনের সিদ্ধান্ত নেবে স্বরাষ্ট্র মন্ত্রণালয়</title>
+      <link>https://www.satv.tv/%e0%a6%b8%e0%a7%8d%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a7%80%e0%a7%9f-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%9a%e0%a6%a8%e0%a7%87-10/</link>
+      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%b8%e0%a7%8d%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a7%80%e0%a7%9f-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%9a%e0%a6%a8%e0%a7%87-10/</guid>
+      <pubDate>Mon, 07 Dec 2026 09:01:41 +0000</pubDate>
+      <description>দেশে স্থানীয় সরকার নির্বাচন অনুষ্ঠানের উপযুক্ত পরিবেশ রয়েছে বলে জানিয়েছেন ভারপ্রাপ্ত নির্বাচন কমিশন (ইসি) সচিব ড. জিয়াউদ্দিন আহমেদ। তবে নির্বাচনে সেনাবাহিনী মোতায়েন করা হবে কি না, সে বিষয়ে সিদ্ধান্ত নেবে স্বরাষ্ট্র মন্ত্রণালয়। সোমবার (৭ ডিসেম্বর) দুপুরে আগারগাঁওয়ের নির্বাচন ভবনে স্থানীয় সরকার নির্বা</description>
+      <source url="https://www.satv.tv/%e0%a6%b8%e0%a7%8d%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a7%80%e0%a7%9f-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%9a%e0%a6%a8%e0%a7%87-10/">SATV</source>
     </item>
     <item>
-      <title>কুমিল্লায় স্বচ্ছ নিয়োগ প্রক্রিয়ায় টিআরসি পদে চূড়ান্তভাবে নির্বাচিত ২৫৯ জন</title>
-      <link>https://www.satv.tv/%e0%a6%95%e0%a7%81%e0%a6%ae%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a7%9f-%e0%a6%b8%e0%a7%8d%e0%a6%ac%e0%a6%9a%e0%a7%8d%e0%a6%9b-%e0%a6%a8%e0%a6%bf%e0%a7%9f%e0%a7%8b%e0%a6%97-%e0%a6%aa/</link>
-      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%95%e0%a7%81%e0%a6%ae%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a7%9f-%e0%a6%b8%e0%a7%8d%e0%a6%ac%e0%a6%9a%e0%a7%8d%e0%a6%9b-%e0%a6%a8%e0%a6%bf%e0%a7%9f%e0%a7%8b%e0%a6%97-%e0%a6%aa/</guid>
-      <pubDate>Sun, 06 Dec 2026 08:44:46 +0000</pubDate>
-      <description>কুমিল্লায় বাংলাদেশ পুলিশের ট্রেইনি রিক্রুট কনস্টেবল (টিআরসি) পদে নিয়োগের চূড়ান্ত ফলাফল ঘোষণা করা হয়েছে। মেধা, যোগ্যতা ও স্বচ্ছতার ভিত্তিতে এ নিয়োগ প্রক্রিয়ায় চূড়ান্তভাবে ২৫৯ জন প্রার্থী নির্বাচিত হয়েছেন। এ ছাড়া ২৬ জনকে অপেক্ষমাণ তালিকায় রাখা হয়েছে। শনিবার (৫ ডিসেম্বর) রাতে কুমিল্লা পুলিশ লাইন্সে প্র</description>
-      <source url="https://www.satv.tv/%e0%a6%95%e0%a7%81%e0%a6%ae%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a7%9f-%e0%a6%b8%e0%a7%8d%e0%a6%ac%e0%a6%9a%e0%a7%8d%e0%a6%9b-%e0%a6%a8%e0%a6%bf%e0%a7%9f%e0%a7%8b%e0%a6%97-%e0%a6%aa/">SATV</source>
+      <title>ট্রাকচালক হোসেন হত্যা: শেখ হাসিনাসহ ৩৪ জনের বিরুদ্ধে সাক্ষ্য গ্রহণ পেছাল</title>
+      <link>https://www.satv.tv/%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%95%e0%a6%9a%e0%a6%be%e0%a6%b2%e0%a6%95-%e0%a6%b9%e0%a7%8b%e0%a6%b8%e0%a7%87%e0%a6%a8-%e0%a6%b9%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be-%e0%a6%b6%e0%a7%87/</link>
+      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%95%e0%a6%9a%e0%a6%be%e0%a6%b2%e0%a6%95-%e0%a6%b9%e0%a7%8b%e0%a6%b8%e0%a7%87%e0%a6%a8-%e0%a6%b9%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be-%e0%a6%b6%e0%a7%87/</guid>
+      <pubDate>Mon, 07 Dec 2026 08:14:52 +0000</pubDate>
+      <description>জুলাই আন্দোলনকে কেন্দ্র করে রাজধানীর মোহাম্মদপুরে ট্রাকচালক মো. হোসেন হত্যা মামলায় সাবেক প্রধানমন্ত্রী শেখ হাসিনাসহ ৩৪ জনের বিরুদ্ধে সাক্ষ্য গ্রহণের তারিখ পিছিয়েছেন আদালত। আগামী বছরের ৭ জানুয়ারি পরবর্তী সাক্ষ্য গ্রহণের দিন ধার্য করা হয়েছে। সোমবার (৭ ডিসেম্বর) ঢাকার বিশেষ জজ আদালত-৪-এর বিচারক রবিউল আ</description>
+      <source url="https://www.satv.tv/%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%95%e0%a6%9a%e0%a6%be%e0%a6%b2%e0%a6%95-%e0%a6%b9%e0%a7%8b%e0%a6%b8%e0%a7%87%e0%a6%a8-%e0%a6%b9%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be-%e0%a6%b6%e0%a7%87/">SATV</source>
     </item>
     <item>
-      <title>কুমিল্লার চাঁনপুরে জলাবদ্ধতা নিরসনে প্রশাসনের সরেজমিন পরিদর্শন, দ্রুত খাল-নালা সংস্কারের উদ্যোগ</title>
-      <link>https://www.satv.tv/%e0%a6%95%e0%a7%81%e0%a6%ae%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a8%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%9c%e0%a6%b2%e0%a6%be%e0%a6%ac%e0%a6%a6/</link>
-      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%95%e0%a7%81%e0%a6%ae%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a8%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%9c%e0%a6%b2%e0%a6%be%e0%a6%ac%e0%a6%a6/</guid>
-      <pubDate>Sun, 06 Dec 2026 08:22:59 +0000</pubDate>
-      <description>কুমিল্লা আদর্শ সদর উপজেলার চাঁনপুর এলাকার দীর্ঘদিনের জলাবদ্ধতা নিরসন ও স্থায়ী সমাধানের লক্ষ্যে সরেজমিন পরিদর্শন করেছেন উপজেলা প্রশাসন ও সংশ্লিষ্ট দপ্তরের কর্মকর্তারা। শনিবার (৫ ডিসেম্বর ২০২৬) এলাকাটি পরিদর্শন করে পানি নিষ্কাশনের প্রতিবন্ধকতাগুলো চিহ্নিত করেন তাঁরা। পরিদর্শনকালে উপস্থিত ছিলেন আদর্শ স</description>
-      <source url="https://www.satv.tv/%e0%a6%95%e0%a7%81%e0%a6%ae%e0%a6%bf%e0%a6%b2%e0%a7%8d%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a8%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%9c%e0%a6%b2%e0%a6%be%e0%a6%ac%e0%a6%a6/">SATV</source>
+      <title>সুইমিং পুলে ছবি প্রকাশ করে পরীমনির মন্তব্য, ‘শীত নাই’</title>
+      <link>https://www.satv.tv/%e0%a6%b8%e0%a7%81%e0%a6%87%e0%a6%ae%e0%a6%bf%e0%a6%82-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a7%87-%e0%a6%9b%e0%a6%ac%e0%a6%bf-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b6-%e0%a6%95%e0%a6%b0/</link>
+      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%b8%e0%a7%81%e0%a6%87%e0%a6%ae%e0%a6%bf%e0%a6%82-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a7%87-%e0%a6%9b%e0%a6%ac%e0%a6%bf-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b6-%e0%a6%95%e0%a6%b0/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:41:09 +0000</pubDate>
+      <description>ঢাকাসহ দেশের বিভিন্ন অঞ্চলে শীতের আমেজ শুরু হয়েছে। বিশেষ করে গ্রামাঞ্চলে সকাল ও রাতে কুয়াশার উপস্থিতি জানান দিচ্ছে শীতের আগমনী বার্তা। তবে শহরে এখনো শীতের তীব্রতা তেমন অনুভূত হচ্ছে না। এরই মধ্যে সুইমিং পুলে ছবি প্রকাশ করে শীত নিয়ে মজার মন্তব্য করেছেন ঢাকাই চলচ্চিত্রের জনপ্রিয় অভিনেত্রী পরীমনি। সম্প্</description>
+      <source url="https://www.satv.tv/%e0%a6%b8%e0%a7%81%e0%a6%87%e0%a6%ae%e0%a6%bf%e0%a6%82-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a7%87-%e0%a6%9b%e0%a6%ac%e0%a6%bf-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b6-%e0%a6%95%e0%a6%b0/">SATV</source>
     </item>
     <item>
-      <title>সুন্দরবনে ট্রলার থেকে খালে পড়ে পর্যটক নিখোঁজ</title>
-      <link>https://www.satv.tv/%e0%a6%b8%e0%a7%81%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%a8%e0%a7%87-%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a6%96%e0%a6%be/</link>
-      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%b8%e0%a7%81%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%a8%e0%a7%87-%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a6%96%e0%a6%be/</guid>
-      <pubDate>Sun, 06 Dec 2026 08:19:16 +0000</pubDate>
-      <description>সুন্দরবনের সাতক্ষীরা রেঞ্জের কলাগাছিয়া বন অফিস সংলগ্ন খলিশাবুনিয়া খাল এলাকায় ট্রলার থেকে নদীতে পড়ে নয়ন বিশ্বাস (৩৭) নামের এক পর্যটক নিখোঁজ হয়েছেন। নিখোঁজ নয়ন বিশ্বাস ঢাকার গেন্ডারিয়া এলাকার নান্নু বিশ্বাসের ছেলে। শনিবার রাতে সুন্দরবন ভ্রমণ শেষে ফেরার পথে এ দুর্ঘটনা ঘটে। খবর পেয়ে বন বিভাগ, নৌ-প</description>
-      <source url="https://www.satv.tv/%e0%a6%b8%e0%a7%81%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%a8%e0%a7%87-%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a6%96%e0%a6%be/">SATV</source>
+      <title>গণহত্যার রায়ের পরও মিয়ানমারে হামলা, নিহত ৩২ শিশু</title>
+      <link>https://www.satv.tv/%e0%a6%97%e0%a6%a3%e0%a6%b9%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0-%e0%a6%b0%e0%a6%be%e0%a7%9f%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a6%b0%e0%a6%93-%e0%a6%ae%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%a8/</link>
+      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%97%e0%a6%a3%e0%a6%b9%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0-%e0%a6%b0%e0%a6%be%e0%a7%9f%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a6%b0%e0%a6%93-%e0%a6%ae%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%a8/</guid>
+      <pubDate>Mon, 07 Dec 2026 07:02:51 +0000</pubDate>
+      <description>মিয়ানমারে গণহত্যার দায়ে আন্তর্জাতিক বিচার আদালতে (আইসিজে) রায় ঘোষণার পরও দেশটির সামরিক জান্তার হামলা থামেনি। বরং রায় ঘোষণার পরের এক সপ্তাহে পাঁচটি বিমান হামলায় তিন মাস বয়সী শিশুসহ অন্তত ৩২ শিশু নিহত হয়েছে। গত ২৬ নভেম্বর থেকে ৪ ডিসেম্বরের মধ্যে এসব হামলা চালানো হয়। মিয়ানমারের সংবাদমাধ্যম *দ্য ইরাবতি*</description>
+      <source url="https://www.satv.tv/%e0%a6%97%e0%a6%a3%e0%a6%b9%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0-%e0%a6%b0%e0%a6%be%e0%a7%9f%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a6%b0%e0%a6%93-%e0%a6%ae%e0%a6%bf%e0%a7%9f%e0%a6%be%e0%a6%a8/">SATV</source>
     </item>
     <item>
-      <title>ফরিদপুরের সালথায় আধিপত্য বিস্তার নিয়ে সংঘর্ষে নিহত ১, আহত অন্তত ১০</title>
-      <link>https://www.satv.tv/%e0%a6%ab%e0%a6%b0%e0%a6%bf%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a6%be%e0%a6%b2%e0%a6%a5%e0%a6%be%e0%a7%9f-%e0%a6%86%e0%a6%a7%e0%a6%bf%e0%a6%aa%e0%a6%a4%e0%a7%8d%e0%a6%af/</link>
-      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%ab%e0%a6%b0%e0%a6%bf%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a6%be%e0%a6%b2%e0%a6%a5%e0%a6%be%e0%a7%9f-%e0%a6%86%e0%a6%a7%e0%a6%bf%e0%a6%aa%e0%a6%a4%e0%a7%8d%e0%a6%af/</guid>
-      <pubDate>Sun, 06 Dec 2026 08:15:56 +0000</pubDate>
-      <description>ফরিদপুরের সালথায় এলাকার আধিপত্য বিস্তারকে কেন্দ্র করে দুই পক্ষের মধ্যে সংঘর্ষে হাসমত মাতুব্বর (৪৫) নামে এক ব্যক্তি নিহত হয়েছেন। এ ঘটনায় উভয় পক্ষের অন্তত ১০ জন আহত হয়েছেন। সংঘর্ষের সময় বেশ কয়েকটি বাড়িঘর ভাঙচুরের ঘটনাও ঘটেছে। রোববার (৬ ডিসেম্বর) সকালে উপজেলার ভাওয়াল ইউনিয়নের সিহিপুর গ্রামে এ সংঘর্ষের </description>
-      <source url="https://www.satv.tv/%e0%a6%ab%e0%a6%b0%e0%a6%bf%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a6%be%e0%a6%b2%e0%a6%a5%e0%a6%be%e0%a7%9f-%e0%a6%86%e0%a6%a7%e0%a6%bf%e0%a6%aa%e0%a6%a4%e0%a7%8d%e0%a6%af/">SATV</source>
+      <title>শিক্ষার্থীদের হাতে নতুন শিক্ষাবর্ষের বই দেওয়া হবে ২৪ ডিসেম্বর</title>
+      <link>https://www.satv.tv/%e0%a6%b6%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a5%e0%a7%80%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a6%a8%e0%a6%a4%e0%a7%81%e0%a6%a8/</link>
+      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%b6%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a5%e0%a7%80%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a6%a8%e0%a6%a4%e0%a7%81%e0%a6%a8/</guid>
+      <pubDate>Mon, 07 Dec 2026 06:56:19 +0000</pubDate>
+      <description>২০২৭ শিক্ষাবর্ষের শিক্ষার্থীদের হাতে আগামী ২৪ ডিসেম্বর নতুন বই তুলে দেওয়া হবে। এ বছর প্রায় ৩২ কোটি বিনামূল্যের পাঠ্যবই বিতরণের প্রস্তুতি নেওয়া হয়েছে। নির্ধারিত সময়েই শিক্ষার্থীদের হাতে মানসম্পন্ন বই পৌঁছে দিতে কাজ করছে সরকার। সোমবার (৭ ডিসেম্বর) শিক্ষা মন্ত্রণালয়ের সম্মেলন কক্ষে আয়োজিত এক মতবিনিময় স</description>
+      <source url="https://www.satv.tv/%e0%a6%b6%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%a5%e0%a7%80%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a6%a8%e0%a6%a4%e0%a7%81%e0%a6%a8/">SATV</source>
     </item>
     <item>
-      <title>নানা আয়োজনে ফেনী মুক্ত দিবস পালিত</title>
-      <link>https://www.satv.tv/%e0%a6%a8%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%86%e0%a7%9f%e0%a7%8b%e0%a6%9c%e0%a6%a8%e0%a7%87-%e0%a6%ab%e0%a7%87%e0%a6%a8%e0%a7%80-%e0%a6%ae%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4-%e0%a6%a6%e0%a6%bf/</link>
-      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%a8%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%86%e0%a7%9f%e0%a7%8b%e0%a6%9c%e0%a6%a8%e0%a7%87-%e0%a6%ab%e0%a7%87%e0%a6%a8%e0%a7%80-%e0%a6%ae%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4-%e0%a6%a6%e0%a6%bf/</guid>
-      <pubDate>Sun, 06 Dec 2026 08:12:47 +0000</pubDate>
-      <description>নানা আয়োজনে ফেনী মুক্ত দিবস পালিত হয়েছে। ১৯৭১ সালের ৬ ডিসেম্বর বিলোনিয়া এলাকায় সম্মুখ যুদ্ধে পাক-হানাদার বাহিনী পরাজিত হয়ে আত্মসমর্পণ করে। সে থেকে দিবসটি ফেনী মুক্ত দিবস হিসেবে পালিত হয়ে আসছে। দিবসটি উপলক্ষে সকাল ১০টায় ফেনী সরকারি পাইলট হাইস্কুল মাঠ থেকে একটি র‌্যালি শহরের প্রধান প্রধান সড়ক প্রদক্ষি</description>
-      <source url="https://www.satv.tv/%e0%a6%a8%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%86%e0%a7%9f%e0%a7%8b%e0%a6%9c%e0%a6%a8%e0%a7%87-%e0%a6%ab%e0%a7%87%e0%a6%a8%e0%a7%80-%e0%a6%ae%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4-%e0%a6%a6%e0%a6%bf/">SATV</source>
+      <title>তেভেজের বিদায় ম্যাচে খেলতে চান ব্রাজিলের কিংবদন্তি রোনালদো</title>
+      <link>https://www.satv.tv/%e0%a6%a4%e0%a7%87%e0%a6%ad%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a6%be%e0%a7%9f-%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%9a%e0%a7%87-%e0%a6%96%e0%a7%87%e0%a6%b2/</link>
+      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%a4%e0%a7%87%e0%a6%ad%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a6%be%e0%a7%9f-%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%9a%e0%a7%87-%e0%a6%96%e0%a7%87%e0%a6%b2/</guid>
+      <pubDate>Mon, 07 Dec 2026 06:48:18 +0000</pubDate>
+      <description>ফুটবলপ্রেমীদের জন্য সুখবর। আর্জেন্টিনার সাবেক তারকা কার্লোস তেভেজের বিদায় ম্যাচে খেলতে চান ব্রাজিলের কিংবদন্তি রোনালদো নাজারিও। শুধু অতিথি হিসেবে নয়, মাঠে নেমে খেলতেও আগ্রহী তিনি। আগামী ২০ ডিসেম্বর বোকা জুনিয়র্সের মাঠ লা বোম্বোনেরায় অনুষ্ঠিত হবে তেভেজের বিদায়ী ম্যাচ। এতে অংশ নেবেন বিভিন্ন দেশের সাবে</description>
+      <source url="https://www.satv.tv/%e0%a6%a4%e0%a7%87%e0%a6%ad%e0%a7%87%e0%a6%9c%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a6%be%e0%a7%9f-%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%9a%e0%a7%87-%e0%a6%96%e0%a7%87%e0%a6%b2/">SATV</source>
     </item>
     <item>
-      <title>প্রধানমন্ত্রীর জনসভায় মোবাইল-মানিব্যাগ চুরি, থানায় ২১ জিডি</title>
-      <link>https://www.satv.tv/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a7%e0%a6%be%e0%a6%a8%e0%a6%ae%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a7%80%e0%a6%b0-%e0%a6%9c%e0%a6%a8%e0%a6%b8%e0%a6%ad%e0%a6%be%e0%a7%9f-%e0%a6%ae%e0%a7%8b/</link>
-      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a7%e0%a6%be%e0%a6%a8%e0%a6%ae%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a7%80%e0%a6%b0-%e0%a6%9c%e0%a6%a8%e0%a6%b8%e0%a6%ad%e0%a6%be%e0%a7%9f-%e0%a6%ae%e0%a7%8b/</guid>
-      <pubDate>Sun, 06 Dec 2026 08:09:56 +0000</pubDate>
-      <description>বগুড়ার মোকামতলায় প্রধানমন্ত্রী তারেক রহমানের জনসভায় ব্যাপক জনসমাগমের সুযোগে মোবাইল ফোন ও মানিব্যাগ চুরির অভিযোগ উঠেছে। জনসভায় প্রবেশের সময় ভিড় ও ধাক্কাধাক্কির মধ্যে পকেটমার চক্রের সদস্যরা এসব চুরি করেছে বলে অভিযোগ করেছেন ভুক্তভোগীরা। এ ঘটনায় শনিবার বিকেল পর্যন্ত শিবগঞ্জ মডেল থানায় ২১টি সাধারণ ডায়েরি</description>
-      <source url="https://www.satv.tv/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a7%e0%a6%be%e0%a6%a8%e0%a6%ae%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a7%80%e0%a6%b0-%e0%a6%9c%e0%a6%a8%e0%a6%b8%e0%a6%ad%e0%a6%be%e0%a7%9f-%e0%a6%ae%e0%a7%8b/">SATV</source>
+      <title>ইউরো বাছাইপর্বে স্পেন-ফ্রান্সের সহজ সমীকরণ</title>
+      <link>https://www.satv.tv/%e0%a6%87%e0%a6%89%e0%a6%b0%e0%a7%8b-%e0%a6%ac%e0%a6%be%e0%a6%9b%e0%a6%be%e0%a6%87%e0%a6%aa%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a7%87-%e0%a6%b8%e0%a7%8d%e0%a6%aa%e0%a7%87%e0%a6%a8-%e0%a6%ab%e0%a7%8d/</link>
+      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%87%e0%a6%89%e0%a6%b0%e0%a7%8b-%e0%a6%ac%e0%a6%be%e0%a6%9b%e0%a6%be%e0%a6%87%e0%a6%aa%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a7%87-%e0%a6%b8%e0%a7%8d%e0%a6%aa%e0%a7%87%e0%a6%a8-%e0%a6%ab%e0%a7%8d/</guid>
+      <pubDate>Mon, 07 Dec 2026 06:42:09 +0000</pubDate>
+      <description>ইউরো ২০২৮-এর বাছাইপর্বে তুলনামূলক সহজ প্রতিপক্ষ পেয়েছে স্পেন ও ফ্রান্স। তবে দুই দলের মধ্যে কে কোন গ্রুপে খেলবে, তা এখনো নিশ্চিত হয়নি। আগামী মার্চে উয়েফা নেশন্স লিগের কোয়ার্টার ফাইনালে স্পেন ও ফ্রান্সের মধ্যকার ম্যাচের ফলের ওপর নির্ভর করছে গ্রুপ নির্ধারণের বিষয়টি। ফ্রান্সকে হারিয়ে নেশন্স লিগের ফাইনাল</description>
+      <source url="https://www.satv.tv/%e0%a6%87%e0%a6%89%e0%a6%b0%e0%a7%8b-%e0%a6%ac%e0%a6%be%e0%a6%9b%e0%a6%be%e0%a6%87%e0%a6%aa%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a7%87-%e0%a6%b8%e0%a7%8d%e0%a6%aa%e0%a7%87%e0%a6%a8-%e0%a6%ab%e0%a7%8d/">SATV</source>
     </item>
     <item>
-      <title>প্রতিটি গণতান্ত্রিক আন্দোলনে সাংবাদিকরা ভূমিকা রেখেছেন: প্রতিমন্ত্রী টুকু</title>
-      <link>https://www.satv.tv/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%bf%e0%a6%9f%e0%a6%bf-%e0%a6%97%e0%a6%a3%e0%a6%a4%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%95-%e0%a6%86%e0%a6%a8%e0%a7%8d-2/</link>
-      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%bf%e0%a6%9f%e0%a6%bf-%e0%a6%97%e0%a6%a3%e0%a6%a4%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%95-%e0%a6%86%e0%a6%a8%e0%a7%8d-2/</guid>
-      <pubDate>Sat, 05 Dec 2026 12:15:14 +0000</pubDate>
-      <description>দেশের প্রতিটি গণতান্ত্রিক আন্দোলনে সাংবাদিকরা গুরুত্বপূর্ণ ভূমিকা পালন করেছেন বলে মন্তব্য করেছেন মৎস্য ও প্রাণিসম্পদ প্রতিমন্ত্রী সুলতান সালাউদ্দিন টুকু। তিনি বলেছেন, গণতন্ত্র প্রতিষ্ঠার আন্দোলন থেকে শুরু করে দেশের নানা সংকটময় মুহূর্তে সাংবাদিকদের ভূমিকা ছিল গুরুত্বপূর্ণ। আগামীতেও দেশের উন্নয়ন ও অগ্</description>
-      <source url="https://www.satv.tv/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%bf%e0%a6%9f%e0%a6%bf-%e0%a6%97%e0%a6%a3%e0%a6%a4%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%95-%e0%a6%86%e0%a6%a8%e0%a7%8d-2/">SATV</source>
+      <title>দ্বিতীয় দফায় আরও ১ হাজার ৪৫০ রোহিঙ্গাকে মিয়ানমারে ফেরত পাঠাচ্ছে মালয়েশিয়া</title>
+      <link>https://www.satv.tv/%e0%a6%a6%e0%a7%8d%e0%a6%ac%e0%a6%bf%e0%a6%a4%e0%a7%80%e0%a7%9f-%e0%a6%a6%e0%a6%ab%e0%a6%be%e0%a7%9f-%e0%a6%86%e0%a6%b0%e0%a6%93-%e0%a7%a7-%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0-%e0%a7%aa/</link>
+      <guid isPermaLink="true">https://www.satv.tv/%e0%a6%a6%e0%a7%8d%e0%a6%ac%e0%a6%bf%e0%a6%a4%e0%a7%80%e0%a7%9f-%e0%a6%a6%e0%a6%ab%e0%a6%be%e0%a7%9f-%e0%a6%86%e0%a6%b0%e0%a6%93-%e0%a7%a7-%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0-%e0%a7%aa/</guid>
+      <pubDate>Mon, 07 Dec 2026 06:33:54 +0000</pubDate>
+      <description>মালয়েশিয়া থেকে দ্বিতীয় দফায় আরও ১ হাজার ৪৫০ জন রোহিঙ্গা নারী, পুরুষ ও শিশুকে মিয়ানমারে ফেরত পাঠানোর প্রক্রিয়া শুরু হয়েছে। সোমবার (৭ ডিসেম্বর) থেকে এই প্রত্যাবাসন কার্যক্রম শুরু করে দেশটির সরকার। মিয়ানমারের সামরিক-সমর্থিত সরকারের সঙ্গে করা বৃহত্তর একটি পরিকল্পনার অংশ হিসেবে তাদের ফেরত পাঠানো হচ্ছে। এ</description>
+      <source url="https://www.satv.tv/%e0%a6%a6%e0%a7%8d%e0%a6%ac%e0%a6%bf%e0%a6%a4%e0%a7%80%e0%a7%9f-%e0%a6%a6%e0%a6%ab%e0%a6%be%e0%a7%9f-%e0%a6%86%e0%a6%b0%e0%a6%93-%e0%a7%a7-%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0-%e0%a7%aa/">SATV</source>
     </item>
   </channel>
 </rss>
