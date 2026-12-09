@@ -1,110 +1,130 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss version="2.0">
   <channel>
     <title>পাহাড়বার্তা - আরএসএস ফিড</title>
     <link>https://paharbarta.com</link>
     <description>পাহাড়বার্তা এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Wed, 09 Dec 2026 02:21:56 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 09 Dec 2026 16:09:52 +0000</lastBuildDate>
+    <item>
+      <title>পাহাড়বার্তা পরিবার</title>
+      <link>https://paharbarta.com/family/</link>
+      <guid isPermaLink="true">https://paharbarta.com/family/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>পাহাড়বার্তা পরিবার</description>
+      <source url="https://paharbarta.com/family/">পাহাড়বার্তা</source>
+    </item>
+    <item>
+      <title>গুরুত্বপূর্ণ লিংক</title>
+      <link>https://paharbarta.com/chtlinks/</link>
+      <guid isPermaLink="true">https://paharbarta.com/chtlinks/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>গুরুত্বপূর্ণ লিংক</description>
+      <source url="https://paharbarta.com/chtlinks/">পাহাড়বার্তা</source>
+    </item>
+    <item>
+      <title>তাদের উপর হামলা হওয়া মানে, দেশের জন্য অশনি সংকেত : জাবেদ রেজা</title>
+      <link>https://paharbarta.com/%e0%a6%a4%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%89%e0%a6%aa%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be-%e0%a6%b9%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be-%e0%a6%ae%e0%a6%be%e0%a6%a8/</link>
+      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%a4%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%89%e0%a6%aa%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be-%e0%a6%b9%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be-%e0%a6%ae%e0%a6%be%e0%a6%a8/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>তাদের উপর হামলা হওয়া মানে, দেশের জন্য অশনি সংকেত : জাবেদ রেজা</description>
+      <source url="https://paharbarta.com/%e0%a6%a4%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%89%e0%a6%aa%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be-%e0%a6%b9%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be-%e0%a6%ae%e0%a6%be%e0%a6%a8/">পাহাড়বার্তা</source>
+    </item>
+    <item>
+      <title>খাগড়াছড়ি জেলা পরিষদের সাবেক চেয়ারম্যান কংজরী চৌধুরীর শ্বশুর শাশুড়ি অগ্নিকাণ্ডে মৃত্যু</title>
+      <link>https://paharbarta.com/%e0%a6%96%e0%a6%be%e0%a6%97%e0%a6%a1%e0%a6%bc%e0%a6%be%e0%a6%9b%e0%a6%a1%e0%a6%bc%e0%a6%bf-%e0%a6%9c%e0%a7%87%e0%a6%b2%e0%a6%be-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%b7%e0%a6%a6%e0%a7%87%e0%a6%b0-3/</link>
+      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%96%e0%a6%be%e0%a6%97%e0%a6%a1%e0%a6%bc%e0%a6%be%e0%a6%9b%e0%a6%a1%e0%a6%bc%e0%a6%bf-%e0%a6%9c%e0%a7%87%e0%a6%b2%e0%a6%be-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%b7%e0%a6%a6%e0%a7%87%e0%a6%b0-3/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>খাগড়াছড়ি জেলা পরিষদের সাবেক চেয়ারম্যান কংজরী চৌধুরীর শ্বশুর শাশুড়ি অগ্নিকাণ্ডে মৃত্যু</description>
+      <source url="https://paharbarta.com/%e0%a6%96%e0%a6%be%e0%a6%97%e0%a6%a1%e0%a6%bc%e0%a6%be%e0%a6%9b%e0%a6%a1%e0%a6%bc%e0%a6%bf-%e0%a6%9c%e0%a7%87%e0%a6%b2%e0%a6%be-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%b7%e0%a6%a6%e0%a7%87%e0%a6%b0-3/">পাহাড়বার্তা</source>
+    </item>
     <item>
       <title>কেএনএফ এর হাতে অপহৃতদের দ্রুত মুক্তির আশ্বাস</title>
       <link>https://paharbarta.com/%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f%e0%a6%ab-%e0%a6%8f%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%aa%e0%a6%b9%e0%a7%83%e0%a6%a4%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%a6/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f%e0%a6%ab-%e0%a6%8f%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%aa%e0%a6%b9%e0%a7%83%e0%a6%a4%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%a6/</guid>
-      <pubDate>Tue, 08 Dec 2026 09:44:15 +0000</pubDate>
-      <enclosure url="https://paharbarta.com/wp-content/uploads/Bandarban-Senabahiny-Brifing-News-8-Nov-2026.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://paharbarta.com/wp-content/uploads/Bandarban-Senabahiny-Brifing-News-8-Nov-2026.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/Bandarban-Senabahiny-Brifing-News-8-Nov-2026.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="কেএনএফ এর হাতে অপহৃতদের দ্রুত মুক্তির আশ্বাস" /&gt;&lt;/p&gt;&lt;p&gt;সেনাবাহিনীর ৬৯ পদাতিক বিগ্রেড বান্দরবান রিজিয়নের আয়োজনে বান্দরবানে কেএনএফ এর হাতে অপহৃতদের বিষয় নিয়ে সংবাদ সম্মেলন অনুষ্ঠিত হয়েছে। আজ ৮ ডিসেম্বর(মঙ্গলবার) দুপুরে বান্দরবান সদর সেনা জোন মাঠে এই সংবাদ সম্মেলন অনুষ্ঠিত হয়। এসময় সেনাবাহিনীর ৬৯পদাতিক ব্রিগেড বান্দরবান রিজিয়নের কমান্ডার ব্রিগেডিয়ার জেনারে&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>কেএনএফ এর হাতে অপহৃতদের দ্রুত মুক্তির আশ্বাস</description>
       <source url="https://paharbarta.com/%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f%e0%a6%ab-%e0%a6%8f%e0%a6%b0-%e0%a6%b9%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%aa%e0%a6%b9%e0%a7%83%e0%a6%a4%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%a6/">পাহাড়বার্তা</source>
+    </item>
+    <item>
+      <title>খাগড়াছড়িতে ৫ কিলোমিটার দীর্ঘ গাঁজার বাগানের সন্ধান</title>
+      <link>https://paharbarta.com/%e0%a6%96%e0%a6%be%e0%a6%97%e0%a6%a1%e0%a6%bc%e0%a6%be%e0%a6%9b%e0%a6%a1%e0%a6%bc%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a7%ab-%e0%a6%95%e0%a6%bf%e0%a6%b2%e0%a7%8b%e0%a6%ae%e0%a6%bf%e0%a6%9f%e0%a6%be%e0%a6%b0/</link>
+      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%96%e0%a6%be%e0%a6%97%e0%a6%a1%e0%a6%bc%e0%a6%be%e0%a6%9b%e0%a6%a1%e0%a6%bc%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a7%ab-%e0%a6%95%e0%a6%bf%e0%a6%b2%e0%a7%8b%e0%a6%ae%e0%a6%bf%e0%a6%9f%e0%a6%be%e0%a6%b0/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>খাগড়াছড়িতে ৫ কিলোমিটার দীর্ঘ গাঁজার বাগানের সন্ধান</description>
+      <source url="https://paharbarta.com/%e0%a6%96%e0%a6%be%e0%a6%97%e0%a6%a1%e0%a6%bc%e0%a6%be%e0%a6%9b%e0%a6%a1%e0%a6%bc%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a7%ab-%e0%a6%95%e0%a6%bf%e0%a6%b2%e0%a7%8b%e0%a6%ae%e0%a6%bf%e0%a6%9f%e0%a6%be%e0%a6%b0/">পাহাড়বার্তা</source>
+    </item>
+    <item>
+      <title>বান্দরবানের দূর্গম সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান</title>
+      <link>https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%a6%e0%a7%82%e0%a6%b0%e0%a7%8d%e0%a6%97%e0%a6%ae-%e0%a6%b8%e0%a7%87%e0%a6%aa%e0%a7%8d%e0%a6%b0/</link>
+      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%a6%e0%a7%82%e0%a6%b0%e0%a7%8d%e0%a6%97%e0%a6%ae-%e0%a6%b8%e0%a7%87%e0%a6%aa%e0%a7%8d%e0%a6%b0/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>বান্দরবানের দূর্গম সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান</description>
+      <source url="https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%a6%e0%a7%82%e0%a6%b0%e0%a7%8d%e0%a6%97%e0%a6%ae-%e0%a6%b8%e0%a7%87%e0%a6%aa%e0%a7%8d%e0%a6%b0/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>পাঁচ দিনেও উদ্ধার হয়নি কেএনএফের হাতে বন্দি বিজিবি সদস্যসহ ৩ জন</title>
       <link>https://paharbarta.com/%e0%a6%aa%e0%a6%be%e0%a6%81%e0%a6%9a-%e0%a6%a6%e0%a6%bf%e0%a6%a8%e0%a7%87%e0%a6%93-%e0%a6%89%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%af%e0%a6%bc%e0%a6%a8%e0%a6%bf-%e0%a6%95/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%aa%e0%a6%be%e0%a6%81%e0%a6%9a-%e0%a6%a6%e0%a6%bf%e0%a6%a8%e0%a7%87%e0%a6%93-%e0%a6%89%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%af%e0%a6%bc%e0%a6%a8%e0%a6%bf-%e0%a6%95/</guid>
-      <pubDate>Tue, 08 Dec 2026 09:21:25 +0000</pubDate>
-      <enclosure url="https://paharbarta.com/wp-content/uploads/BGB-3-c6af8c-720x405-1.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://paharbarta.com/wp-content/uploads/BGB-3-c6af8c-720x405-1.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/BGB-3-c6af8c-720x405-1.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="পাঁচ দিনেও উদ্ধার হয়নি কেএনএফের হাতে বন্দি বিজিবি সদস্যসহ ৩ জন" /&gt;&lt;/p&gt;&lt;p&gt;বান্দরবানের রুমা সীমান্ত সড়কের নির্মাণ কাজে নিয়োজিত ২৬ ইসিবির একটি দলের সঙ্গে সশস্ত্র সংগঠন কেএনএফের ব্যাপক গোলাগুলির ঘটনায় গত বৃহস্পতিবার থেকে নিখোঁজ থাকা এক বিজিবি সদস্য ও দুই বেসামরিক নাগরিককে ৫দিনেও উদ্ধার করা যায়নি। তারা হলেন, বিজিবি সদস্য ল্যান্স নায়েক মোঃ মোফাজ্জল হোসেন, নিখোঁজ গাড়ি চালক রাঙ&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>পাঁচ দিনেও উদ্ধার হয়নি কেএনএফের হাতে বন্দি বিজিবি সদস্যসহ ৩ জন</description>
       <source url="https://paharbarta.com/%e0%a6%aa%e0%a6%be%e0%a6%81%e0%a6%9a-%e0%a6%a6%e0%a6%bf%e0%a6%a8%e0%a7%87%e0%a6%93-%e0%a6%89%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%af%e0%a6%bc%e0%a6%a8%e0%a6%bf-%e0%a6%95/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>কেএনএফ সংঘাতে বান্দরবানের পর্যটন ব্যবসায়িরা শঙ্কিত</title>
       <link>https://paharbarta.com/%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f%e0%a6%ab-%e0%a6%b8%e0%a6%82%e0%a6%98%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f%e0%a6%ab-%e0%a6%b8%e0%a6%82%e0%a6%98%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87/</guid>
-      <pubDate>Tue, 08 Dec 2026 08:16:11 +0000</pubDate>
-      <enclosure url="https://paharbarta.com/wp-content/uploads/হোটেল-3.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://paharbarta.com/wp-content/uploads/হোটেল-3.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/হোটেল-3.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="কেএনএফ সংঘাতে বান্দরবানের পর্যটন ব্যবসায়িরা শঙ্কিত" /&gt;&lt;/p&gt;&lt;p&gt;চলতি শীত মৌসুমে সামনে রেখে বান্দরবানে পর্যটকদের আগমনকে কেন্দ্র করে পর্যটন সংশ্লিষ্টরা সব ধরণের প্রস্তুতি নিয়ে রাখলেও সীমান্তে কুকি চিন ন্যাশনাল ফ্রন্ট (কেএনএফ) এর হাতে সেনা-বিজিবির ৪ সদস্য নিহত ও ৩ জন আটক থাকার ঘটনায় নিরাপত্তা জনিত কারনে পর্যটকদের মধ্যে আতংক বিরাজ করায় উদ্বিগ্ন পর্যটন খাতসংশ্লিষ্ট ব&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>কেএনএফ সংঘাতে বান্দরবানের পর্যটন ব্যবসায়িরা শঙ্কিত</description>
       <source url="https://paharbarta.com/%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f%e0%a6%ab-%e0%a6%b8%e0%a6%82%e0%a6%98%e0%a6%be%e0%a6%a4%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87/">পাহাড়বার্তা</source>
     </item>
     <item>
-      <title>খাগড়াছড়িতে ৫ কিলোমিটার দীর্ঘ গাঁজার বাগানের সন্ধান</title>
-      <link>https://paharbarta.com/%e0%a6%96%e0%a6%be%e0%a6%97%e0%a6%a1%e0%a6%bc%e0%a6%be%e0%a6%9b%e0%a6%a1%e0%a6%bc%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a7%ab-%e0%a6%95%e0%a6%bf%e0%a6%b2%e0%a7%8b%e0%a6%ae%e0%a6%bf%e0%a6%9f%e0%a6%be%e0%a6%b0/</link>
-      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%96%e0%a6%be%e0%a6%97%e0%a6%a1%e0%a6%bc%e0%a6%be%e0%a6%9b%e0%a6%a1%e0%a6%bc%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a7%ab-%e0%a6%95%e0%a6%bf%e0%a6%b2%e0%a7%8b%e0%a6%ae%e0%a6%bf%e0%a6%9f%e0%a6%be%e0%a6%b0/</guid>
-      <pubDate>Tue, 08 Dec 2026 08:13:16 +0000</pubDate>
-      <enclosure url="https://paharbarta.com/wp-content/uploads/file_000000006858820ab66032e00b451852-copy.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://paharbarta.com/wp-content/uploads/file_000000006858820ab66032e00b451852-copy.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/file_000000006858820ab66032e00b451852-copy.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="খাগড়াছড়িতে ৫ কিলোমিটার দীর্ঘ গাঁজার বাগানের সন্ধান" /&gt;&lt;/p&gt;&lt;p&gt;খাগড়াছড়ির লক্ষ্মীছড়ি উপজেলার দুর্গম এলাকায় খালের দুই পাড়জুড়ে গড়ে তোলা একটি গাঁজার বাগানের সন্ধান পেয়েছে সেনাবাহিনী। আজ ​মঙ্গলবার ভোর ৪টার দিকে সেখানে অভিযান শুরু করা হয়। সংশ্লিষ্টদের ধারণা, অন্তত পাঁচ কিলোমিটার দীর্ঘ এই বাগানের গাছ কাটার কাজ শেষ করতে পুরো দিন লেগে যেতে পারে। ​সেনাবাহিনীর এক কর্মকর্ত&lt;/p&gt;</description>
-      <source url="https://paharbarta.com/%e0%a6%96%e0%a6%be%e0%a6%97%e0%a6%a1%e0%a6%bc%e0%a6%be%e0%a6%9b%e0%a6%a1%e0%a6%bc%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a7%ab-%e0%a6%95%e0%a6%bf%e0%a6%b2%e0%a7%8b%e0%a6%ae%e0%a6%bf%e0%a6%9f%e0%a6%be%e0%a6%b0/">পাহাড়বার্তা</source>
+      <title>অপহৃত ফজর আলীর পরিবারের পাশে বান্দরবান জেলা প্রশাসন</title>
+      <link>https://paharbarta.com/%e0%a6%85%e0%a6%aa%e0%a6%b9%e0%a7%83%e0%a6%a4-%e0%a6%ab%e0%a6%9c%e0%a6%b0-%e0%a6%86%e0%a6%b2%e0%a7%80%e0%a6%b0-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%aa/</link>
+      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%85%e0%a6%aa%e0%a6%b9%e0%a7%83%e0%a6%a4-%e0%a6%ab%e0%a6%9c%e0%a6%b0-%e0%a6%86%e0%a6%b2%e0%a7%80%e0%a6%b0-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%aa/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>অপহৃত ফজর আলীর পরিবারের পাশে বান্দরবান জেলা প্রশাসন</description>
+      <source url="https://paharbarta.com/%e0%a6%85%e0%a6%aa%e0%a6%b9%e0%a7%83%e0%a6%a4-%e0%a6%ab%e0%a6%9c%e0%a6%b0-%e0%a6%86%e0%a6%b2%e0%a7%80%e0%a6%b0-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%aa/">পাহাড়বার্তা</source>
     </item>
     <item>
-      <title>সীমান্তের ঘটনার প্রতিবাদে মানববন্ধনে অপহৃতদের মুক্তিসহ ৭ দাবি</title>
-      <link>https://paharbarta.com/%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%b0-%e0%a6%98%e0%a6%9f%e0%a6%a8%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%bf%e0%a6%ac%e0%a6%be%e0%a6%a6/</link>
-      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%b0-%e0%a6%98%e0%a6%9f%e0%a6%a8%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%bf%e0%a6%ac%e0%a6%be%e0%a6%a6/</guid>
-      <pubDate>Tue, 08 Dec 2026 07:57:24 +0000</pubDate>
-      <enclosure url="https://paharbarta.com/wp-content/uploads/1000750847-scaled.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://paharbarta.com/wp-content/uploads/1000750847-scaled.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/1000750847-scaled.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="সীমান্তের ঘটনার প্রতিবাদে মানববন্ধনে অপহৃতদের মুক্তিসহ ৭ দাবি" /&gt;&lt;/p&gt;&lt;p&gt;বান্দরবানের রুমার হাতিছড়া পাড়ায় ৩ ডিসেম্বর সেনাবাহিনী ও বিজিবির ওপর হামলা, ১ কর্পোরাল ও ৩ বিজিবি সদস্য নিহত এবং ১ বিজিবি সদস্য ও ২ গাড়িচালক অপহরণের ঘটনার প্রতিবাদে রুমায় মানববন্ধন অনুষ্ঠিত হয়েছে। এসময় অপহৃতদের মুক্তিসহ ৭ দফা দাবি জানানো হয়। মঙ্গলবার (৮ ডিসেম্বর) বেলা ১১ টা থেকে দুপুর সাড়ে ব&lt;/p&gt;</description>
-      <source url="https://paharbarta.com/%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87%e0%a6%b0-%e0%a6%98%e0%a6%9f%e0%a6%a8%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%bf%e0%a6%ac%e0%a6%be%e0%a6%a6/">পাহাড়বার্তা</source>
+      <title>কাপ্তাইয়ে পাঁচ দফা দাবিতে বিদ্যুৎ শ্রমিক-কর্মচারীদের বিক্ষোভ সমাবেশ</title>
+      <link>https://paharbarta.com/%e0%a6%95%e0%a6%be%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a6%aa%e0%a6%be%e0%a6%81%e0%a6%9a-%e0%a6%a6%e0%a6%ab%e0%a6%be-%e0%a6%a6%e0%a6%be%e0%a6%ac%e0%a6%bf/</link>
+      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%95%e0%a6%be%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a6%aa%e0%a6%be%e0%a6%81%e0%a6%9a-%e0%a6%a6%e0%a6%ab%e0%a6%be-%e0%a6%a6%e0%a6%be%e0%a6%ac%e0%a6%bf/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>কাপ্তাইয়ে পাঁচ দফা দাবিতে বিদ্যুৎ শ্রমিক-কর্মচারীদের বিক্ষোভ সমাবেশ</description>
+      <source url="https://paharbarta.com/%e0%a6%95%e0%a6%be%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a6%aa%e0%a6%be%e0%a6%81%e0%a6%9a-%e0%a6%a6%e0%a6%ab%e0%a6%be-%e0%a6%a6%e0%a6%be%e0%a6%ac%e0%a6%bf/">পাহাড়বার্তা</source>
     </item>
     <item>
-      <title>বান্দরবানের দূর্গম সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান</title>
-      <link>https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%a6%e0%a7%82%e0%a6%b0%e0%a7%8d%e0%a6%97%e0%a6%ae-%e0%a6%b8%e0%a7%87%e0%a6%aa%e0%a7%8d%e0%a6%b0/</link>
-      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%a6%e0%a7%82%e0%a6%b0%e0%a7%8d%e0%a6%97%e0%a6%ae-%e0%a6%b8%e0%a7%87%e0%a6%aa%e0%a7%8d%e0%a6%b0/</guid>
-      <pubDate>Mon, 07 Dec 2026 12:48:07 +0000</pubDate>
-      <enclosure url="https://paharbarta.com/wp-content/uploads/led-copy.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://paharbarta.com/wp-content/uploads/led-copy.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/led-copy.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="বান্দরবানের দূর্গম সেপ্রুপাড়া টিওবি পরিদর্শন করলেন সেনাপ্রধান" /&gt;&lt;/p&gt;&lt;p&gt;বান্দরবানের রুমা উপজেলার দুর্গম সেপ্রুপাড়া টিওবি (ট্যাকটিক্যাল অপারেটিং বেস) পরিদর্শন করেছেন বাংলাদেশ সেনাবাহিনীর প্রধান জেনারেল ওয়াকার-উজ-জামান। আজ সোমবার (৭ ডিসেম্বর) বিকেল ৩টা ১৫ মিনিটে চট্টগ্রাম সেনানিবাস থেকে হেলিকপ্টারে করে তিনি সেপ্রুপাড়া টিওবিতে পৌঁছান। এ সময় তাঁর সঙ্গে ছিলেন, ২৪ পদাতিক ডিভি&lt;/p&gt;</description>
-      <source url="https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%a6%e0%a7%82%e0%a6%b0%e0%a7%8d%e0%a6%97%e0%a6%ae-%e0%a6%b8%e0%a7%87%e0%a6%aa%e0%a7%8d%e0%a6%b0/">পাহাড়বার্তা</source>
-    </item>
-    <item>
-      <title>স্বাধীনতা ও সার্বভৌমত্বের প্রতি আমাদের আস্থা, আমরা বাংলাদেশি : বম সোশ্যাল কাউন্সিল</title>
-      <link>https://paharbarta.com/%e0%a6%b8%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%a7%e0%a7%80%e0%a6%a8%e0%a6%a4%e0%a6%be-%e0%a6%93-%e0%a6%b8%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a6%ad%e0%a7%8c%e0%a6%ae%e0%a6%a4%e0%a7%8d%e0%a6%ac%e0%a7%87/</link>
-      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b8%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%a7%e0%a7%80%e0%a6%a8%e0%a6%a4%e0%a6%be-%e0%a6%93-%e0%a6%b8%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a6%ad%e0%a7%8c%e0%a6%ae%e0%a6%a4%e0%a7%8d%e0%a6%ac%e0%a7%87/</guid>
-      <pubDate>Mon, 07 Dec 2026 12:31:08 +0000</pubDate>
-      <enclosure url="https://paharbarta.com/wp-content/uploads/লালজার-বম.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://paharbarta.com/wp-content/uploads/লালজার-বম.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/লালজার-বম.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="স্বাধীনতা ও সার্বভৌমত্বের প্রতি আমাদের আস্থা, আমরা বাংলাদেশি : বম সোশ্যাল কাউন্সিল" /&gt;&lt;/p&gt;&lt;p&gt;বাংলাদেশের স্বাধীনতা, সার্বভৌমত্ব ও অখণ্ডতার প্রতি পূর্ণ আস্থা প্রকাশ করে বম জনগোষ্ঠীর নেতারা বলেছেন, তাঁরা বাংলাদেশের নাগরিক এবং সাধারণ বম জনগোষ্ঠীর সবাই কোনো সশস্ত্র সংগঠনের সঙ্গে জড়িত নন। কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) কর্মকাণ্ডের কারণে সাধারণ বম পরিবারগুলোকে নানা ধরনের দুর্ভোগ পোহাতে হচ্ছে &lt;/p&gt;</description>
-      <source url="https://paharbarta.com/%e0%a6%b8%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%a7%e0%a7%80%e0%a6%a8%e0%a6%a4%e0%a6%be-%e0%a6%93-%e0%a6%b8%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a6%ad%e0%a7%8c%e0%a6%ae%e0%a6%a4%e0%a7%8d%e0%a6%ac%e0%a7%87/">পাহাড়বার্তা</source>
+      <title>সীমান্তে সেনা-বিজিবি হত্যা ও ভারতীয় আধিপত্যবাদের প্রতিবাদে বান্দরবানে মানববন্ধন</title>
+      <link>https://paharbarta.com/%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a7%87%e0%a6%a8%e0%a6%be-%e0%a6%ac%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%ac%e0%a6%bf-%e0%a6%b9%e0%a6%a4%e0%a7%8d/</link>
+      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a7%87%e0%a6%a8%e0%a6%be-%e0%a6%ac%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%ac%e0%a6%bf-%e0%a6%b9%e0%a6%a4%e0%a7%8d/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>সীমান্তে সেনা-বিজিবি হত্যা ও ভারতীয় আধিপত্যবাদের প্রতিবাদে বান্দরবানে মানববন্ধন</description>
+      <source url="https://paharbarta.com/%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a7%87%e0%a6%a8%e0%a6%be-%e0%a6%ac%e0%a6%bf%e0%a6%9c%e0%a6%bf%e0%a6%ac%e0%a6%bf-%e0%a6%b9%e0%a6%a4%e0%a7%8d/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>রেমাক্রীতে অর্ধশতাধিক শিক্ষার্থীর পরিচ্ছন্নতা অভিযান</title>
       <link>https://paharbarta.com/%e0%a6%b0%e0%a7%87%e0%a6%ae%e0%a6%be%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%b0%e0%a7%8d%e0%a6%a7%e0%a6%b6%e0%a6%a4%e0%a6%be%e0%a6%a7%e0%a6%bf%e0%a6%95-%e0%a6%b6%e0%a6%bf/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b0%e0%a7%87%e0%a6%ae%e0%a6%be%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%b0%e0%a7%8d%e0%a6%a7%e0%a6%b6%e0%a6%a4%e0%a6%be%e0%a6%a7%e0%a6%bf%e0%a6%95-%e0%a6%b6%e0%a6%bf/</guid>
-      <pubDate>Mon, 07 Dec 2026 11:03:09 +0000</pubDate>
-      <enclosure url="https://paharbarta.com/wp-content/uploads/1000476462.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://paharbarta.com/wp-content/uploads/1000476462.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/1000476462.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="রেমাক্রীতে অর্ধশতাধিক শিক্ষার্থীর পরিচ্ছন্নতা অভিযান" /&gt;&lt;/p&gt;&lt;p&gt;পর্যটনকেন্দ্র রেমাক্রী এলাকার পরিবেশ রক্ষা এবং ডেঙ্গু ও ম্যালেরিয়ার মতো রোগের বিস্তার রোধে পরিচ্ছন্নতা অভিযান চালিয়েছে রোয়াক্যংয়ের অর্ধশতাধিক কোমলমতি শিক্ষার্থী। আজ সোমবার (৭ ডিসেম্বর) ভোর ৬টা থেকে স্থানীয় বেসরকারি উন্নয়ন সংস্থা (এনজিও) হিউম্যানিটারিয়ান ফাউন্ডেশনের শিক্ষা প্রকল্পের উদ্যোগে এই কার্যক&lt;/p&gt;</description>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>রেমাক্রীতে অর্ধশতাধিক শিক্ষার্থীর পরিচ্ছন্নতা অভিযান</description>
       <source url="https://paharbarta.com/%e0%a6%b0%e0%a7%87%e0%a6%ae%e0%a6%be%e0%a6%95%e0%a7%8d%e0%a6%b0%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%85%e0%a6%b0%e0%a7%8d%e0%a6%a7%e0%a6%b6%e0%a6%a4%e0%a6%be%e0%a6%a7%e0%a6%bf%e0%a6%95-%e0%a6%b6%e0%a6%bf/">পাহাড়বার্তা</source>
     </item>
     <item>
-      <title>তিন দিনেও উদ্ধার হয়নি কেএনএফের হাতে বন্দি ৩ জন</title>
-      <link>https://paharbarta.com/%e0%a6%a4%e0%a6%bf%e0%a6%a8-%e0%a6%a6%e0%a6%bf%e0%a6%a8%e0%a7%87%e0%a6%93-%e0%a6%89%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%af%e0%a6%bc%e0%a6%a8%e0%a6%bf-%e0%a6%95%e0%a7%87/</link>
-      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%a4%e0%a6%bf%e0%a6%a8-%e0%a6%a6%e0%a6%bf%e0%a6%a8%e0%a7%87%e0%a6%93-%e0%a6%89%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%af%e0%a6%bc%e0%a6%a8%e0%a6%bf-%e0%a6%95%e0%a7%87/</guid>
-      <pubDate>Sun, 06 Dec 2026 11:41:03 +0000</pubDate>
-      <enclosure url="https://paharbarta.com/wp-content/uploads/BGB-3-c6af8c-720x405-1.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://paharbarta.com/wp-content/uploads/BGB-3-c6af8c-720x405-1.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/BGB-3-c6af8c-720x405-1.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="তিন দিনেও উদ্ধার হয়নি কেএনএফের হাতে বন্দি ৩ জন" /&gt;&lt;/p&gt;&lt;p&gt;বান্দরবানের রুমা সীমান্ত সড়কের নির্মাণ কাজে নিয়োজিত ২৬ ইসিবির একটি দলের সঙ্গে সশস্ত্র সংগঠন কেএনএফের ব্যাপক গোলাগুলির ঘটনায় গত বৃহস্পতিবার থেকে নিখোঁজ থাকা এক বিজিবি সদস্য ও দুই বেসামরিক নাগরিককে উদ্ধার করা যায়নি। তারা হলেন, বিজিবি সদস্য ল্যান্স নায়েক মোঃ মোফাজ্জল হোসেন, নিখোঁজ গাড়ি চালক রাঙামাটির &lt;/p&gt;</description>
-      <source url="https://paharbarta.com/%e0%a6%a4%e0%a6%bf%e0%a6%a8-%e0%a6%a6%e0%a6%bf%e0%a6%a8%e0%a7%87%e0%a6%93-%e0%a6%89%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%af%e0%a6%bc%e0%a6%a8%e0%a6%bf-%e0%a6%95%e0%a7%87/">পাহাড়বার্তা</source>
+      <title>সীমান্তে হত্যার ঘটনার প্রতিবাদে বান্দরবানে বিক্ষোভ সমাবেশ</title>
+      <link>https://paharbarta.com/%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87-%e0%a6%b9%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0-%e0%a6%98%e0%a6%9f%e0%a6%a8%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d/</link>
+      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87-%e0%a6%b9%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0-%e0%a6%98%e0%a6%9f%e0%a6%a8%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>সীমান্তে হত্যার ঘটনার প্রতিবাদে বান্দরবানে বিক্ষোভ সমাবেশ</description>
+      <source url="https://paharbarta.com/%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87-%e0%a6%b9%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b0-%e0%a6%98%e0%a6%9f%e0%a6%a8%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d/">পাহাড়বার্তা</source>
     </item>
     <item>
-      <title>থানচিতে আইনশৃঙ্খলা পরিস্থিতি স্বাভাবিক, পর্যটক ভ্রমণে নেই বাধা</title>
-      <link>https://paharbarta.com/%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%9a%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%86%e0%a6%87%e0%a6%a8%e0%a6%b6%e0%a7%83%e0%a6%99%e0%a7%8d%e0%a6%96%e0%a6%b2%e0%a6%be-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%b8%e0%a7%8d/</link>
-      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%9a%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%86%e0%a6%87%e0%a6%a8%e0%a6%b6%e0%a7%83%e0%a6%99%e0%a7%8d%e0%a6%96%e0%a6%b2%e0%a6%be-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%b8%e0%a7%8d/</guid>
-      <pubDate>Sun, 06 Dec 2026 11:33:00 +0000</pubDate>
-      <enclosure url="https://paharbarta.com/wp-content/uploads/নৌকা.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://paharbarta.com/wp-content/uploads/নৌকা.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/নৌকা.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="থানচিতে আইনশৃঙ্খলা পরিস্থিতি স্বাভাবিক, পর্যটক ভ্রমণে নেই বাধা" /&gt;&lt;/p&gt;&lt;p&gt;বান্দরবানের থানচি উপজেলার সার্বিক আইনশৃঙ্খলা পরিস্থিতি সম্পূর্ণ স্বাভাবিক রয়েছে। উপজেলায় জনসাধারনের কোনো ধরনের আতঙ্কের কারণ নেই এবং পর্যটকদের ভ্রমণে কোনো সমস্যা ও হবে না বলে জানিয়েছে স্থানীয় প্রশাসন ও আইনশৃঙ্খলা রক্ষাকারী বাহিনী। আজ রবিবার (০৬ ডিসেম্বর) সকালে উপজেলা প্রশাসনের আয়োজনের আসন্ন শহীদ বুদ্&lt;/p&gt;</description>
-      <source url="https://paharbarta.com/%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%9a%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%86%e0%a6%87%e0%a6%a8%e0%a6%b6%e0%a7%83%e0%a6%99%e0%a7%8d%e0%a6%96%e0%a6%b2%e0%a6%be-%e0%a6%aa%e0%a6%b0%e0%a6%bf%e0%a6%b8%e0%a7%8d/">পাহাড়বার্তা</source>
+      <title>রাঙামাটিতে সরকারি জমি অবৈধ দখলমুক্ত করল বিএনপি</title>
+      <link>https://paharbarta.com/%e0%a6%b0%e0%a6%be%e0%a6%99%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%9f%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%9c%e0%a6%ae%e0%a6%bf-%e0%a6%85%e0%a6%ac/</link>
+      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b0%e0%a6%be%e0%a6%99%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%9f%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%9c%e0%a6%ae%e0%a6%bf-%e0%a6%85%e0%a6%ac/</guid>
+      <pubDate>Wed, 09 Dec 2026 16:09:52 +0000</pubDate>
+      <description>রাঙামাটিতে সরকারি জমি অবৈধ দখলমুক্ত করল বিএনপি</description>
+      <source url="https://paharbarta.com/%e0%a6%b0%e0%a6%be%e0%a6%99%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%9f%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%bf-%e0%a6%9c%e0%a6%ae%e0%a6%bf-%e0%a6%85%e0%a6%ac/">পাহাড়বার্তা</source>
     </item>
   </channel>
 </rss>
