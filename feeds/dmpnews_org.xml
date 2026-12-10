@@ -1,90 +1,92 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>ডিএমপি নিউজ - আরএসএস ফিড</title>
     <link>https://dmpnews.org</link>
     <description>ডিএমপি নিউজ এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Thu, 10 Dec 2026 06:38:14 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 23:51:42 +0000</lastBuildDate>
     <item>
-      <title>ডিএমপিতে সহকারী পুলিশ কমিশনার পদমর্যাদার ১০ কর্মকর্তার পদায়ন</title>
-      <link>https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%b9%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%80-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6-%e0%a6%95%e0%a6%ae-65/</link>
-      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%b9%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%80-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6-%e0%a6%95%e0%a6%ae-65/</guid>
-      <pubDate>Thu, 10 Dec 2026 06:27:53 +0000</pubDate>
-      <description>ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) সহকারী পুলিশ কমিশনার পদমর্যাদার ১০ জন কর্মকর্তাকে নতুন কর্মস্থলে পদায়ন করা হয়েছে। পদায়নকৃত কর্মকর্তারা হলেন- ঢাকা মেট্রোপলিটন পুলিশের মিডিয়া অ্যান্ড পাবলিক রিলেশনস্ বিভাগের সহকারী পুলিশ কমিশনার আরিফা আখতার প্রীতিকে ট্রাফিক-উত্তরা বিভাগের ট্রাফিক-উত্তরা পূর্ব জোনের স</description>
-      <source url="https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%b9%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%80-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6-%e0%a6%95%e0%a6%ae-65/">ডিএমপি নিউজ</source>
+      <title>মোহাম্মদপুরে বৈষম্যবিরোধী মামলার এজাহারনামীয় আসামিসহ কার্যক্রম নিষিদ্ধ আওয়ামী লীগের পাঁচ সদস্য গ্রেফতার</title>
+      <link>https://dmpnews.org/%e0%a6%ae%e0%a7%8b%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a7%8d%e0%a6%ae%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%ac%e0%a7%88%e0%a6%b7%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%bf%e0%a6%b0%e0%a7%8b/</link>
+      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%ae%e0%a7%8b%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a7%8d%e0%a6%ae%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%ac%e0%a7%88%e0%a6%b7%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%bf%e0%a6%b0%e0%a7%8b/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:59:29 +0000</pubDate>
+      <description>রাজধানীর মোহাম্মদপুরে বৈষম্যবিরোধী মামলার এজাহারনামীয় আসামিসহ কার্যক্রম নিষিদ্ধ আওয়ামী লীগের পাঁচ সদস্যকে গ্রেফতার করেছে মোহাম্মদপুর থানা পুলিশ। গ্রেফতারকৃতরা হলো-১। মোঃ রিয়াজুর রহমান তামিম (৫০) ২। ওয়াবাইদুল হক পলাশ (৩৮) ৩। মোঃ শামিম রহমান ওরফে শিমুল (৪৮) ৪। মোঃ রাকিব মোল্লা (৩১) ও ৫। মোঃ নুরে আলম (</description>
+      <source url="https://dmpnews.org/%e0%a6%ae%e0%a7%8b%e0%a6%b9%e0%a6%be%e0%a6%ae%e0%a7%8d%e0%a6%ae%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%ac%e0%a7%88%e0%a6%b7%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%bf%e0%a6%b0%e0%a7%8b/">ডিএমপি নিউজ</source>
     </item>
     <item>
-      <title>ডিএমপির অভিযানে গত ২৪ ঘণ্টায় গ্রেফতার ৪৮১, মামলা ৫১</title>
-      <link>https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%97%e0%a6%a4-%e0%a7%a8%e0%a7%aa-%e0%a6%98%e0%a6%a3%e0%a7%8d-162/</link>
-      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%97%e0%a6%a4-%e0%a7%a8%e0%a7%aa-%e0%a6%98%e0%a6%a3%e0%a7%8d-162/</guid>
-      <pubDate>Thu, 10 Dec 2026 03:38:32 +0000</pubDate>
-      <description>রাজধানীতে ঢাকা মেট্রোপলিটন পুলিশের নিয়মিত অভিযানে গত ২৪ ঘণ্টায় ৪৮১ জন গ্রেফতার হয়েছে। একই সময়ে ৫১ টি মামলা দায়ের করা হয়েছে। গ্রেফতারকৃতদের মধ্যে রমনা বিভাগ ২৭ জন, লালবাগ বিভাগ ৩৭ জন, ওয়ারী বিভাগ ৪৬ জন, মতিঝিল বিভাগ ৫৩ জন, তেজগাঁও বিভাগ ৮৬ জন, মিরপুর বিভাগ ১৪২ জন, গুলশান বিভাগ ৪৪ জন উত্তরা বিভাগ ৩৭ জ</description>
-      <source url="https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%8f%e0%a6%ae%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%97%e0%a6%a4-%e0%a7%a8%e0%a7%aa-%e0%a6%98%e0%a6%a3%e0%a7%8d-162/">ডিএমপি নিউজ</source>
+      <title>ডিএমপি কমিশনারের সাথে জাইকা প্রতিনিধিদলের সৌজন্য সাক্ষাৎ</title>
+      <link>https://dmpnews.org/__trashed-24/</link>
+      <guid isPermaLink="true">https://dmpnews.org/__trashed-24/</guid>
+      <pubDate>Thu, 10 Dec 2026 16:30:04 +0000</pubDate>
+      <enclosure url="https://dmpnews.org/wp-content/uploads/2026/12/30-2.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://dmpnews.org/wp-content/uploads/2026/12/30-2.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://dmpnews.org/wp-content/uploads/2026/12/30-2.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="ডিএমপি কমিশনারের সাথে জাইকা প্রতিনিধিদলের সৌজন্য সাক্ষাৎ" /&gt;&lt;/p&gt;&lt;p&gt;ঢাকা মেট্রোপলিটন পুলিশ কমিশনার মোসলেহ্ উদ্দিন আহমদ, বিপিএম-সেবা-এর সাথে সৌজন্য সাক্ষাৎ করেছেন জাপান আন্তর্জাতিক সহযোগিতা সংস্থার (জাইকা) প্রতিনিধিদলের সদস্যরা। বৃহস্পতিবার (১০ ডিসেম্বর ২০২৬) দুপুর ১২:৩০ ঘটিকায় ডিএমপি কমিশনারের কার্যালয়ে এ সৌজন্য সাক্ষাৎ অনুষ্ঠিত হয়। সাক্ষাৎকালে ঢাকা মহানগরীর সার্বিক&lt;/p&gt;</description>
+      <source url="https://dmpnews.org/__trashed-24/">ডিএমপি নিউজ</source>
     </item>
     <item>
-      <title>এসআরইউ’র রিসার্চ অ্যান্ড ডেভেলপমেন্ট বিভাগের অভিযানে যুবলীগ ও ছাত্রলীগের দুই নেতা গ্রেফতার</title>
-      <link>https://dmpnews.org/%e0%a6%8f%e0%a6%b8%e0%a6%86%e0%a6%b0%e0%a6%87%e0%a6%89%e0%a6%b0-%e0%a6%b0%e0%a6%bf%e0%a6%b8%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%9a-%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a1/</link>
-      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%8f%e0%a6%b8%e0%a6%86%e0%a6%b0%e0%a6%87%e0%a6%89%e0%a6%b0-%e0%a6%b0%e0%a6%bf%e0%a6%b8%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%9a-%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a1/</guid>
-      <pubDate>Wed, 09 Dec 2026 17:00:35 +0000</pubDate>
-      <description>নিষিদ্ধ ঘোষিত সংগঠনের কার্যক্রমে সম্পৃক্ততা, নাশকতামূলক কর্মকাণ্ডে জড়িত থাকা এবং অর্থায়নের অভিযোগে বাংলাদেশ আওয়ামী যুবলীগ ও ছাত্রলীগের দুই নেতাকে গ্রেফতার করেছে ঢাকা মেট্রোপলিটন পুলিশের স্পেশাল রেসপন্স ইউনিটের (এসআরইউ) রিসার্চ অ্যান্ড ডেভেলপমেন্ট বিভাগ। গ্রেফতারকৃতরা হলো-১। বাংলাদেশ আওয়ামী যুবলীগ কে</description>
-      <source url="https://dmpnews.org/%e0%a6%8f%e0%a6%b8%e0%a6%86%e0%a6%b0%e0%a6%87%e0%a6%89%e0%a6%b0-%e0%a6%b0%e0%a6%bf%e0%a6%b8%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%9a-%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a1/">ডিএমপি নিউজ</source>
+      <title>বাংলাদেশ পুলিশের সদস্যদের জন্য শরিয়াহভিত্তিক মোটরসাইকেল অর্থায়ন সুবিধা চালু করল কমিউনিটি ব্যাংক</title>
+      <link>https://dmpnews.org/%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a6%a6%e0%a6%b8%e0%a7%8d%e0%a6%af%e0%a6%a6/</link>
+      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a6%a6%e0%a6%b8%e0%a7%8d%e0%a6%af%e0%a6%a6/</guid>
+      <pubDate>Thu, 10 Dec 2026 15:08:38 +0000</pubDate>
+      <description>বাংলাদেশ পুলিশের সদস্যদের কল্যাণ ও পেশাগত দায়িত্ব পালনে সহযোগিতার লক্ষ্যে শরিয়াহভিত্তিক মোটরসাইকেল অর্থায়ন সুবিধা চালু করেছে কমিউনিটি ব্যাংক বাংলাদেশ পিএলসি। রাজধানীর রাজারবাগ প্যারেড গ্রাউন্ডে আয়োজিত অনুষ্ঠানে প্রধান অতিথি হিসেবে উপস্থিত থেকে এ উদ্যোগের উদ্বোধন করেন বাংলাদেশ পুলিশের আইজিপি ও কমিউনি</description>
+      <source url="https://dmpnews.org/%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6%e0%a7%87%e0%a6%b0-%e0%a6%b8%e0%a6%a6%e0%a6%b8%e0%a7%8d%e0%a6%af%e0%a6%a6/">ডিএমপি নিউজ</source>
     </item>
     <item>
-      <title>যাত্রাবাড়ী থানা পুলিশের অভিযানে নিষিদ্ধ সংগঠন ছাত্রলীগের এক নেতা গ্রেফতার</title>
-      <link>https://dmpnews.org/%e0%a6%af%e0%a6%be%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a6%a1%e0%a6%bc%e0%a7%80-%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6%e0%a7%87-71/</link>
-      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%af%e0%a6%be%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a6%a1%e0%a6%bc%e0%a7%80-%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6%e0%a7%87-71/</guid>
-      <pubDate>Wed, 09 Dec 2026 16:59:00 +0000</pubDate>
-      <description>রাজধানীর শনিরআখড়া এলাকা থেকে নিষিদ্ধ সংগঠন ছাত্রলীগের এক নেতাকে গ্রেফতার করেছে ঢাকা মেট্রোপলিটন পুলিশের যাত্রাবাড়ী থানা পুলিশ। গ্রেফতারকৃত ব্যক্তির নাম-সাকিবুল হাসান নিলয় (৩০)। যাত্রাবাড়ী থানা সূত্রে জানা যায়, বুধবার (৯ ডিসেম্বর ) রাত আনুমানিক ০৭:৪৫ ঘটিকায় যাত্রাবাড়ী থানাধীন শনিরআখড়া এলাকায় অভিযান প</description>
-      <source url="https://dmpnews.org/%e0%a6%af%e0%a6%be%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a6%a1%e0%a6%bc%e0%a7%80-%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6%e0%a7%87-71/">ডিএমপি নিউজ</source>
+      <title>বিস্ফোরক মামলায় নিষিদ্ধ ঘোষিত ছাত্রলীগের সক্রিয় কর্মী গ্রেফতার</title>
+      <link>https://dmpnews.org/%e0%a6%ac%e0%a6%bf%e0%a6%b8%e0%a7%8d%e0%a6%ab%e0%a7%8b%e0%a6%b0%e0%a6%95-%e0%a6%ae%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%a8%e0%a6%bf%e0%a6%b7%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%a7/</link>
+      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%ac%e0%a6%bf%e0%a6%b8%e0%a7%8d%e0%a6%ab%e0%a7%8b%e0%a6%b0%e0%a6%95-%e0%a6%ae%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%a8%e0%a6%bf%e0%a6%b7%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%a7/</guid>
+      <pubDate>Thu, 10 Dec 2026 11:15:30 +0000</pubDate>
+      <description>রাজধানীর কলাবাগানে ককটেল বিস্ফোরণের ঘটনায় দায়েরকৃত মামলায় নিষিদ্ধঘোষিত সংগঠন ছাত্রলীগের এক সক্রিয় কর্মীকে গ্রেফতার করেছে ডিএমপির কলাবাগান থানা পুলিশ। গ্রেফতারকৃতের নাম- মোহাম্মদ রেজওয়ানুল করিম খাঁন (৩১)। মঙ্গলবার (৯ ডিসেম্বর ২০২৬) রাত আনুমানিক ১১:৩০ ঘটিকায় কলাবাগান থানাধীন হাতিরপুল এলাকা থেকে তাকে গ</description>
+      <source url="https://dmpnews.org/%e0%a6%ac%e0%a6%bf%e0%a6%b8%e0%a7%8d%e0%a6%ab%e0%a7%8b%e0%a6%b0%e0%a6%95-%e0%a6%ae%e0%a6%be%e0%a6%ae%e0%a6%b2%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%a8%e0%a6%bf%e0%a6%b7%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%a7/">ডিএমপি নিউজ</source>
     </item>
     <item>
-      <title>ডিবি মতিঝিল বিভাগের পৃথক অভিযানে ১৪ হাজার পিস ইয়াবাসহ গ্রেফতার চার</title>
-      <link>https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%ac%e0%a6%bf-%e0%a6%ae%e0%a6%a4%e0%a6%bf%e0%a6%9d%e0%a6%bf%e0%a6%b2-%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a7%83%e0%a6%a5%e0%a6%95/</link>
-      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%ac%e0%a6%bf-%e0%a6%ae%e0%a6%a4%e0%a6%bf%e0%a6%9d%e0%a6%bf%e0%a6%b2-%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a7%83%e0%a6%a5%e0%a6%95/</guid>
-      <pubDate>Wed, 09 Dec 2026 16:53:10 +0000</pubDate>
-      <description>রাজধানীতে পৃথক অভিযান পরিচালনা করে ১৪ হাজার পিস ইয়াবা ট্যাবলেটসহ চারজন মাদক কারবারিকে গ্রেফতার করেছে ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) গোয়েন্দা-মতিঝিল বিভাগ। গ্রেফারকৃতরা হলো-১। মোঃ ফরিদ খান ওরফে সাজ্জাদ (২৩) ২। মোঃ হিমেল মিয়া (২৮) ৩। ইয়াসিন আরাফাত ওরফে রাকিব (২৪) ও ৪। আলী আক্কাস (২০)। ডিবি মতিঝিল ব</description>
-      <source url="https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%ac%e0%a6%bf-%e0%a6%ae%e0%a6%a4%e0%a6%bf%e0%a6%9d%e0%a6%bf%e0%a6%b2-%e0%a6%ac%e0%a6%bf%e0%a6%ad%e0%a6%be%e0%a6%97%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a7%83%e0%a6%a5%e0%a6%95/">ডিএমপি নিউজ</source>
+      <title>ডিবি গুলশানের অভিযানে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ওয়ার্ড সহসভাপতি গ্রেফতার</title>
+      <link>https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%ac%e0%a6%bf-%e0%a6%97%e0%a7%81%e0%a6%b2%e0%a6%b6%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%95%e0%a6%be-2/</link>
+      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%ac%e0%a6%bf-%e0%a6%97%e0%a7%81%e0%a6%b2%e0%a6%b6%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%95%e0%a6%be-2/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:58:55 +0000</pubDate>
+      <description>রাজধানীর ভাটারা এলাকা থেকে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের ১৭ নম্বর ওয়ার্ডের সহসভাপতি আক্কাছ শেখ ওরফে আক্কাছ মিয়াকে গ্রেফতার করেছে ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) গোয়েন্দা গুলশান বিভাগ।   বুধবার (১০ ডিসেম্বর ২০২৬) রাত আনুমানিক ১২টা ৩০ মিনিটে ভাটারা থানাধীন প্রগতি সরণি এলাকা থেকে তাকে গ্রেফতার করা হ</description>
+      <source url="https://dmpnews.org/%e0%a6%a1%e0%a6%bf%e0%a6%ac%e0%a6%bf-%e0%a6%97%e0%a7%81%e0%a6%b2%e0%a6%b6%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%95%e0%a6%be-2/">ডিএমপি নিউজ</source>
     </item>
     <item>
-      <title>এসআরইউ’র অভিযানে কদমতলী থানা আওয়ামী লীগের সহ-সভাপতি গ্রেফতার</title>
-      <link>https://dmpnews.org/%e0%a6%8f%e0%a6%b8%e0%a6%86%e0%a6%b0%e0%a6%87%e0%a6%89%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%95%e0%a6%a6%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a7%80/</link>
-      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%8f%e0%a6%b8%e0%a6%86%e0%a6%b0%e0%a6%87%e0%a6%89%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%95%e0%a6%a6%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a7%80/</guid>
-      <pubDate>Wed, 09 Dec 2026 16:48:59 +0000</pubDate>
-      <description>কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সক্রিয় সদস্য ও কদমতলী থানার ৫২ নম্বর ওয়ার্ড আওয়ামী লীগের সহ-সভাপতি মনিরুজ্জামান মনিরকে (৪৭) গ্রেফতার করেছে ঢাকা মেট্রোপলিটন পুলিশের স্পেশাল রেসপন্স ইউনিট (এসআরইউ)। এসআরইউ সূত্রে জানা যায়, বুধবার (৯ ডিসেম্বর) বিকাল ০৪:০৫ ঘটিকায় গোপন সংবাদের ভিত্তিতে এসআরইউ’র ইনভেস্টিগেশ</description>
-      <source url="https://dmpnews.org/%e0%a6%8f%e0%a6%b8%e0%a6%86%e0%a6%b0%e0%a6%87%e0%a6%89%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%95%e0%a6%a6%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a7%80/">ডিএমপি নিউজ</source>
+      <title>ওয়ারী থেকে ৪ হাজার পিস ইয়াবাসহ এক মাদক কারবারিকে গ্রেফতার করেছে ডিবি উত্তরা বিভাগ</title>
+      <link>https://dmpnews.org/%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0%e0%a7%80-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%aa-%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a6%bf%e0%a6%b8-%e0%a6%87%e0%a6%af/</link>
+      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0%e0%a7%80-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%aa-%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a6%bf%e0%a6%b8-%e0%a6%87%e0%a6%af/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:47:37 +0000</pubDate>
+      <description>রাজধানীর ওয়ারী থানা এলাকা থেকে চার হাজার পিস ইয়াবাসহ মোঃ মাহাবুব (৫৫) নামে এক মাদক কারবারিকে গ্রেফতার করেছে ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) গোয়েন্দা (ডিবি) উত্তরা বিভাগ। বুধবার (৯ ডিসেম্বর ২০২৬) দুপুর ১টা ৩৫ মিনিটে ডিবি উত্তরা বিভাগের একটি দল অভিযান চালিয়ে তাকে গ্রেফতার করে। ডিবি উত্তরা বিভাগ সূত্</description>
+      <source url="https://dmpnews.org/%e0%a6%93%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%b0%e0%a7%80-%e0%a6%a5%e0%a7%87%e0%a6%95%e0%a7%87-%e0%a7%aa-%e0%a6%b9%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a6%bf%e0%a6%b8-%e0%a6%87%e0%a6%af/">ডিএমপি নিউজ</source>
     </item>
     <item>
-      <title>আজিমপুরে অসুস্থ বৃদ্ধা মাকে ফেলে গেলেন সন্তানেরা, উদ্ধার করে বৃদ্ধাশ্রমে পাঠানোর ব্যবস্থা করল লালবাগ থানা পুলিশ</title>
-      <link>https://dmpnews.org/%e0%a6%86%e0%a6%9c%e0%a6%bf%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%85%e0%a6%b8%e0%a7%81%e0%a6%b8%e0%a7%8d%e0%a6%a5-%e0%a6%ac%e0%a7%83%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be-%e0%a6%ae/</link>
-      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%86%e0%a6%9c%e0%a6%bf%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%85%e0%a6%b8%e0%a7%81%e0%a6%b8%e0%a7%8d%e0%a6%a5-%e0%a6%ac%e0%a7%83%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be-%e0%a6%ae/</guid>
-      <pubDate>Wed, 09 Dec 2026 14:59:40 +0000</pubDate>
-      <description>রাজধানীর আজিমপুর সরকারি কোয়ার্টার এলাকা থেকে অসুস্থ ও অসহায় ৮৫ বছর বয়সী এক বৃদ্ধাকে উদ্ধার করে বৃদ্ধাশ্রমে পাঠানোর ব্যবস্থা করেছে লালবাগ থানা পুলিশ। লালবাগ থানা সূত্রে জানা যায়, বুধবার (৯ ডিসেম্বর) সকাল ০৮:৪৫ ঘটিকায় আজিমপুর সরকারি কোয়ার্টারের বি জোনের ২২ নম্বর ভবনের পাশে ফুটপাতে এক বৃদ্ধাকে পড়ে থাকত</description>
-      <source url="https://dmpnews.org/%e0%a6%86%e0%a6%9c%e0%a6%bf%e0%a6%ae%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%85%e0%a6%b8%e0%a7%81%e0%a6%b8%e0%a7%8d%e0%a6%a5-%e0%a6%ac%e0%a7%83%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be-%e0%a6%ae/">ডিএমপি নিউজ</source>
+      <title>মাতুয়াইল চেকপোস্টে নয় কেজি গাঁজাসহ মোটরসাইকেল উদ্ধার</title>
+      <link>https://dmpnews.org/%e0%a6%ae%e0%a6%be%e0%a6%a4%e0%a7%81%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%87%e0%a6%b2-%e0%a6%9a%e0%a7%87%e0%a6%95%e0%a6%aa%e0%a7%8b%e0%a6%b8%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%a8%e0%a6%af%e0%a6%bc/</link>
+      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%ae%e0%a6%be%e0%a6%a4%e0%a7%81%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%87%e0%a6%b2-%e0%a6%9a%e0%a7%87%e0%a6%95%e0%a6%aa%e0%a7%8b%e0%a6%b8%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%a8%e0%a6%af%e0%a6%bc/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:43:46 +0000</pubDate>
+      <description>রাজধানীর যাত্রাবাড়ী থানাধীন মাতুয়াইল এলাকায় চেকপোস্ট পরিচালনাকালে ৯ (নয়) কেজি গাঁজাসহ একটি মোটরসাইকেল উদ্ধার করেছে ডিএমপির ট্রাফিক-ওয়ারী বিভাগের ট্রাফিক-ডেমরা জোন পুলিশ।   বৃহস্পতিবার (১০ ডিসেম্বর ২০২৬) সকাল আনুমানিক ০৯:০০ ঘটিকায় যাত্রাবাড়ী থানাধীন মাতুয়াইল মেডিকেল ইউলুপ-২ এলাকায় ট্রাফিক-ডেমরা জোনের</description>
+      <source url="https://dmpnews.org/%e0%a6%ae%e0%a6%be%e0%a6%a4%e0%a7%81%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%87%e0%a6%b2-%e0%a6%9a%e0%a7%87%e0%a6%95%e0%a6%aa%e0%a7%8b%e0%a6%b8%e0%a7%8d%e0%a6%9f%e0%a7%87-%e0%a6%a8%e0%a6%af%e0%a6%bc/">ডিএমপি নিউজ</source>
     </item>
     <item>
-      <title>নিখোঁজ দীপক শর্মার সন্ধান চায় পরিবার</title>
-      <link>https://dmpnews.org/%e0%a6%a8%e0%a6%bf%e0%a6%96%e0%a7%8b%e0%a6%81%e0%a6%9c-%e0%a6%a6%e0%a7%80%e0%a6%aa%e0%a6%95-%e0%a6%b6%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a6%be%e0%a6%b0-%e0%a6%b8%e0%a6%a8%e0%a7%8d%e0%a6%a7%e0%a6%be/</link>
-      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%a8%e0%a6%bf%e0%a6%96%e0%a7%8b%e0%a6%81%e0%a6%9c-%e0%a6%a6%e0%a7%80%e0%a6%aa%e0%a6%95-%e0%a6%b6%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a6%be%e0%a6%b0-%e0%a6%b8%e0%a6%a8%e0%a7%8d%e0%a6%a7%e0%a6%be/</guid>
-      <pubDate>Wed, 09 Dec 2026 13:00:03 +0000</pubDate>
-      <description>গাজীপুরের টঙ্গী পূর্ব থানা এলাকা থেকে দীপক শর্মা (৪৮) নামে এক ব্যক্তি নিখোঁজ হয়েছেন। নিখোঁজ ব্যক্তির সন্ধান পেতে পরিবারের পক্ষ থেকে সবার সহযোগিতা কামনা করেছে টঙ্গী পূর্ব থানা পুলিশ। টঙ্গী পূর্ব থানা সূত্রে জানা যায়, গত ৪ ডিসেম্বর ২০২৬ দুপুর ১২:৩০ ঘটিকায় টঙ্গী পূর্ব থানার মধুমিতা রোড এলাকা থেকে নিখোঁ</description>
-      <source url="https://dmpnews.org/%e0%a6%a8%e0%a6%bf%e0%a6%96%e0%a7%8b%e0%a6%81%e0%a6%9c-%e0%a6%a6%e0%a7%80%e0%a6%aa%e0%a6%95-%e0%a6%b6%e0%a6%b0%e0%a7%8d%e0%a6%ae%e0%a6%be%e0%a6%b0-%e0%a6%b8%e0%a6%a8%e0%a7%8d%e0%a6%a7%e0%a6%be/">ডিএমপি নিউজ</source>
+      <title>সূত্রাপুরে স্বর্ণ ব্যবসায়ীর টাকা ডাকাতির ঘটনায় আন্তঃজেলা ডাকাত দলের ছয় সদস্য গ্রেফতার, অস্ত্র উদ্ধার</title>
+      <link>https://dmpnews.org/%e0%a6%b8%e0%a7%82%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%b8%e0%a7%8d%e0%a6%ac%e0%a6%b0%e0%a7%8d%e0%a6%a3-%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%b8%e0%a6%be/</link>
+      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%b8%e0%a7%82%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%b8%e0%a7%8d%e0%a6%ac%e0%a6%b0%e0%a7%8d%e0%a6%a3-%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%b8%e0%a6%be/</guid>
+      <pubDate>Thu, 10 Dec 2026 10:26:01 +0000</pubDate>
+      <description>রাজধানীর সূত্রাপুরে স্বর্ণ ব্যবসায়ীর ১ লাখ ৪০ হাজার টাকা ডাকাতির ঘটনায় আন্তঃজেলা ডাকাত দলের ছয় সদস্যকে গ্রেফতার করেছে ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) সূত্রাপুর থানা পুলিশ।  বুধবার (৯ ডিসেম্বর ২০২৬) সূত্রাপুর থানাধীন ঋষিকেশ দাস রোড এলাকায় বিশেষ অভিযান পরিচালনা করে তাদের গ্রেফতার করা হয়।    গ্রেফতার</description>
+      <source url="https://dmpnews.org/%e0%a6%b8%e0%a7%82%e0%a6%a4%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%b8%e0%a7%8d%e0%a6%ac%e0%a6%b0%e0%a7%8d%e0%a6%a3-%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%ac%e0%a6%b8%e0%a6%be/">ডিএমপি নিউজ</source>
     </item>
     <item>
-      <title>উত্তরা পূর্ব থানা পুলিশের অভিযানে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের সক্রিয় সদস্য গ্রেফতার</title>
-      <link>https://dmpnews.org/%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a6%be-%e0%a6%aa%e0%a7%82%e0%a6%b0%e0%a7%8d%e0%a6%ac-%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6%e0%a7%87-16/</link>
-      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a6%be-%e0%a6%aa%e0%a7%82%e0%a6%b0%e0%a7%8d%e0%a6%ac-%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6%e0%a7%87-16/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:35:27 +0000</pubDate>
-      <description>রাজধানীর দক্ষিণখান এলাকা থেকে কার্যক্রম নিষিদ্ধ আওয়ামী লীগের একজন সক্রিয় সদস্যকে গ্রেফতার করেছে ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) উত্তরা পূর্ব থানা পুলিশ।    গ্রেফতারকৃতের নাম- মোঃ বেল্লাল মৃধা (৫৩)।   উত্তরা পূর্ব থানা সূত্রে জানা যায়, গোপন সংবাদের ভিত্তিতে (৯ ডিসেম্বর) সকাল আনুমানিক ১০ টা ৩০ মিনিট</description>
-      <source url="https://dmpnews.org/%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a6%be-%e0%a6%aa%e0%a7%82%e0%a6%b0%e0%a7%8d%e0%a6%ac-%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6%e0%a7%87-16/">ডিএমপি নিউজ</source>
+      <title>ট্রাফিক আইন লঙ্ঘনের অভিযোগে গত ২৪ ঘন্টায় ডিএমপি’র ২৭০০ টি মামলা</title>
+      <link>https://dmpnews.org/%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%ab%e0%a6%bf%e0%a6%95-%e0%a6%86%e0%a6%87%e0%a6%a8-%e0%a6%b2%e0%a6%99%e0%a7%8d%e0%a6%98%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af-3/</link>
+      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%ab%e0%a6%bf%e0%a6%95-%e0%a6%86%e0%a6%87%e0%a6%a8-%e0%a6%b2%e0%a6%99%e0%a7%8d%e0%a6%98%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af-3/</guid>
+      <pubDate>Thu, 10 Dec 2026 09:42:33 +0000</pubDate>
+      <description>রাজধানী ঢাকার বিভিন্ন এলাকায় ট্রাফিক আইন লঙ্ঘনের অভিযোগে অভিযান পরিচালনা করে গত ২৪ ঘন্টায় ২৭০০ টি মামলা করেছে ডিএমপি’র ট্রাফিক বিভাগ। ডিএমপি’র ট্রাফিক বিভাগ সূত্রে জানা যায়, ট্রাফিক-রমনা বিভাগে ১০টি বাস, ৮টি কাভার্ডভ্যান, ১৫টি সিএনজি ও ২০টি মোটরসাইকেলসহ মোট ১১৫টি মামলা হয়েছে। ট্রাফিক-লালবাগ বিভাগে ১</description>
+      <source url="https://dmpnews.org/%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%be%e0%a6%ab%e0%a6%bf%e0%a6%95-%e0%a6%86%e0%a6%87%e0%a6%a8-%e0%a6%b2%e0%a6%99%e0%a7%8d%e0%a6%98%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%af-3/">ডিএমপি নিউজ</source>
     </item>
     <item>
-      <title>উত্তরা পশ্চিম থানা পুলিশের অভিযানে নিষিদ্ধ সংগঠন ছাত্রলীগের সাবেক নেতা গ্রেফতার</title>
-      <link>https://dmpnews.org/%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a6%be-%e0%a6%aa%e0%a6%b6%e0%a7%8d%e0%a6%9a%e0%a6%bf%e0%a6%ae-%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6-23/</link>
-      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a6%be-%e0%a6%aa%e0%a6%b6%e0%a7%8d%e0%a6%9a%e0%a6%bf%e0%a6%ae-%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6-23/</guid>
-      <pubDate>Wed, 09 Dec 2026 11:32:19 +0000</pubDate>
-      <description>রাজধানীর উত্তরা ৭ নম্বর সেক্টর এলাকা থেকে নিষিদ্ধ সংগঠন ছাত্রলীগের এক সাবেক নেতাকে গ্রেফতার করেছে ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) উত্তরা পশ্চিম থানা পুলিশ।   উত্তরা পশ্চিম থানা সূত্রে জানা যায়, বুধবার (৯ ডিসেম্বর ২০২৬) দুপুর আনুমানিক ১টা ৩০ মিনিটে উত্তরা পশ্চিম থানাধীন ৭ নম্বর সেক্টর এলাকায় অভিযান</description>
-      <source url="https://dmpnews.org/%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a6%be-%e0%a6%aa%e0%a6%b6%e0%a7%8d%e0%a6%9a%e0%a6%bf%e0%a6%ae-%e0%a6%a5%e0%a6%be%e0%a6%a8%e0%a6%be-%e0%a6%aa%e0%a7%81%e0%a6%b2%e0%a6%bf%e0%a6%b6-23/">ডিএমপি নিউজ</source>
+      <title>ঢাকা বিশ্ববিদ্যালয়ে বোমা হামলার হুমকি: বরিশাল থেকে অভিযুক্তকে গ্রেফতার করেছে এসআরইউ-ডিএমপি</title>
+      <link>https://dmpnews.org/%e0%a6%a2%e0%a6%be%e0%a6%95%e0%a6%be-%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b2%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a6%ac%e0%a7%8b%e0%a6%ae/</link>
+      <guid isPermaLink="true">https://dmpnews.org/%e0%a6%a2%e0%a6%be%e0%a6%95%e0%a6%be-%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b2%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a6%ac%e0%a7%8b%e0%a6%ae/</guid>
+      <pubDate>Thu, 10 Dec 2026 07:12:12 +0000</pubDate>
+      <description>ঢাকা বিশ্ববিদ্যালয়ের কার্জন হল এলাকায় বোমা হামলার হুমকি দেওয়ার ঘটনায় জড়িত থাকার অভিযোগে রাহাতুল আশিক (২২) নামে এক ব্যক্তিকে বরিশাল থেকে গ্রেফতার করেছে ঢাকা মেট্রোপলিটন পুলিশের (ডিএমপি) স্পেশাল রেসপন্স ইউনিট (এসআরইউ)। বৃহস্পতিবার (১০ ডিসেম্বর ২০২৬ খ্রি.) আনুমানিক রাত ৩ ঘটিকার দিকে বরিশাল কোতোয়ালি থান</description>
+      <source url="https://dmpnews.org/%e0%a6%a2%e0%a6%be%e0%a6%95%e0%a6%be-%e0%a6%ac%e0%a6%bf%e0%a6%b6%e0%a7%8d%e0%a6%ac%e0%a6%ac%e0%a6%bf%e0%a6%a6%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%b2%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a6%ac%e0%a7%8b%e0%a6%ae/">ডিএমপি নিউজ</source>
     </item>
   </channel>
 </rss>
