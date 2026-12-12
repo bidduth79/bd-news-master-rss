@@ -1,152 +1,90 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss version="2.0">
   <channel>
     <title>চাঁদপুর টাইমস - আরএসএস ফিড</title>
     <link>https://chandpurtimes.com/</link>
     <description>চাঁদপুর টাইমস এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 07:29:29 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 23:51:00 +0000</lastBuildDate>
     <item>
-      <title>১৪ ও ১৬ ডিসেম্বরের কর্মসূচি নিয়ে সব শিক্ষাপ্রতিষ্ঠানের জন্য জরুরি নির্দেশনা</title>
-      <link>https://chandpurtimes.com/%e0%a6%9c%e0%a6%b0%e0%a7%81%e0%a6%b0%e0%a6%bf-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a7%8d%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a6%a8%e0%a6%be-9/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%9c%e0%a6%b0%e0%a7%81%e0%a6%b0%e0%a6%bf-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a7%8d%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a6%a8%e0%a6%be-9/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <description>১৪ ও ১৬ ডিসেম্বরের কর্মসূচি নিয়ে সব শিক্ষাপ্রতিষ্ঠানের জন্য জরুরি নির্দেশনা</description>
-      <source url="https://chandpurtimes.com/%e0%a6%9c%e0%a6%b0%e0%a7%81%e0%a6%b0%e0%a6%bf-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a7%8d%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a6%a8%e0%a6%be-9/">চাঁদপুর টাইমস</source>
+      <title>মতলব দক্ষিণে ইয়াবাসহ মাদক কারবারি আটক</title>
+      <link>https://chandpurtimes.com/%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a6%ac-%e0%a6%a6%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%bf%e0%a6%a3%e0%a7%87-%e0%a6%87%e0%a7%9f%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a6%b8%e0%a6%b9-%e0%a6%ae%e0%a6%be%e0%a6%a6-2/</link>
+      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a6%ac-%e0%a6%a6%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%bf%e0%a6%a3%e0%a7%87-%e0%a6%87%e0%a7%9f%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a6%b8%e0%a6%b9-%e0%a6%ae%e0%a6%be%e0%a6%a6-2/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:46:04 +0000</pubDate>
+      <description>মতলব দক্ষিণ থানা পুলিশ ৩৫ পিস ইয়াবাসহ ইকবাল হোসেন (৩৫) নামের এক মাদক কারবারিকে আটক করেছে। ১২ ডিসেম্বর বিকেলে মতলব পৌরসভার পানির ট্যাংকি এলাকা থেকে তাকে আটক করে মতলব দক্ষিণ থানার উপ- পুলিশ পরিদর্শক ( এসআই) দেলোয়ার হোসেন। আটককৃত মাদক কারবারি ইকবাল হোসেনের বাড়ী দাউদকান্দি উপজেলার নৈয়াইর এলাকায়। মতলব </description>
+      <source url="https://chandpurtimes.com/%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a6%ac-%e0%a6%a6%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a6%bf%e0%a6%a3%e0%a7%87-%e0%a6%87%e0%a7%9f%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a6%b8%e0%a6%b9-%e0%a6%ae%e0%a6%be%e0%a6%a6-2/">চাঁদপুর টাইমস</source>
     </item>
     <item>
-      <title>ইউপি নির্বাচনে প্রার্থীর ব্যয়সীমা- চেয়ারম্যান ১০ লাখ, সদস্য ২ লাখ টাকা</title>
-      <link>https://chandpurtimes.com/%e0%a6%87%e0%a6%89%e0%a6%aa%e0%a6%bf-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%9a%e0%a6%a8%e0%a7%87-6/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%87%e0%a6%89%e0%a6%aa%e0%a6%bf-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%9a%e0%a6%a8%e0%a7%87-6/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <description>ইউপি নির্বাচনে প্রার্থীর ব্যয়সীমা- চেয়ারম্যান ১০ লাখ, সদস্য ২ লাখ টাকা</description>
-      <source url="https://chandpurtimes.com/%e0%a6%87%e0%a6%89%e0%a6%aa%e0%a6%bf-%e0%a6%a8%e0%a6%bf%e0%a6%b0%e0%a7%8d%e0%a6%ac%e0%a6%be%e0%a6%9a%e0%a6%a8%e0%a7%87-6/">চাঁদপুর টাইমস</source>
+      <title>সম্প্রীতি ও শৃঙ্খলার সঙ্গে মেলার প্রতিটি আয়োজন উপভোগ করতে হবে- ডিসি</title>
+      <link>https://chandpurtimes.com/%e0%a6%ae%e0%a7%87%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%bf%e0%a6%9f%e0%a6%bf-%e0%a6%86%e0%a6%af%e0%a6%bc%e0%a7%8b%e0%a6%9c%e0%a6%a8/</link>
+      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%ae%e0%a7%87%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%bf%e0%a6%9f%e0%a6%bf-%e0%a6%86%e0%a6%af%e0%a6%bc%e0%a7%8b%e0%a6%9c%e0%a6%a8/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:33:02 +0000</pubDate>
+      <description>মহান বিজয় দিবসের চেতনা নতুন প্রজন্মের মাঝে ছড়িয়ে দেওয়া এবং দেশীয় লোকজ সংস্কৃতি ও ঐতিহ্য তুলে ধরার লক্ষ্যে চাঁদপুরে ১৬ দিনব্যাপী জাতীয় সাংস্কৃতিক উৎসব ও সম্প্রীতির মেলার উদ্বোধন করা হয়েছে। শনিবার (১২ ডিসেম্বর) সন্ধ্যায় চাঁদপুর জেলা প্রশাসনের উদ্যোগে কেন্দ্রীয় শহীদ মিনার প্রাঙ্গণ ও সংলগ্ন লেক</description>
+      <source url="https://chandpurtimes.com/%e0%a6%ae%e0%a7%87%e0%a6%b2%e0%a6%be%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a4%e0%a6%bf%e0%a6%9f%e0%a6%bf-%e0%a6%86%e0%a6%af%e0%a6%bc%e0%a7%8b%e0%a6%9c%e0%a6%a8/">চাঁদপুর টাইমস</source>
     </item>
     <item>
-      <title>চাঁদপুর কারাগারে মায়ের সঙ্গে থাকা শিশুর মৃত্যু</title>
-      <link>https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%be%e0%a6%97%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%ae%e0%a6%be%e0%a7%9f%e0%a7%87%e0%a6%b0-%e0%a6%b8/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%be%e0%a6%97%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%ae%e0%a6%be%e0%a7%9f%e0%a7%87%e0%a6%b0-%e0%a6%b8/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <description>চাঁদপুর কারাগারে মায়ের সঙ্গে থাকা শিশুর মৃত্যু</description>
-      <source url="https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a6%be%e0%a6%97%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%ae%e0%a6%be%e0%a7%9f%e0%a7%87%e0%a6%b0-%e0%a6%b8/">চাঁদপুর টাইমস</source>
+      <title>চাকরিতে প্রবেশ ও অবসরের বয়স বাড়ানোর সিদ্ধান্ত নিচ্ছে না সরকার: জনপ্রশাসন প্রতিমন্ত্রী</title>
+      <link>https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%95%e0%a6%b0%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ac%e0%a7%87%e0%a6%b6-%e0%a6%93-%e0%a6%85%e0%a6%ac%e0%a6%b8%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%ac/</link>
+      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%95%e0%a6%b0%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ac%e0%a7%87%e0%a6%b6-%e0%a6%93-%e0%a6%85%e0%a6%ac%e0%a6%b8%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%ac/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:19:35 +0000</pubDate>
+      <description>সরকারি চাকরিতে প্রবেশের বয়সসীমা ও অবসরের বয়স বাড়ানোর বিষয়ে আপাতত সরকারের কোনো চিন্তাভাবনা নেই। এমনকি বিষয় দুটি নিয়ে মন্ত্রিসভার আগামী বৈঠকে কোনো প্রস্তাব ওঠারও সুযোগ নেই বলে জানিয়েছেন জনপ্রশাসন প্রতিমন্ত্রী মো. আব্দুল বারী। সামাজিক যোগাযোগমাধ্যমে সরকারি চাকরিতে প্রবেশের বয়সসীমা ও অবসরের বয়স বাড়ানোর </description>
+      <source url="https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%95%e0%a6%b0%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ac%e0%a7%87%e0%a6%b6-%e0%a6%93-%e0%a6%85%e0%a6%ac%e0%a6%b8%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%ac/">চাঁদপুর টাইমস</source>
     </item>
     <item>
-      <title>Chandpur Times | চাঁদপুর টাইমস Top Newspaper in Chandpur</title>
-      <link>https://chandpurtimes.com/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <description>Chandpur Times | চাঁদপুর টাইমস Top Newspaper in Chandpur</description>
-      <source url="https://chandpurtimes.com/">চাঁদপুর টাইমস</source>
+      <title>শাহরাস্তি পৌরসভা ১২নং ওয়ার্ডে ফ্যামিলি কার্ডের কার্যক্রম উদ্বোধন</title>
+      <link>https://chandpurtimes.com/%e0%a6%b6%e0%a6%be%e0%a6%b9%e0%a6%b0%e0%a6%be%e0%a6%b8%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%aa%e0%a7%8c%e0%a6%b0%e0%a6%b8%e0%a6%ad%e0%a6%be-%e0%a7%a7%e0%a7%a8%e0%a6%a8%e0%a6%82-%e0%a6%93%e0%a6%af/</link>
+      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%b6%e0%a6%be%e0%a6%b9%e0%a6%b0%e0%a6%be%e0%a6%b8%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%aa%e0%a7%8c%e0%a6%b0%e0%a6%b8%e0%a6%ad%e0%a6%be-%e0%a7%a7%e0%a7%a8%e0%a6%a8%e0%a6%82-%e0%a6%93%e0%a6%af/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:12:48 +0000</pubDate>
+      <description>শাহরাস্তি পৌরসভার ১২নং ওয়ার্ডের ফ্যামিলি কার্ডের কার্যক্রমের উদ্বোধন করলেন মোঃ ইকবাল হোসেন। ১২ ডিসেম্বর শনিবার বিকালে পৌরসভার নোয়াগাঁও উচ্চ বিদ্যালয় মাঠে এ কার্যক্রম অনুষ্ঠিত হয়। বাংলাদেশ জাতীয়তাবাদী দল বিএনপির নির্বাচনী প্রতিশ্রুতি বাস্তবায়নের অংশ হিসেবে শাহরাস্তি পৌরসভার ১২ নম্বর ওয়ার্ডে ফ্যা</description>
+      <source url="https://chandpurtimes.com/%e0%a6%b6%e0%a6%be%e0%a6%b9%e0%a6%b0%e0%a6%be%e0%a6%b8%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%aa%e0%a7%8c%e0%a6%b0%e0%a6%b8%e0%a6%ad%e0%a6%be-%e0%a7%a7%e0%a7%a8%e0%a6%a8%e0%a6%82-%e0%a6%93%e0%a6%af/">চাঁদপুর টাইমস</source>
     </item>
     <item>
-      <title>চাঁদপুর সদরে ১৪ ইউনিয়নে বিএনপি সমর্থিত চেয়ারম্যান প্রার্থীর নাম ঘোষণা</title>
-      <link>https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%a6%e0%a6%b0%e0%a7%87-%e0%a6%9a%e0%a7%87%e0%a7%9f%e0%a6%be%e0%a6%b0%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%a8/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%a6%e0%a6%b0%e0%a7%87-%e0%a6%9a%e0%a7%87%e0%a7%9f%e0%a6%be%e0%a6%b0%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%a8/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/12/000677-300x160.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/12/000677-300x160.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/12/000677-300x160.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="চাঁদপুর সদরে ১৪ ইউনিয়নে বিএনপি সমর্থিত চেয়ারম্যান প্রার্থীর নাম ঘোষণা" /&gt;&lt;/p&gt;&lt;p&gt;চাঁদপুর সদরে ১৪ ইউনিয়নে বিএনপি সমর্থিত চেয়ারম্যান প্রার্থীর নাম ঘোষণা&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%b8%e0%a6%a6%e0%a6%b0%e0%a7%87-%e0%a6%9a%e0%a7%87%e0%a7%9f%e0%a6%be%e0%a6%b0%e0%a6%ae%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%a8/">চাঁদপুর টাইমস</source>
+      <title>চাঁদপুরে অযাচক আশ্রমে প্রস্তুতি সভা অনুষ্ঠিত</title>
+      <link>https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%85%e0%a6%af%e0%a6%be%e0%a6%9a%e0%a6%95-%e0%a6%86%e0%a6%b6%e0%a7%8d%e0%a6%b0%e0%a6%ae%e0%a7%87-2/</link>
+      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%85%e0%a6%af%e0%a6%be%e0%a6%9a%e0%a6%95-%e0%a6%86%e0%a6%b6%e0%a7%8d%e0%a6%b0%e0%a6%ae%e0%a7%87-2/</guid>
+      <pubDate>Sat, 12 Dec 2026 15:06:32 +0000</pubDate>
+      <description>অখণ্ডমণ্ডলেশ্বর শ্রীশ্রীস্বামী স্বরূপানন্দ পরমহংসদেবের পুণ্য জন্মস্থান চাঁদপুর অযাচক আশ্রমে আগামী ২৮ ও ২৯ ডিসেম্বর দুই দিনব্যাপী শুভ জন্মোৎসব উদ্‌যাপিত হবে। এ উপলক্ষে শনিবার (১২ ডিসেম্বর) বেলা ১১টায় চাঁদপুর অযাচক আশ্রম পরিচালনা পরিষদ, চরিত্রগঠন আন্দোলন পরিষদ, উপদেষ্টা পরিষদ এবং বাংলাদেশ সম্মিলিত অখণ</description>
+      <source url="https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0-%e0%a6%85%e0%a6%af%e0%a6%be%e0%a6%9a%e0%a6%95-%e0%a6%86%e0%a6%b6%e0%a7%8d%e0%a6%b0%e0%a6%ae%e0%a7%87-2/">চাঁদপুর টাইমস</source>
     </item>
     <item>
-      <title>ফরিদগঞ্জে হ/ত্যা-মাদক মামলার সাজাপ্রাপ্ত আসামি ঢাকা থেকে আটক</title>
-      <link>https://chandpurtimes.com/%e0%a6%ab%e0%a6%b0%e0%a6%bf%e0%a6%a6%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%b9-%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be-%e0%a6%ae%e0%a6%be%e0%a6%a6%e0%a6%95-%e0%a6%ae%e0%a6%be%e0%a6%ae/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%ab%e0%a6%b0%e0%a6%bf%e0%a6%a6%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%b9-%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be-%e0%a6%ae%e0%a6%be%e0%a6%a6%e0%a6%95-%e0%a6%ae%e0%a6%be%e0%a6%ae/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/12/09-5-300x160.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/12/09-5-300x160.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/12/09-5-300x160.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="ফরিদগঞ্জে হ/ত্যা-মাদক মামলার সাজাপ্রাপ্ত আসামি ঢাকা থেকে আটক" /&gt;&lt;/p&gt;&lt;p&gt;ফরিদগঞ্জে হ/ত্যা-মাদক মামলার সাজাপ্রাপ্ত আসামি ঢাকা থেকে আটক&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%ab%e0%a6%b0%e0%a6%bf%e0%a6%a6%e0%a6%97%e0%a6%9e%e0%a7%8d%e0%a6%9c%e0%a7%87-%e0%a6%b9-%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be-%e0%a6%ae%e0%a6%be%e0%a6%a6%e0%a6%95-%e0%a6%ae%e0%a6%be%e0%a6%ae/">চাঁদপুর টাইমস</source>
+      <title>প্রথমবারের মতো কচুয়ায় নাজমুন নাহার বেবী মেধা বৃত্তি পরীক্ষা অনুষ্ঠিত</title>
+      <link>https://chandpurtimes.com/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a5%e0%a6%ae%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a6%a4%e0%a7%8b-%e0%a6%95%e0%a6%9a%e0%a7%81%e0%a7%9f%e0%a6%be%e0%a7%9f-%e0%a6%a8%e0%a6%be/</link>
+      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a5%e0%a6%ae%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a6%a4%e0%a7%8b-%e0%a6%95%e0%a6%9a%e0%a7%81%e0%a7%9f%e0%a6%be%e0%a7%9f-%e0%a6%a8%e0%a6%be/</guid>
+      <pubDate>Sat, 12 Dec 2026 14:54:36 +0000</pubDate>
+      <description>চাঁদপুরের কচুয়া উপজেলায় প্রথমবারের মতো নাজমুন নাহার বেবী মেধা বৃত্তি পরীক্ষা শান্তিপূর্ণ ও সুশৃঙ্খল পরিবেশে অনুষ্ঠিত হয়েছে। শনিবার সকালে উপজেলার ৪ নং পালাখাল মডেল ইউনিয়নের পালাখাল রোস্তম আলী ডিগ্রি কলেজ কেন্দ্রে এ পরীক্ষা অনুষ্ঠিত হয়। পালাখাল রোস্তম আলী ডিগ্রি কলেজের ভারপ্রাপ্ত অধ্যক্ষ মো. ফজলুল হকে</description>
+      <source url="https://chandpurtimes.com/%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%a5%e0%a6%ae%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a6%a4%e0%a7%8b-%e0%a6%95%e0%a6%9a%e0%a7%81%e0%a7%9f%e0%a6%be%e0%a7%9f-%e0%a6%a8%e0%a6%be/">চাঁদপুর টাইমস</source>
     </item>
     <item>
-      <title>নৈরাজ্যের প্রতিবাদে নারায়ণপুরে বিএনপির বিক্ষোভ</title>
-      <link>https://chandpurtimes.com/%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%ac%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a7%8b%e0%a6%ad-3/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%ac%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a7%8b%e0%a6%ad-3/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/12/08-9-300x160.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/12/08-9-300x160.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/12/08-9-300x160.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="নৈরাজ্যের প্রতিবাদে নারায়ণপুরে বিএনপির বিক্ষোভ" /&gt;&lt;/p&gt;&lt;p&gt;নৈরাজ্যের প্রতিবাদে নারায়ণপুরে বিএনপির বিক্ষোভ&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%ac%e0%a6%bf%e0%a6%8f%e0%a6%a8%e0%a6%aa%e0%a6%bf%e0%a6%b0-%e0%a6%ac%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%b7%e0%a7%8b%e0%a6%ad-3/">চাঁদপুর টাইমস</source>
+      <title>রহিমানগরে মাসব্যাপী শীতকালীন পৌষ ও পিঠা মেলার উদ্বোধন</title>
+      <link>https://chandpurtimes.com/%e0%a6%b0%e0%a6%b9%e0%a6%bf%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a6%97%e0%a6%b0%e0%a7%87-%e0%a6%ae%e0%a6%be%e0%a6%b8%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%aa%e0%a7%80-%e0%a6%b6%e0%a7%80%e0%a6%a4%e0%a6%95/</link>
+      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%b0%e0%a6%b9%e0%a6%bf%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a6%97%e0%a6%b0%e0%a7%87-%e0%a6%ae%e0%a6%be%e0%a6%b8%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%aa%e0%a7%80-%e0%a6%b6%e0%a7%80%e0%a6%a4%e0%a6%95/</guid>
+      <pubDate>Sat, 12 Dec 2026 14:48:50 +0000</pubDate>
+      <description>চাঁদপুরের কচুয়া উপজেলার রহিমানগর বাজারের পশ্চিম পাশে অবস্থিত নিউ আলী মডেল টাউনের মঠ প্রাঙ্গণে মাসব্যাপী শীতকালীন পৌষ ও পিঠা মেলার শুভ উদ্বোধন করা হয়েছে। শুক্রবার (১১ ডিসেম্বর) রাত ৮টায় রহিমানগর পদ্মা সাংস্কৃতিক সংঘের আয়োজনে জমকালো অনুষ্ঠানের মধ্য দিয়ে এ মেলার উদ্বোধন করা হয়। হারিয়ে যেতে বসা বাঙালির </description>
+      <source url="https://chandpurtimes.com/%e0%a6%b0%e0%a6%b9%e0%a6%bf%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a6%97%e0%a6%b0%e0%a7%87-%e0%a6%ae%e0%a6%be%e0%a6%b8%e0%a6%ac%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%aa%e0%a7%80-%e0%a6%b6%e0%a7%80%e0%a6%a4%e0%a6%95/">চাঁদপুর টাইমস</source>
     </item>
     <item>
-      <title>ফেসবুকে পোস্ট দিয়ে সাময়িক বরখাস্ত কাস্টমস কর্মকর্তা কচুয়ার রায়হান</title>
-      <link>https://chandpurtimes.com/%e0%a6%ab%e0%a7%87%e0%a6%b8%e0%a6%ac%e0%a7%81%e0%a6%95%e0%a7%87-%e0%a6%aa%e0%a7%8b%e0%a6%b8%e0%a7%8d%e0%a6%9f/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%ab%e0%a7%87%e0%a6%b8%e0%a6%ac%e0%a7%81%e0%a6%95%e0%a7%87-%e0%a6%aa%e0%a7%8b%e0%a6%b8%e0%a7%8d%e0%a6%9f/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/12/06-12-300x160.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/12/06-12-300x160.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/12/06-12-300x160.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="ফেসবুকে পোস্ট দিয়ে সাময়িক বরখাস্ত কাস্টমস কর্মকর্তা কচুয়ার রায়হান" /&gt;&lt;/p&gt;&lt;p&gt;ফেসবুকে পোস্ট দিয়ে সাময়িক বরখাস্ত কাস্টমস কর্মকর্তা কচুয়ার রায়হান&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%ab%e0%a7%87%e0%a6%b8%e0%a6%ac%e0%a7%81%e0%a6%95%e0%a7%87-%e0%a6%aa%e0%a7%8b%e0%a6%b8%e0%a7%8d%e0%a6%9f/">চাঁদপুর টাইমস</source>
+      <title>যুবদল নেতা তুহিন হ/ত্যা/র প্রতিবাদে চাঁদপুর বিক্ষোভ সমাবেশ</title>
+      <link>https://chandpurtimes.com/%e0%a6%af%e0%a7%81%e0%a6%ac%e0%a6%a6%e0%a6%b2-%e0%a6%a8%e0%a7%87%e0%a6%a4%e0%a6%be-%e0%a6%a4%e0%a7%81%e0%a6%b9%e0%a6%bf%e0%a6%a8-%e0%a6%b9-%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be-%e0%a6%b0-%e0%a6%aa/</link>
+      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%af%e0%a7%81%e0%a6%ac%e0%a6%a6%e0%a6%b2-%e0%a6%a8%e0%a7%87%e0%a6%a4%e0%a6%be-%e0%a6%a4%e0%a7%81%e0%a6%b9%e0%a6%bf%e0%a6%a8-%e0%a6%b9-%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be-%e0%a6%b0-%e0%a6%aa/</guid>
+      <pubDate>Sat, 12 Dec 2026 14:02:58 +0000</pubDate>
+      <description>খুলনা জেলা যুবদলের সাধারণ সম্পাদক গোলাম মোস্তফা তুহিন হত্যার প্রতিবাদে বিক্ষোভ সমাবেশ করেছে চাঁদপুর জেলা যুবদল। গতকাল শনিবার (১২ ডিসেম্বর) বিকেলে চাঁদপুর জেলা বিএনপি কার্যালয়ে বিক্ষোভ সমাবেশে সভাপতিত্ব করেন চাঁদপুর জেলা যুবদলের সভাপতি অ্যাড. নুরুল আমিন খান আকাশ। তিনি তার বক্তব্যে বলেন, রাজনৈতিক মতপা</description>
+      <source url="https://chandpurtimes.com/%e0%a6%af%e0%a7%81%e0%a6%ac%e0%a6%a6%e0%a6%b2-%e0%a6%a8%e0%a7%87%e0%a6%a4%e0%a6%be-%e0%a6%a4%e0%a7%81%e0%a6%b9%e0%a6%bf%e0%a6%a8-%e0%a6%b9-%e0%a6%a4%e0%a7%8d%e0%a6%af%e0%a6%be-%e0%a6%b0-%e0%a6%aa/">চাঁদপুর টাইমস</source>
     </item>
     <item>
-      <title>মতলব উত্তরে কৃষকদলের প্রতিষ্ঠাবার্ষিকী র‌্যালি ও আলোচনা সভা</title>
-      <link>https://chandpurtimes.com/%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a6%ac-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a7%87-%e0%a6%95%e0%a7%83%e0%a6%b7%e0%a6%95%e0%a6%a6%e0%a6%b2%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a6%ac-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a7%87-%e0%a6%95%e0%a7%83%e0%a6%b7%e0%a6%95%e0%a6%a6%e0%a6%b2%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/12/04-9-300x160.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/12/04-9-300x160.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/12/04-9-300x160.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="মতলব উত্তরে কৃষকদলের প্রতিষ্ঠাবার্ষিকী র‌্যালি ও আলোচনা সভা" /&gt;&lt;/p&gt;&lt;p&gt;মতলব উত্তরে কৃষকদলের প্রতিষ্ঠাবার্ষিকী র‌্যালি ও আলোচনা সভা&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%ae%e0%a6%a4%e0%a6%b2%e0%a6%ac-%e0%a6%89%e0%a6%a4%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a7%87-%e0%a6%95%e0%a7%83%e0%a6%b7%e0%a6%95%e0%a6%a6%e0%a6%b2%e0%a7%87%e0%a6%b0-%e0%a6%aa%e0%a7%8d%e0%a6%b0/">চাঁদপুর টাইমস</source>
+      <title>বিএনপির বর্ষীয়ান রাজনীতিবিদ রাবেয়া চৌধুরী আর নেই, কুমিল্লায় শোকের ছায়া</title>
+      <link>https://chandpurtimes.com/%e0%a6%ac%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a7%80%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%a8-%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a6%a8%e0%a7%80%e0%a6%a4%e0%a6%bf%e0%a6%ac%e0%a6%bf%e0%a6%a6/</link>
+      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%ac%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a7%80%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%a8-%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a6%a8%e0%a7%80%e0%a6%a4%e0%a6%bf%e0%a6%ac%e0%a6%bf%e0%a6%a6/</guid>
+      <pubDate>Sat, 12 Dec 2026 13:45:40 +0000</pubDate>
+      <description>কুমিল্লার বর্ষীয়ান রাজনীতিবিদ, বিএনপির কেন্দ্রীয় ভাইস চেয়ারম্যান ও সাবেক সংসদ সদস্য বেগম রাবেয়া চৌধুরী ইন্তেকাল করেছেন (ইন্না লিল্লাহি ওয়া ইন্না ইলাইহি রাজিউন)। শনিবার (১২ ডিসেম্বর) বিকেল ৪টায় কুমিল্লার একটি হাসপাতালে চিকিৎসাধীন অবস্থায় তিনি শেষ নিঃশ্বাস ত্যাগ করেন। মৃত্যুকালে তাঁর বয়স হয়েছ</description>
+      <source url="https://chandpurtimes.com/%e0%a6%ac%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a7%80%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%a8-%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a6%a8%e0%a7%80%e0%a6%a4%e0%a6%bf%e0%a6%ac%e0%a6%bf%e0%a6%a6/">চাঁদপুর টাইমস</source>
     </item>
     <item>
-      <title>যুক্তরাজ্যে ‘গোল্ড অ্যাওয়ার্ড’ অর্জন করলেন মতলবের মাহফুজুল হক</title>
-      <link>https://chandpurtimes.com/%e0%a6%af%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a7%8d%e0%a6%af%e0%a7%87-%e0%a6%97%e0%a7%8b%e0%a6%b2%e0%a7%8d%e0%a6%a1-%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%93/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%af%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a7%8d%e0%a6%af%e0%a7%87-%e0%a6%97%e0%a7%8b%e0%a6%b2%e0%a7%8d%e0%a6%a1-%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%93/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/12/02-11-300x160.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/12/02-11-300x160.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/12/02-11-300x160.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="যুক্তরাজ্যে ‘গোল্ড অ্যাওয়ার্ড’ অর্জন করলেন মতলবের মাহফুজুল হক" /&gt;&lt;/p&gt;&lt;p&gt;যুক্তরাজ্যে ‘গোল্ড অ্যাওয়ার্ড’ অর্জন করলেন মতলবের মাহফুজুল হক&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%af%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a7%8d%e0%a6%af%e0%a7%87-%e0%a6%97%e0%a7%8b%e0%a6%b2%e0%a7%8d%e0%a6%a1-%e0%a6%85%e0%a7%8d%e0%a6%af%e0%a6%be%e0%a6%93/">চাঁদপুর টাইমস</source>
-    </item>
-    <item>
-      <title>সৌদিতে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি প্রবাসীর মৃত্যু</title>
-      <link>https://chandpurtimes.com/%e0%a6%b8%e0%a7%8c%e0%a6%a6%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a6%bf-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%b8%e0%a7%80/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%b8%e0%a7%8c%e0%a6%a6%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a6%bf-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%b8%e0%a7%80/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/12/13-5-70x70.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/12/13-5-70x70.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/12/13-5-70x70.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="সৌদিতে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি প্রবাসীর মৃত্যু" /&gt;&lt;/p&gt;&lt;p&gt;সৌদিতে ক্ষেপণাস্ত্র হামলায় দুই বাংলাদেশি প্রবাসীর মৃত্যু&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%b8%e0%a7%8c%e0%a6%a6%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%ac%e0%a6%be%e0%a6%82%e0%a6%b2%e0%a6%be%e0%a6%a6%e0%a7%87%e0%a6%b6%e0%a6%bf-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%b8%e0%a7%80/">চাঁদপুর টাইমস</source>
-    </item>
-    <item>
-      <title>২ বছর পর আজ থেকে চাঁদপুরে শুরু হচ্ছে বিজয় মেলা</title>
-      <link>https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%9c%e0%a7%9f-%e0%a6%ae%e0%a7%87%e0%a6%b2%e0%a6%be/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%9c%e0%a7%9f-%e0%a6%ae%e0%a7%87%e0%a6%b2%e0%a6%be/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/12/12-4-70x70.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/12/12-4-70x70.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/12/12-4-70x70.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="২ বছর পর আজ থেকে চাঁদপুরে শুরু হচ্ছে বিজয় মেলা" /&gt;&lt;/p&gt;&lt;p&gt;২ বছর পর আজ থেকে চাঁদপুরে শুরু হচ্ছে বিজয় মেলা&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%9a%e0%a6%be%e0%a6%81%e0%a6%a6%e0%a6%aa%e0%a7%81%e0%a6%b0%e0%a7%87-%e0%a6%ac%e0%a6%bf%e0%a6%9c%e0%a7%9f-%e0%a6%ae%e0%a7%87%e0%a6%b2%e0%a6%be/">চাঁদপুর টাইমস</source>
-    </item>
-    <item>
-      <title>১৪ ইউনিয়নে মনোনয়ন জমার শেষ সময় ২৪ ডিসেম্বর</title>
-      <link>https://chandpurtimes.com/%e0%a6%ae%e0%a6%a8%e0%a7%8b%e0%a6%a8%e0%a7%9f%e0%a6%a8-%e0%a6%9c%e0%a6%ae%e0%a6%be%e0%a6%b0/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%ae%e0%a6%a8%e0%a7%8b%e0%a6%a8%e0%a7%9f%e0%a6%a8-%e0%a6%9c%e0%a6%ae%e0%a6%be%e0%a6%b0/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/12/election-300x160.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/12/election-300x160.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/12/election-300x160.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="১৪ ইউনিয়নে মনোনয়ন জমার শেষ সময় ২৪ ডিসেম্বর" /&gt;&lt;/p&gt;&lt;p&gt;১৪ ইউনিয়নে মনোনয়ন জমার শেষ সময় ২৪ ডিসেম্বর&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%ae%e0%a6%a8%e0%a7%8b%e0%a6%a8%e0%a7%9f%e0%a6%a8-%e0%a6%9c%e0%a6%ae%e0%a6%be%e0%a6%b0/">চাঁদপুর টাইমস</source>
-    </item>
-    <item>
-      <title>এমআইসিএস-এর ডিসট্রিক্ট এ্যাটলাস প্রকাশনা বিষয়ক অনুষ্ঠান</title>
-      <link>https://chandpurtimes.com/%e0%a6%8f%e0%a6%ae%e0%a6%86%e0%a6%87%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%b8-%e0%a6%8f%e0%a6%b0-%e0%a6%a1%e0%a6%bf%e0%a6%b8%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%9f-%e0%a6%8f/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%8f%e0%a6%ae%e0%a6%86%e0%a6%87%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%b8-%e0%a6%8f%e0%a6%b0-%e0%a6%a1%e0%a6%bf%e0%a6%b8%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%9f-%e0%a6%8f/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/12/015-300x160.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/12/015-300x160.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/12/015-300x160.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="এমআইসিএস-এর ডিসট্রিক্ট এ্যাটলাস প্রকাশনা বিষয়ক অনুষ্ঠান" /&gt;&lt;/p&gt;&lt;p&gt;এমআইসিএস-এর ডিসট্রিক্ট এ্যাটলাস প্রকাশনা বিষয়ক অনুষ্ঠান&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%8f%e0%a6%ae%e0%a6%86%e0%a6%87%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%b8-%e0%a6%8f%e0%a6%b0-%e0%a6%a1%e0%a6%bf%e0%a6%b8%e0%a6%9f%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a6%95%e0%a7%8d%e0%a6%9f-%e0%a6%8f/">চাঁদপুর টাইমস</source>
-    </item>
-    <item>
-      <title>জনপ্রিয় অভিনেতা সোহেল খান আর নেই</title>
-      <link>https://chandpurtimes.com/%e0%a6%9c%e0%a6%a8%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a7%9f-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%a8%e0%a7%87%e0%a6%a4%e0%a6%be-%e0%a6%b8%e0%a7%8b%e0%a6%b9%e0%a7%87%e0%a6%b2-%e0%a6%96%e0%a6%be/</link>
-      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%9c%e0%a6%a8%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a7%9f-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%a8%e0%a7%87%e0%a6%a4%e0%a6%be-%e0%a6%b8%e0%a7%8b%e0%a6%b9%e0%a7%87%e0%a6%b2-%e0%a6%96%e0%a6%be/</guid>
-      <pubDate>Sat, 12 Dec 2026 07:29:29 +0000</pubDate>
-      <enclosure url="https://chandpurtimes.com/wp-content/uploads/2026/11/02-19-300x160.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://chandpurtimes.com/wp-content/uploads/2026/11/02-19-300x160.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://chandpurtimes.com/wp-content/uploads/2026/11/02-19-300x160.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="জনপ্রিয় অভিনেতা সোহেল খান আর নেই" /&gt;&lt;/p&gt;&lt;p&gt;জনপ্রিয় অভিনেতা সোহেল খান আর নেই&lt;/p&gt;</description>
-      <source url="https://chandpurtimes.com/%e0%a6%9c%e0%a6%a8%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%bf%e0%a7%9f-%e0%a6%85%e0%a6%ad%e0%a6%bf%e0%a6%a8%e0%a7%87%e0%a6%a4%e0%a6%be-%e0%a6%b8%e0%a7%8b%e0%a6%b9%e0%a7%87%e0%a6%b2-%e0%a6%96%e0%a6%be/">চাঁদপুর টাইমস</source>
+      <title>ন্যূনতম মজুরি ৩০ হাজার টাকা নির্ধারণের দাবি শ্রমিক কল্যাণ ফেডারেশনের</title>
+      <link>https://chandpurtimes.com/%e0%a6%a8%e0%a7%8d%e0%a6%af%e0%a7%82%e0%a6%a8%e0%a6%a4%e0%a6%ae-%e0%a6%ae%e0%a6%9c%e0%a7%81%e0%a6%b0%e0%a6%bf/</link>
+      <guid isPermaLink="true">https://chandpurtimes.com/%e0%a6%a8%e0%a7%8d%e0%a6%af%e0%a7%82%e0%a6%a8%e0%a6%a4%e0%a6%ae-%e0%a6%ae%e0%a6%9c%e0%a7%81%e0%a6%b0%e0%a6%bf/</guid>
+      <pubDate>Sat, 12 Dec 2026 13:14:38 +0000</pubDate>
+      <description>১৭ হাজার টাকা ন্যূনতম মজুরিতে শ্রমিকের পক্ষে পরিবার-পরিজন নিয়ে জীবনযাপন করা কঠিন। তাই শ্রমিকদের ন্যূনতম মজুরি কমপক্ষে ৩০ হাজার টাকা নির্ধারণ এবং নতুন করে মজুরি বোর্ড গঠনের দাবি জানিয়েছেন বাংলাদেশ শ্রমিক কল্যাণ ফেডারেশনের কেন্দ্রীয় সভাপতি অ্যাডভোকেট আতিকুর রহমান। তিনি বলেন, শ্রমিকের গায়ের ঘাম শুকানোর</description>
+      <source url="https://chandpurtimes.com/%e0%a6%a8%e0%a7%8d%e0%a6%af%e0%a7%82%e0%a6%a8%e0%a6%a4%e0%a6%ae-%e0%a6%ae%e0%a6%9c%e0%a7%81%e0%a6%b0%e0%a6%bf/">চাঁদপুর টাইমস</source>
     </item>
   </channel>
 </rss>
