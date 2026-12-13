@@ -1,24 +1,32 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
+<rss version="2.0">
   <channel>
     <title>দেশ টিভি - আরএসএস ফিড</title>
     <link>https://desh.tv</link>
     <description>দেশ টিভি এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 12 Dec 2026 23:51:15 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 12:29:09 +0000</lastBuildDate>
     <item>
       <title>ফিফা বিশ্বকাপ ২০২৬</title>
       <link>https://desh.tv/fifa-world-cup-2026</link>
       <guid isPermaLink="true">https://desh.tv/fifa-world-cup-2026</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>ফিফা বিশ্বকাপ ২০২৬</description>
       <source url="https://desh.tv/fifa-world-cup-2026">দেশ টিভি</source>
+    </item>
+    <item>
+      <title>অর্থনীতি ও বাণিজ্য</title>
+      <link>https://www.desh.tv/economy</link>
+      <guid isPermaLink="true">https://www.desh.tv/economy</guid>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
+      <description>অর্থনীতি ও বাণিজ্য</description>
+      <source url="https://www.desh.tv/economy">দেশ টিভি</source>
     </item>
     <item>
       <title>সাহিত্য ও সংস্কৃতি</title>
       <link>https://www.desh.tv/literature-culture</link>
       <guid isPermaLink="true">https://www.desh.tv/literature-culture</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>সাহিত্য ও সংস্কৃতি</description>
       <source url="https://www.desh.tv/literature-culture">দেশ টিভি</source>
     </item>
@@ -26,7 +34,7 @@
       <title>জাতীয় সংসদ নির্বাচন</title>
       <link>https://www.desh.tv/national-election</link>
       <guid isPermaLink="true">https://www.desh.tv/national-election</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>জাতীয় সংসদ নির্বাচন</description>
       <source url="https://www.desh.tv/national-election">দেশ টিভি</source>
     </item>
@@ -34,7 +42,7 @@
       <title>প্রধানমন্ত্রী তারেক রহমান</title>
       <link>https://www.desh.tv/topic/প্রধানমন্ত্রী তারেক রহমান</link>
       <guid isPermaLink="true">https://www.desh.tv/topic/প্রধানমন্ত্রী তারেক রহমান</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>প্রধানমন্ত্রী তারেক রহমান</description>
       <source url="https://www.desh.tv/topic/প্রধানমন্ত্রী তারেক রহমান">দেশ টিভি</source>
     </item>
@@ -42,15 +50,31 @@
       <title>ইউনিয়ন পরিষদ নির্বাচন</title>
       <link>https://www.desh.tv/topic/ইউনিয়ন পরিষদ নির্বাচন</link>
       <guid isPermaLink="true">https://www.desh.tv/topic/ইউনিয়ন পরিষদ নির্বাচন</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>ইউনিয়ন পরিষদ নির্বাচন</description>
       <source url="https://www.desh.tv/topic/ইউনিয়ন পরিষদ নির্বাচন">দেশ টিভি</source>
+    </item>
+    <item>
+      <title>ঝলমলে ডেনিমে ঐন্দ্রিলার গ্ল্যামারাস লুক টালিউড অভিনেত্রী ঐন্দ্রিলা সেন অভিনয়ের পাশাপাশি ফ্যাশন সচেতনতার জন্যও পরিচিত। কখনো ঐতিহ্যবাহী পোশাকে, আবার কখনো আধুনিক ওয়েস্টার্ন লুকে ভক্তদের নজর কাড়েন তিনি। এবার একেবারেই ভিন্নধর্মী ক্যাজুয়াল গ্ল্যামারাস লুকে ধরা দিলেন এই অভিনেত্রী।</title>
+      <link>https://www.desh.tv/entertainment/108576</link>
+      <guid isPermaLink="true">https://www.desh.tv/entertainment/108576</guid>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
+      <description>ঝলমলে ডেনিমে ঐন্দ্রিলার গ্ল্যামারাস লুক টালিউড অভিনেত্রী ঐন্দ্রিলা সেন অভিনয়ের পাশাপাশি ফ্যাশন সচেতনতার জন্যও পরিচিত। কখনো ঐতিহ্যবাহী পোশাকে, আবার কখনো আধুনিক ওয়েস্টার্ন লুকে ভক্তদের নজর কাড়েন তিনি। এবার একেবারেই ভিন্নধর্মী ক্যাজুয়াল গ্ল্যামারাস লুকে ধরা দিলেন এই অভিনেত্রী।</description>
+      <source url="https://www.desh.tv/entertainment/108576">দেশ টিভি</source>
+    </item>
+    <item>
+      <title>শুটিং হাউসে দুর্ঘটনার শিকার অভিনেত্রী মিম রাজধানীর একটি শুটিং হাউসে বিজ্ঞাপনচিত্রের শুটিং করছিলেন অভিনেত্রী বিদ্যা সিনহা মিম। শুটিং শেষে গাড়িতে ওঠার সময় দুর্ঘটনার শিকার হয়েছেন অভিনেত্রী। পড়ে গিয়ে তাঁর এক পায়ের হাড় সরে গেছে, অন্য পায়েও ব্যথা পেয়েছেন। চিকিৎসকেরা তাঁর পায়ে প্লাস্টার করে এক মাসের পূর্ণ বিশ্রামে থাকার পরামর্শ দিয়েছেন।</title>
+      <link>https://www.desh.tv/entertainment/108548</link>
+      <guid isPermaLink="true">https://www.desh.tv/entertainment/108548</guid>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
+      <description>শুটিং হাউসে দুর্ঘটনার শিকার অভিনেত্রী মিম রাজধানীর একটি শুটিং হাউসে বিজ্ঞাপনচিত্রের শুটিং করছিলেন অভিনেত্রী বিদ্যা সিনহা মিম। শুটিং শেষে গাড়িতে ওঠার সময় দুর্ঘটনার শিকার হয়েছেন অভিনেত্রী। পড়ে গিয়ে তাঁর এক পায়ের হাড় সরে গেছে, অন্য পায়েও ব্যথা পেয়েছেন। চিকিৎসকেরা তাঁর পায়ে প্লাস্টার করে এক মাসের পূর্ণ বিশ্রামে থাকার পরামর্শ দিয়েছেন।</description>
+      <source url="https://www.desh.tv/entertainment/108548">দেশ টিভি</source>
     </item>
     <item>
       <title>কৌতুক অভিনেতা ববিকে হারিয়ে আবেগঘন স্মৃতিচারণ চিত্রনায়িকা মুনমুনের শক্তিমান কৌতুক অভিনেতা ফাইয়াজ আহমেদ ববির মৃত্যুতে শোক প্রকাশ করে আবেগঘন স্মৃতিচারণ করেছেন চিত্রনায়িকা মুনমুন। ক্যারিয়ারের শুরুর দিক থেকে ববির সঙ্গে পরিচয় ও একসঙ্গে কাজের নানা স্মৃতি সামাজিক যোগাযোগমাধ্যমে তুলে ধরেছেন তিনি।</title>
       <link>https://www.desh.tv/entertainment/108533</link>
       <guid isPermaLink="true">https://www.desh.tv/entertainment/108533</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>কৌতুক অভিনেতা ববিকে হারিয়ে আবেগঘন স্মৃতিচারণ চিত্রনায়িকা মুনমুনের শক্তিমান কৌতুক অভিনেতা ফাইয়াজ আহমেদ ববির মৃত্যুতে শোক প্রকাশ করে আবেগঘন স্মৃতিচারণ করেছেন চিত্রনায়িকা মুনমুন। ক্যারিয়ারের শুরুর দিক থেকে ববির সঙ্গে পরিচয় ও একসঙ্গে কাজের নানা স্মৃতি সামাজিক যোগাযোগমাধ্যমে তুলে ধরেছেন তিনি।</description>
       <source url="https://www.desh.tv/entertainment/108533">দেশ টিভি</source>
     </item>
@@ -58,39 +82,23 @@
       <title>বিয়ে করলেন ঝিলিক, পাত্র কে প্রকৃত নাম তিথি বসু। দেড় দশক আগে স্টার জলসার জনপ্রিয় ধারাবাহিক ‘মা’-তে ঝিলিক চরিত্রে অভিনয় করে দুই বাংলার দর্শকের কাছে পরিচিতি অর্জন করে তিনি।</title>
       <link>https://www.desh.tv/entertainment/108517</link>
       <guid isPermaLink="true">https://www.desh.tv/entertainment/108517</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>বিয়ে করলেন ঝিলিক, পাত্র কে প্রকৃত নাম তিথি বসু। দেড় দশক আগে স্টার জলসার জনপ্রিয় ধারাবাহিক ‘মা’-তে ঝিলিক চরিত্রে অভিনয় করে দুই বাংলার দর্শকের কাছে পরিচিতি অর্জন করে তিনি।</description>
       <source url="https://www.desh.tv/entertainment/108517">দেশ টিভি</source>
     </item>
     <item>
-      <title>আপত্তিকর ছবি ও কনটেন্ট সরাতে হাইকোর্টের দ্বারস্থ রানি মুখার্জি ইন্টারনেট ও বিভিন্ন ওয়েবসাইটে বলিউড অভিনেত্রী রানি মুখার্জির নাম ব্যবহার করে ছড়িয়ে পড়েছে বিকৃত ছবি ও আপত্তিকর কনটেন্ট। এসব কনটেন্টের বিরুদ্ধে আইনি পদক্ষেপ নিতে এবার বোম্বে হাইকোর্টের দ্বারস্থ হয়েছেন তিনি। নিজের পরিচয় ব্যবহার করে ছড়িয়ে পড়া আপত্তিকর কনটেন্ট সরানো এবং ব্যক্তিত্বের অধিকার রক্ষায় আইনি সুরক্ষা চেয়েছেন অভিনেত্রী।</title>
-      <link>https://www.desh.tv/entertainment/108509</link>
-      <guid isPermaLink="true">https://www.desh.tv/entertainment/108509</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
-      <description>আপত্তিকর ছবি ও কনটেন্ট সরাতে হাইকোর্টের দ্বারস্থ রানি মুখার্জি ইন্টারনেট ও বিভিন্ন ওয়েবসাইটে বলিউড অভিনেত্রী রানি মুখার্জির নাম ব্যবহার করে ছড়িয়ে পড়েছে বিকৃত ছবি ও আপত্তিকর কনটেন্ট। এসব কনটেন্টের বিরুদ্ধে আইনি পদক্ষেপ নিতে এবার বোম্বে হাইকোর্টের দ্বারস্থ হয়েছেন তিনি। নিজের পরিচয় ব্যবহার করে ছড়িয়ে পড়া আপত্তিকর কনটেন্ট সরানো এবং ব্যক্তিত্বের অধিকার রক্ষায় আইনি সুরক্ষা চেয়েছেন অভিনেত্রী।</description>
-      <source url="https://www.desh.tv/entertainment/108509">দেশ টিভি</source>
-    </item>
-    <item>
-      <title>দেশের বাইরে যাওয়া হলো না সালমান মুক্তাদিরের বিদেশযাত্রার প্রস্তুতি নিয়েও শেষ পর্যন্ত দেশের বাইরে যাওয়া হলো না জনপ্রিয় কনটেন্ট ক্রিয়েটর ও ইউটিউবার সালমান মুক্তাদিরের।</title>
-      <link>https://www.desh.tv/entertainment/108506</link>
-      <guid isPermaLink="true">https://www.desh.tv/entertainment/108506</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
-      <description>দেশের বাইরে যাওয়া হলো না সালমান মুক্তাদিরের বিদেশযাত্রার প্রস্তুতি নিয়েও শেষ পর্যন্ত দেশের বাইরে যাওয়া হলো না জনপ্রিয় কনটেন্ট ক্রিয়েটর ও ইউটিউবার সালমান মুক্তাদিরের।</description>
-      <source url="https://www.desh.tv/entertainment/108506">দেশ টিভি</source>
-    </item>
-    <item>
-      <title>সংসদীয় কমিটির সুপারিশ জিম্মিদের উদ্ধারে প্রয়োজনে সামরিক হস্তক্ষেপ কেএনএফ কর্তৃক পাহাড়ে অপহৃত ব্যক্তিদের জিম্মিদশা থেকে উদ্ধারে প্রয়োজনে সামরিক হস্তক্ষেপের সুপারিশ করেছে পার্বত্য চট্টগ্রামবিষয়ক সংসদীয় স্থায়ী কমিটি।</title>
-      <link>https://www.desh.tv/national/108503</link>
-      <guid isPermaLink="true">https://www.desh.tv/national/108503</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
-      <description>সংসদীয় কমিটির সুপারিশ জিম্মিদের উদ্ধারে প্রয়োজনে সামরিক হস্তক্ষেপ কেএনএফ কর্তৃক পাহাড়ে অপহৃত ব্যক্তিদের জিম্মিদশা থেকে উদ্ধারে প্রয়োজনে সামরিক হস্তক্ষেপের সুপারিশ করেছে পার্বত্য চট্টগ্রামবিষয়ক সংসদীয় স্থায়ী কমিটি।</description>
-      <source url="https://www.desh.tv/national/108503">দেশ টিভি</source>
+      <title>হাম উপসর্গে ২৪ ঘণ্টায় ৫ জনের মৃত্যু গত ২৪ ঘণ্টায় সারা দেশে হাম উপসর্গে পাঁচজনের মৃত্যু হয়েছে। একই সময়ে নতুন করে সন্দেহজনক ও নিশ্চিত মিলিয়ে হামে আক্রান্ত হয়েছেন এক হাজার ১৩৭ জন।</title>
+      <link>https://www.desh.tv/national/108585</link>
+      <guid isPermaLink="true">https://www.desh.tv/national/108585</guid>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
+      <description>হাম উপসর্গে ২৪ ঘণ্টায় ৫ জনের মৃত্যু গত ২৪ ঘণ্টায় সারা দেশে হাম উপসর্গে পাঁচজনের মৃত্যু হয়েছে। একই সময়ে নতুন করে সন্দেহজনক ও নিশ্চিত মিলিয়ে হামে আক্রান্ত হয়েছেন এক হাজার ১৩৭ জন।</description>
+      <source url="https://www.desh.tv/national/108585">দেশ টিভি</source>
     </item>
     <item>
       <title>শিক্ষামন্ত্রী বলেছেন, অবসরপ্রাপ্ত শিক্ষককে সভাপতি করলে প্রতিষ্ঠান নিবিড় পর্যবেক্ষণে থাকবে। আপনি কি এই মন্তব্যের সঙ্গে একমত?</title>
       <link>https://www.desh.tv/opinion-poll/69</link>
       <guid isPermaLink="true">https://www.desh.tv/opinion-poll/69</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>শিক্ষামন্ত্রী বলেছেন, অবসরপ্রাপ্ত শিক্ষককে সভাপতি করলে প্রতিষ্ঠান নিবিড় পর্যবেক্ষণে থাকবে। আপনি কি এই মন্তব্যের সঙ্গে একমত?</description>
       <source url="https://www.desh.tv/opinion-poll/69">দেশ টিভি</source>
     </item>
@@ -98,7 +106,7 @@
       <title>সকল অনলাইন জরিপ দেখুন</title>
       <link>https://desh.tv/opinion-poll</link>
       <guid isPermaLink="true">https://desh.tv/opinion-poll</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>সকল অনলাইন জরিপ দেখুন</description>
       <source url="https://desh.tv/opinion-poll">দেশ টিভি</source>
     </item>
@@ -106,7 +114,7 @@
       <title>শিক্ষামন্ত্রী বলেছেন, অবসরপ্রাপ্ত শিক্ষককে সভাপতি করলে প্রতিষ্ঠান নিবিড় পর্যবেক্ষণে থাকবে। আপনি কি এই মন্তব্যের সঙ্গে একমত?</title>
       <link>https://www.desh.tv/opinion-poll/শিক্ষামন্ত্রী-বলেছেন-অবসরপ্রাপ্ত-শিক্ষককে-সভাপতি-করলে-প্রতিষ্ঠান-নিবিড়-পর্যবেক্ষণে-থাকবে।-আপনি-কি-এই-মন্তব্যের-সঙ্গে-একমত/69</link>
       <guid isPermaLink="true">https://www.desh.tv/opinion-poll/শিক্ষামন্ত্রী-বলেছেন-অবসরপ্রাপ্ত-শিক্ষককে-সভাপতি-করলে-প্রতিষ্ঠান-নিবিড়-পর্যবেক্ষণে-থাকবে।-আপনি-কি-এই-মন্তব্যের-সঙ্গে-একমত/69</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>শিক্ষামন্ত্রী বলেছেন, অবসরপ্রাপ্ত শিক্ষককে সভাপতি করলে প্রতিষ্ঠান নিবিড় পর্যবেক্ষণে থাকবে। আপনি কি এই মন্তব্যের সঙ্গে একমত?</description>
       <source url="https://www.desh.tv/opinion-poll/শিক্ষামন্ত্রী-বলেছেন-অবসরপ্রাপ্ত-শিক্ষককে-সভাপতি-করলে-প্রতিষ্ঠান-নিবিড়-পর্যবেক্ষণে-থাকবে।-আপনি-কি-এই-মন্তব্যের-সঙ্গে-একমত/69">দেশ টিভি</source>
     </item>
@@ -114,19 +122,9 @@
       <title>ফিফা বিশ্বকাপ ২০২৬</title>
       <link>https://www.desh.tv/sports/fifa-worldcup-2026</link>
       <guid isPermaLink="true">https://www.desh.tv/sports/fifa-worldcup-2026</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
+      <pubDate>Sun, 13 Dec 2026 12:29:09 +0000</pubDate>
       <description>ফিফা বিশ্বকাপ ২০২৬</description>
       <source url="https://www.desh.tv/sports/fifa-worldcup-2026">দেশ টিভি</source>
-    </item>
-    <item>
-      <title>ডিপ স্টেট; রাষ্ট্রের ভেতরে যেভাবে পরিচালিত হয় আরেকটি রাষ্ট্র! | Deep State | Shadow Government ডিপ স্টেট; রাষ্ট্রের ভেতরে যেভাবে পরিচালিত হয় আরেকটি রাষ্ট্র! | Deep State | Shadow Government</title>
-      <link>https://www.desh.tv/video-gallery/news/608</link>
-      <guid isPermaLink="true">https://www.desh.tv/video-gallery/news/608</guid>
-      <pubDate>Sat, 12 Dec 2026 23:51:15 +0000</pubDate>
-      <enclosure url="https://desh.tv/cache-images/news_photos/2026/12/12/resize-1280x720x4x0-cover_photo-608.jpg" length="0" type="image/jpeg" />
-      <media:content url="https://desh.tv/cache-images/news_photos/2026/12/12/resize-1280x720x4x0-cover_photo-608.jpg" medium="image" />
-      <description>&lt;p&gt;&lt;img src="https://desh.tv/cache-images/news_photos/2026/12/12/resize-1280x720x4x0-cover_photo-608.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="ডিপ স্টেট; রাষ্ট্রের ভেতরে যেভাবে পরিচালিত হয় আরেকটি রাষ্ট্র! | Deep State | Shadow Government ডিপ স্টেট; রাষ্ট্রের ভেতরে যেভাবে পরিচালিত হয় আরেকটি রাষ্ট্র! | Deep State | Shadow Government" /&gt;&lt;/p&gt;&lt;p&gt;ডিপ স্টেট; রাষ্ট্রের ভেতরে যেভাবে পরিচালিত হয় আরেকটি রাষ্ট্র! | Deep State | Shadow Government ডিপ স্টেট; রাষ্ট্রের ভেতরে যেভাবে পরিচালিত হয় আরেকটি রাষ্ট্র! | Deep State | Shadow Government&lt;/p&gt;</description>
-      <source url="https://www.desh.tv/video-gallery/news/608">দেশ টিভি</source>
     </item>
   </channel>
 </rss>
