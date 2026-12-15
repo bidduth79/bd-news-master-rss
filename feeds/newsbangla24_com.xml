@@ -1,139 +1,134 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>newsbangla24.com - আরএসএস ফিড</title>
     <link>https://newsbangla24.com</link>
     <description>newsbangla24.com এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 14 Dec 2026 22:07:15 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 15 Dec 2026 16:32:17 +0000</lastBuildDate>
     <item>
-      <title>বাংলাদেশের আর্থিক খাত সংস্কারে যুক্তরাজ্যের ট্রান্সফর্ম প্রকল্প চালু</title>
-      <link>https://www.newsbangla24.com/national/289869/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%BE%E0%A6%A4-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%AB%E0%A6%B0%E0%A7%8D%E0%A6%AE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%81-%C2%A0</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/national/289869/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%BE%E0%A6%A4-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%AB%E0%A6%B0%E0%A7%8D%E0%A6%AE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%81-%C2%A0</guid>
-      <pubDate>Tue, 15 Dec 2026 00:16:40 GMT</pubDate>
-      <description>বাংলাদেশের আর্থিক খাতকে আধুনিক, স্থিতিশীল ও অন্তর্ভুক্তিমূলক করতে পাঁচ বছর মেয়াদি ট্রান্সফর্মিং ফাইন্যান্সিয়াল সার্ভিসেস (ট্রান্সফর্ম) নামে একটি প্রকল্প চালু করেছে যুক্তরাজ্য সরকার। দেশের আর্থিক খাতের প্রাতিষ্ঠানিক ভিত্তি শক্তিশালী করার পাশাপাশি দীর্ঘমেয়াদি বিনিয়োগের সুযোগ সৃষ্টি ও আর্থিক সেবার পরিধ</description>
-      <source url="https://www.newsbangla24.com/national/289869/%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87%E0%A6%B0-%E0%A6%86%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%BF%E0%A6%95-%E0%A6%96%E0%A6%BE%E0%A6%A4-%E0%A6%B8%E0%A6%82%E0%A6%B8%E0%A7%8D%E0%A6%95%E0%A6%BE%E0%A6%B0%E0%A7%87-%E0%A6%AF%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%B0%E0%A6%BE%E0%A6%9C%E0%A7%8D%E0%A6%AF%E0%A7%87%E0%A6%B0-%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A8%E0%A7%8D%E0%A6%B8%E0%A6%AB%E0%A6%B0%E0%A7%8D%E0%A6%AE-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%95%E0%A6%B2%E0%A7%8D%E0%A6%AA-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A7%81-%C2%A0">newsbangla24.com</source>
+      <title>বিজ্ঞান-প্রযুক্তি</title>
+      <link>https://www.newsbangla24.com/science</link>
+      <guid isPermaLink="true">https://www.newsbangla24.com/science</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>বিজ্ঞান-প্রযুক্তি</description>
+      <source url="https://www.newsbangla24.com/science">newsbangla24.com</source>
     </item>
     <item>
-      <title>ঢাকায় শীর্ষ কূটনীতিকদের নিয়ে জাতিসংঘের প্রাতঃরাশ বৈঠক</title>
-      <link>https://www.newsbangla24.com/news/289868/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%95%E0%A7%82%E0%A6%9F%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%83%E0%A6%B0%E0%A6%BE%E0%A6%B6-%E0%A6%AC%E0%A7%88%E0%A6%A0%E0%A6%95</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/news/289868/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%95%E0%A7%82%E0%A6%9F%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%83%E0%A6%B0%E0%A6%BE%E0%A6%B6-%E0%A6%AC%E0%A7%88%E0%A6%A0%E0%A6%95</guid>
-      <pubDate>Tue, 15 Dec 2026 00:10:21 GMT</pubDate>
-      <description>ঢাকায় কর্মরত বিভিন্ন দেশের রাষ্ট্রদূত ও হাইকমিশনারদের নিয়ে প্রাতঃরাশ বৈঠক করেছে জাতিসংঘের আবাসিক সমন্বয়কারীর কার্যালয় (ইউএনআরসিও)। সোমবার (১৪ ডিসেম্বর) সকালে রাজধানীর গুলশানের ওয়েস্টিন হোটেলে এ বৈঠক হয়। সকাল ৮টায় শুরু হওয়া বৈঠকে যুক্তরাজ্য, অস্ট্রেলিয়া, কানাডা, ডেনমার্ক, নরওয়ে, সুইজারল্যান্ড, সুইডেন</description>
-      <source url="https://www.newsbangla24.com/news/289868/%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE%E0%A7%9F-%E0%A6%B6%E0%A7%80%E0%A6%B0%E0%A7%8D%E0%A6%B7-%E0%A6%95%E0%A7%82%E0%A6%9F%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%95%E0%A6%A6%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A7%9F%E0%A7%87-%E0%A6%9C%E0%A6%BE%E0%A6%A4%E0%A6%BF%E0%A6%B8%E0%A6%82%E0%A6%98%E0%A7%87%E0%A6%B0-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%A4%E0%A6%83%E0%A6%B0%E0%A6%BE%E0%A6%B6-%E0%A6%AC%E0%A7%88%E0%A6%A0%E0%A6%95">newsbangla24.com</source>
+      <title>ফুড অ্যান্ড ট্রাভেল</title>
+      <link>https://newsbangla24.com/food-travel</link>
+      <guid isPermaLink="true">https://newsbangla24.com/food-travel</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>ফুড অ্যান্ড ট্রাভেল</description>
+      <source url="https://newsbangla24.com/food-travel">newsbangla24.com</source>
     </item>
     <item>
-      <title>গঙ্গা চুক্তি না করলে ভারতও বিপদে পড়বে: পানিসম্পদ মন্ত্রী</title>
-      <link>https://www.newsbangla24.com/national/289867/%E0%A6%97%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A6%93-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A7%9C%E0%A6%AC%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%A6-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/national/289867/%E0%A6%97%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A6%93-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A7%9C%E0%A6%AC%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%A6-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80</guid>
-      <pubDate>Tue, 15 Dec 2026 00:08:32 GMT</pubDate>
-      <description>বাংলাদেশ ও ভারতের মধ্যকার ৩০ বছর মেয়াদি গঙ্গার পানিবণ্টন চুক্তির মেয়াদ শেষ হয়েছে গত ১২ ডিসেম্বর। এই চুক্তি না করলে ভারতও বিপদে পড়বে বলে জানিয়েছেন পানিসম্পদ মন্ত্রী মো. শহীদউদ্দীন চৌধুরী এ্যানি। সোমবার (১৪ ডিসেম্বর) সচিবালয়ে সাংবাদিকদের এক প্রশ্নের জবাবে তিনি এ কথা বলেন।
-মন্ত্রী বলেন, ভারতেরও উজান ভা</description>
-      <source url="https://www.newsbangla24.com/national/289867/%E0%A6%97%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A6%BE-%E0%A6%9A%E0%A7%81%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%A8%E0%A6%BE-%E0%A6%95%E0%A6%B0%E0%A6%B2%E0%A7%87-%E0%A6%AD%E0%A6%BE%E0%A6%B0%E0%A6%A4%E0%A6%93-%E0%A6%AC%E0%A6%BF%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A6%AA%E0%A7%9C%E0%A6%AC%E0%A7%87-%E0%A6%AA%E0%A6%BE%E0%A6%A8%E0%A6%BF%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%A6-%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80">newsbangla24.com</source>
+      <title>সিটিজেন জার্নালিজম</title>
+      <link>https://newsbangla24.com/citizenjournalism</link>
+      <guid isPermaLink="true">https://newsbangla24.com/citizenjournalism</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>সিটিজেন জার্নালিজম</description>
+      <source url="https://newsbangla24.com/citizenjournalism">newsbangla24.com</source>
+    </item>
+    <item>
+      <title>শারীরিক স্বাস্থ্য</title>
+      <link>https://newsbangla24.com/physical-health</link>
+      <guid isPermaLink="true">https://newsbangla24.com/physical-health</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>শারীরিক স্বাস্থ্য</description>
+      <source url="https://newsbangla24.com/physical-health">newsbangla24.com</source>
+    </item>
+    <item>
+      <title>মানসিক স্বাস্থ্য</title>
+      <link>https://newsbangla24.com/mental-health</link>
+      <guid isPermaLink="true">https://newsbangla24.com/mental-health</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>মানসিক স্বাস্থ্য</description>
+      <source url="https://newsbangla24.com/mental-health">newsbangla24.com</source>
+    </item>
+    <item>
+      <title>৪ জানুয়ারি বসছে ত্রয়োদশ সংসদের পঞ্চম অধিবেশন</title>
+      <link>https://newsbangla24.com/national/289912/৪-জানুয়ারি-বসছে-ত্রয়োদশ-সংসদের-পঞ্চম-অধিবেশন</link>
+      <guid isPermaLink="true">https://newsbangla24.com/national/289912/৪-জানুয়ারি-বসছে-ত্রয়োদশ-সংসদের-পঞ্চম-অধিবেশন</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <enclosure url="https://www.newsbangla24.com/assets/news_images/2026/11/23/Portal_Image_NB_6_1.%5B18%5D.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://www.newsbangla24.com/assets/news_images/2026/11/23/Portal_Image_NB_6_1.%5B18%5D.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://www.newsbangla24.com/assets/news_images/2026/11/23/Portal_Image_NB_6_1.%5B18%5D.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="৪ জানুয়ারি বসছে ত্রয়োদশ সংসদের পঞ্চম অধিবেশন" /&gt;&lt;/p&gt;&lt;p&gt;৪ জানুয়ারি বসছে ত্রয়োদশ সংসদের পঞ্চম অধিবেশন&lt;/p&gt;</description>
+      <source url="https://newsbangla24.com/national/289912/৪-জানুয়ারি-বসছে-ত্রয়োদশ-সংসদের-পঞ্চম-অধিবেশন">newsbangla24.com</source>
+    </item>
+    <item>
+      <title>বাংলাদেশ-ভারত সম্পর্কে অস্বস্তি থাকলেও সংঘাতের আশঙ্কা নেই: তথ্য উপদেষ্টা বাংলাদেশ ও ভারতের দ্বিপক্ষীয় সম্পর্কে কিছু অস্বস্তি ও মতপার্থক্য থাকলেও দুই দেশের মধ্যে সামরিক সংঘাত বা হামলার আশঙ্কা নেই বলে জানিয়েছেন প্রধানমন্ত্রীর তথ্য…</title>
+      <link>https://newsbangla24.com/national/289891/বাংলাদেশ-ভারত-সম্পর্কে-অস্বস্তি-থাকলেও-সংঘাতের-আশঙ্কা-নেই-তথ্য-উপদেষ্টা</link>
+      <guid isPermaLink="true">https://newsbangla24.com/national/289891/বাংলাদেশ-ভারত-সম্পর্কে-অস্বস্তি-থাকলেও-সংঘাতের-আশঙ্কা-নেই-তথ্য-উপদেষ্টা</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>বাংলাদেশ-ভারত সম্পর্কে অস্বস্তি থাকলেও সংঘাতের আশঙ্কা নেই: তথ্য উপদেষ্টা বাংলাদেশ ও ভারতের দ্বিপক্ষীয় সম্পর্কে কিছু অস্বস্তি ও মতপার্থক্য থাকলেও দুই দেশের মধ্যে সামরিক সংঘাত বা হামলার আশঙ্কা নেই বলে জানিয়েছেন প্রধানমন্ত্রীর তথ্য…</description>
+      <source url="https://newsbangla24.com/national/289891/বাংলাদেশ-ভারত-সম্পর্কে-অস্বস্তি-থাকলেও-সংঘাতের-আশঙ্কা-নেই-তথ্য-উপদেষ্টা">newsbangla24.com</source>
+    </item>
+    <item>
+      <title>জলবায়ু ঝুঁকি মোকাবিলায় মালদ্বীপের সঙ্গে যৌথভাবে কাজ করার আহ্বান রাষ্ট্রপতির রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর দুর্যোগ ব্যবস্থাপনা ও জলবায়ু সহনশীলতা জোরদারে বাংলাদেশ ও মালদ্বীপের মধ্যে পারস্পরিক যৌথ গবেষণা, জ্ঞান বিনিময় এবং প্রাতিষ্ঠানিক…</title>
+      <link>https://newsbangla24.com/national/289889/জলবায়ু-ঝুঁকি-মোকাবিলায়-মালদ্বীপের-সঙ্গে-যৌথভাবে-কাজ-করার-আহ্বান-রাষ্ট্রপতির</link>
+      <guid isPermaLink="true">https://newsbangla24.com/national/289889/জলবায়ু-ঝুঁকি-মোকাবিলায়-মালদ্বীপের-সঙ্গে-যৌথভাবে-কাজ-করার-আহ্বান-রাষ্ট্রপতির</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>জলবায়ু ঝুঁকি মোকাবিলায় মালদ্বীপের সঙ্গে যৌথভাবে কাজ করার আহ্বান রাষ্ট্রপতির রাষ্ট্রপতি মির্জা ফখরুল ইসলাম আলমগীর দুর্যোগ ব্যবস্থাপনা ও জলবায়ু সহনশীলতা জোরদারে বাংলাদেশ ও মালদ্বীপের মধ্যে পারস্পরিক যৌথ গবেষণা, জ্ঞান বিনিময় এবং প্রাতিষ্ঠানিক…</description>
+      <source url="https://newsbangla24.com/national/289889/জলবায়ু-ঝুঁকি-মোকাবিলায়-মালদ্বীপের-সঙ্গে-যৌথভাবে-কাজ-করার-আহ্বান-রাষ্ট্রপতির">newsbangla24.com</source>
+    </item>
+    <item>
+      <title>পুরান ঢাকার ঐতিহ্যবাহী বাকরখানি</title>
+      <link>https://www.youtube.com/watch?v=4I5mTZk57qI</link>
+      <guid isPermaLink="true">https://www.youtube.com/watch?v=4I5mTZk57qI</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>পুরান ঢাকার ঐতিহ্যবাহী বাকরখানি</description>
+      <source url="https://www.youtube.com/watch?v=4I5mTZk57qI">newsbangla24.com</source>
+    </item>
+    <item>
+      <title>বুদ্ধিজীবী হত্যাকাণ্ড নিয়ে জামায়াতের বক্তব্য হাস্যকর : তথ্য উপদেষ্টা</title>
+      <link>https://newsbangla24.com/national/289887/বুদ্ধিজীবী-হত্যাকাণ্ড-নিয়ে-জামায়াতের-বক্তব্য-হাস্যকর--তথ্য-উপদেষ্টা-</link>
+      <guid isPermaLink="true">https://newsbangla24.com/national/289887/বুদ্ধিজীবী-হত্যাকাণ্ড-নিয়ে-জামায়াতের-বক্তব্য-হাস্যকর--তথ্য-উপদেষ্টা-</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>বুদ্ধিজীবী হত্যাকাণ্ড নিয়ে জামায়াতের বক্তব্য হাস্যকর : তথ্য উপদেষ্টা</description>
+      <source url="https://newsbangla24.com/national/289887/বুদ্ধিজীবী-হত্যাকাণ্ড-নিয়ে-জামায়াতের-বক্তব্য-হাস্যকর--তথ্য-উপদেষ্টা-">newsbangla24.com</source>
+    </item>
+    <item>
+      <title>মালদ্বীপের প্রেসিডেন্টকে সম্মানসূচক ডক্টরেট ডিগ্রি দিল ঢাকা বিশ্ববিদ্যালয়</title>
+      <link>https://newsbangla24.com/national/289873/মালদ্বীপের-প্রেসিডেন্টকে-সম্মানসূচক-ডক্টরেট-ডিগ্রি-দিল-ঢাকা-বিশ্ববিদ্যালয়</link>
+      <guid isPermaLink="true">https://newsbangla24.com/national/289873/মালদ্বীপের-প্রেসিডেন্টকে-সম্মানসূচক-ডক্টরেট-ডিগ্রি-দিল-ঢাকা-বিশ্ববিদ্যালয়</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>মালদ্বীপের প্রেসিডেন্টকে সম্মানসূচক ডক্টরেট ডিগ্রি দিল ঢাকা বিশ্ববিদ্যালয়</description>
+      <source url="https://newsbangla24.com/national/289873/মালদ্বীপের-প্রেসিডেন্টকে-সম্মানসূচক-ডক্টরেট-ডিগ্রি-দিল-ঢাকা-বিশ্ববিদ্যালয়">newsbangla24.com</source>
+    </item>
+    <item>
+      <title>মালদ্বীপ বাংলাদেশের মূল্যবান বন্ধু: রাষ্ট্রপতি</title>
+      <link>https://newsbangla24.com/national/289881/মালদ্বীপ-বাংলাদেশের-মূল্যবান-বন্ধু-রাষ্ট্রপতি</link>
+      <guid isPermaLink="true">https://newsbangla24.com/national/289881/মালদ্বীপ-বাংলাদেশের-মূল্যবান-বন্ধু-রাষ্ট্রপতি</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>মালদ্বীপ বাংলাদেশের মূল্যবান বন্ধু: রাষ্ট্রপতি</description>
+      <source url="https://newsbangla24.com/national/289881/মালদ্বীপ-বাংলাদেশের-মূল্যবান-বন্ধু-রাষ্ট্রপতি">newsbangla24.com</source>
     </item>
     <item>
       <title>ট্রিলিয়ন ডলারের অর্থনীতিতে এভিয়েশন-অ্যারোস্পেস হবে নতুন চালিকাশক্তি: অর্থমন্ত্রী</title>
-      <link>https://www.newsbangla24.com/national/289866/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%A8-%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87%E0%A6%B6%E0%A6%A8-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B8-%E0%A6%B9%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/national/289866/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%A8-%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87%E0%A6%B6%E0%A6%A8-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B8-%E0%A6%B9%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80</guid>
-      <pubDate>Tue, 15 Dec 2026 00:05:59 GMT</pubDate>
-      <description>২০৩৪ সালের মধ্যে বাংলাদেশকে ট্রিলিয়ন ডলারের অর্থনীতিতে রূপান্তরের লক্ষ্য অর্জনে এভিয়েশন ও অ্যারোস্পেস খাতকে প্রবৃদ্ধির নতুন চালিকাশক্তি হিসেবে গড়ে তোলার ওপর গুরুত্ব দিয়েছেন অর্থ ও পরিকল্পনামন্ত্রী আমীর খসরু মাহমুদ চৌধুরী।
-তিনি বলেছেন, ট্রিলিয়ন ডলারের অর্থনীতি গড়ে তোলার লক্ষ্য শুধু অর্থনীতির আকার বাড়</description>
-      <source url="https://www.newsbangla24.com/national/289866/%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BF%E0%A6%B2%E0%A6%BF%E0%A7%9F%E0%A6%A8-%E0%A6%A1%E0%A6%B2%E0%A6%BE%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A6%BF%E0%A6%A4%E0%A7%87-%E0%A6%8F%E0%A6%AD%E0%A6%BF%E0%A7%9F%E0%A7%87%E0%A6%B6%E0%A6%A8-%E0%A6%85%E0%A7%8D%E0%A6%AF%E0%A6%BE%E0%A6%B0%E0%A7%8B%E0%A6%B8%E0%A7%8D%E0%A6%AA%E0%A7%87%E0%A6%B8-%E0%A6%B9%E0%A6%AC%E0%A7%87-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%9A%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%BE%E0%A6%B6%E0%A6%95%E0%A7%8D%E0%A6%A4%E0%A6%BF-%E0%A6%85%E0%A6%B0%E0%A7%8D%E0%A6%A5%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80">newsbangla24.com</source>
+      <link>https://newsbangla24.com/national/289866/ট্রিলিয়ন-ডলারের-অর্থনীতিতে-এভিয়েশন-অ্যারোস্পেস-হবে-নতুন-চালিকাশক্তি-অর্থমন্ত্রী</link>
+      <guid isPermaLink="true">https://newsbangla24.com/national/289866/ট্রিলিয়ন-ডলারের-অর্থনীতিতে-এভিয়েশন-অ্যারোস্পেস-হবে-নতুন-চালিকাশক্তি-অর্থমন্ত্রী</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>ট্রিলিয়ন ডলারের অর্থনীতিতে এভিয়েশন-অ্যারোস্পেস হবে নতুন চালিকাশক্তি: অর্থমন্ত্রী</description>
+      <source url="https://newsbangla24.com/national/289866/ট্রিলিয়ন-ডলারের-অর্থনীতিতে-এভিয়েশন-অ্যারোস্পেস-হবে-নতুন-চালিকাশক্তি-অর্থমন্ত্রী">newsbangla24.com</source>
     </item>
     <item>
-      <title>ইউপি ভোটে শতভাগ প্রস্তুত ইসি</title>
-      <link>https://www.newsbangla24.com/election/289865/%E0%A6%87%E0%A6%89%E0%A6%AA%E0%A6%BF-%E0%A6%AD%E0%A7%8B%E0%A6%9F%E0%A7%87-%E0%A6%B6%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%97-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4-%E0%A6%87%E0%A6%B8%E0%A6%BF</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/election/289865/%E0%A6%87%E0%A6%89%E0%A6%AA%E0%A6%BF-%E0%A6%AD%E0%A7%8B%E0%A6%9F%E0%A7%87-%E0%A6%B6%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%97-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4-%E0%A6%87%E0%A6%B8%E0%A6%BF</guid>
-      <pubDate>Tue, 15 Dec 2026 00:04:13 GMT</pubDate>
-      <description>প্রথম ধাপের ইউনিয়ন পরিষদ (ইউপি) নির্বাচন অবাধ, সুষ্ঠু ও শান্তিপূর্ণ করতে সব ধরনের প্রস্তুতি সম্পন্ন করেছে নির্বাচন কমিশন (ইসি)। আগামী ২১ জানুয়ারি দেশের ৬৩ জেলার ১২৭টি উপজেলার ১ হাজার ৩৫টি ইউনিয়নে ভোটগ্রহণ অনুষ্ঠিত হবে। নির্বাচনে নিরাপত্তা ও স্বচ্ছতা নিশ্চিত করতে শতভাগ ভোটকেন্দ্রে সিসিটিভি ক্যামেরা স</description>
-      <source url="https://www.newsbangla24.com/election/289865/%E0%A6%87%E0%A6%89%E0%A6%AA%E0%A6%BF-%E0%A6%AD%E0%A7%8B%E0%A6%9F%E0%A7%87-%E0%A6%B6%E0%A6%A4%E0%A6%AD%E0%A6%BE%E0%A6%97-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B8%E0%A7%8D%E0%A6%A4%E0%A7%81%E0%A6%A4-%E0%A6%87%E0%A6%B8%E0%A6%BF">newsbangla24.com</source>
+      <title>ডাঃ জুবাইদা রহমানের সঙ্গে সাক্ষাৎ করলেন মালদ্বীপের ফার্স্ট লেডি সাজিদা মোহাম্মদ</title>
+      <link>https://newsbangla24.com/national/289847/ডাঃ-জুবাইদা-রহমানের-সঙ্গে-সাক্ষাৎ-করলেন-মালদ্বীপের-ফার্স্ট-লেডি-সাজিদা-মোহাম্মদ</link>
+      <guid isPermaLink="true">https://newsbangla24.com/national/289847/ডাঃ-জুবাইদা-রহমানের-সঙ্গে-সাক্ষাৎ-করলেন-মালদ্বীপের-ফার্স্ট-লেডি-সাজিদা-মোহাম্মদ</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <enclosure url="https://newsbangla24.com/assets/importent_images/placeholder-thumbs.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://newsbangla24.com/assets/importent_images/placeholder-thumbs.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://newsbangla24.com/assets/importent_images/placeholder-thumbs.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="ডাঃ জুবাইদা রহমানের সঙ্গে সাক্ষাৎ করলেন মালদ্বীপের ফার্স্ট লেডি সাজিদা মোহাম্মদ" /&gt;&lt;/p&gt;&lt;p&gt;ডাঃ জুবাইদা রহমানের সঙ্গে সাক্ষাৎ করলেন মালদ্বীপের ফার্স্ট লেডি সাজিদা মোহাম্মদ&lt;/p&gt;</description>
+      <source url="https://newsbangla24.com/national/289847/ডাঃ-জুবাইদা-রহমানের-সঙ্গে-সাক্ষাৎ-করলেন-মালদ্বীপের-ফার্স্ট-লেডি-সাজিদা-মোহাম্মদ">newsbangla24.com</source>
     </item>
     <item>
-      <title>স্থানীয় সরকার নির্বাচন নির্দলীয় ও দলীয় প্রতীকহীন হবে: মীর শাহে আলম</title>
-      <link>https://www.newsbangla24.com/news/289864/%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A7%9F-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A6%B2%E0%A7%80%E0%A7%9F-%E0%A6%93-%E0%A6%A6%E0%A6%B2%E0%A7%80%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A6%95%E0%A6%B9%E0%A7%80%E0%A6%A8-%E0%A6%B9%E0%A6%AC%E0%A7%87-%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A6%AE</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/news/289864/%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A7%9F-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A6%B2%E0%A7%80%E0%A7%9F-%E0%A6%93-%E0%A6%A6%E0%A6%B2%E0%A7%80%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A6%95%E0%A6%B9%E0%A7%80%E0%A6%A8-%E0%A6%B9%E0%A6%AC%E0%A7%87-%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A6%AE</guid>
-      <pubDate>Tue, 15 Dec 2026 00:02:28 GMT</pubDate>
-      <description>স্থানীয় সরকার নির্বাচন যাতে দলীয় প্রভাবের বাইরে থাকে এবং গণতান্ত্রিক পরিবেশে হয়, সে লক্ষ্যে বর্তমান সরকার প্রথম অধিবেশনেই আইন সংশোধন করে দলীয় প্রতীক ও মনোনয়নের বিধান বাতিল করেছে বলে জানিয়েছেন স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় প্রতিমন্ত্রী মীর শাহে আলম। তিনি বলেছেন, স্থানীয় সরকার প্রতিষ্ঠানগুলো সরক</description>
-      <source url="https://www.newsbangla24.com/news/289864/%E0%A6%B8%E0%A7%8D%E0%A6%A5%E0%A6%BE%E0%A6%A8%E0%A7%80%E0%A7%9F-%E0%A6%B8%E0%A6%B0%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%9A%E0%A6%A8-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%A6%E0%A6%B2%E0%A7%80%E0%A7%9F-%E0%A6%93-%E0%A6%A6%E0%A6%B2%E0%A7%80%E0%A7%9F-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A4%E0%A7%80%E0%A6%95%E0%A6%B9%E0%A7%80%E0%A6%A8-%E0%A6%B9%E0%A6%AC%E0%A7%87-%E0%A6%AE%E0%A7%80%E0%A6%B0-%E0%A6%B6%E0%A6%BE%E0%A6%B9%E0%A7%87-%E0%A6%86%E0%A6%B2%E0%A6%AE">newsbangla24.com</source>
-    </item>
-    <item>
-      <title>পরিবেশ সংরক্ষণ ও জলবায়ু পরিবর্তন মোকাবিলায় বাংলাদেশ ও মালদ্বীপের মধ্যে সমঝোতা স্মারক স্বাক্ষর</title>
-      <link>https://www.newsbangla24.com/national/289863/%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%93-%E0%A6%9C%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A7%81-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8-%E0%A6%AE%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%93-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%9D%E0%A7%8B%E0%A6%A4%E0%A6%BE-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%B0</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/national/289863/%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%93-%E0%A6%9C%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A7%81-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8-%E0%A6%AE%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%93-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%9D%E0%A7%8B%E0%A6%A4%E0%A6%BE-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%B0</guid>
-      <pubDate>Mon, 14 Dec 2026 23:40:21 GMT</pubDate>
-      <description>পরিবেশ ও জীববৈচিত্র্য সংরক্ষণ, জলবায়ু পরিবর্তনের বিরূপ প্রভাব মোকাবিলা, কার্বন মার্কেটর উন্নয়ন এবং প্লাস্টিক দূষণ নিয়ন্ত্রণসহ পাঁচটি গুরুত্বপূর্ণ খাতে দ্বিপক্ষীয় সহযোগিতা জোরদারে বাংলাদেশ ও মালদ্বীপের মধ্যে একটি সমঝোতা স্মারক স্বাক্ষরিত হয়েছে।
-সোমবার (১৪ ডিসেম্বর) রাজধানীর তেজগাঁওয়ে প্রধানমন্ত্রীর ক</description>
-      <source url="https://www.newsbangla24.com/national/289863/%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%B6-%E0%A6%B8%E0%A6%82%E0%A6%B0%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%A3-%E0%A6%93-%E0%A6%9C%E0%A6%B2%E0%A6%AC%E0%A6%BE%E0%A7%9F%E0%A7%81-%E0%A6%AA%E0%A6%B0%E0%A6%BF%E0%A6%AC%E0%A6%B0%E0%A7%8D%E0%A6%A4%E0%A6%A8-%E0%A6%AE%E0%A7%8B%E0%A6%95%E0%A6%BE%E0%A6%AC%E0%A6%BF%E0%A6%B2%E0%A6%BE%E0%A7%9F-%E0%A6%AC%E0%A6%BE%E0%A6%82%E0%A6%B2%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6-%E0%A6%93-%E0%A6%AE%E0%A6%BE%E0%A6%B2%E0%A6%A6%E0%A7%8D%E0%A6%AC%E0%A7%80%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%B8%E0%A6%AE%E0%A6%9D%E0%A7%8B%E0%A6%A4%E0%A6%BE-%E0%A6%B8%E0%A7%8D%E0%A6%AE%E0%A6%BE%E0%A6%B0%E0%A6%95-%E0%A6%B8%E0%A7%8D%E0%A6%AC%E0%A6%BE%E0%A6%95%E0%A7%8D%E0%A6%B7%E0%A6%B0">newsbangla24.com</source>
-    </item>
-    <item>
-      <title>শহীদ বুদ্ধিজীবী দিবসে ডিএনসিসি প্রশাসকের শ্রদ্ধা নিবেদন</title>
-      <link>https://www.newsbangla24.com/news/289862/%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8%E0%A7%87-%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/news/289862/%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8%E0%A7%87-%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8</guid>
-      <pubDate>Mon, 14 Dec 2026 23:38:32 GMT</pubDate>
-      <description>শহীদ বুদ্ধিজীবী দিবস উপলক্ষে ঢাকা উত্তর সিটি কর্পোরেশনের (ডিএনসিসি) পক্ষ থেকে মিরপুর শহীদ বুদ্ধিজীবী স্মৃতিসৌধে পুষ্পস্তবক অর্পণ করে গভীর শ্রদ্ধা নিবেদন করেছেন ডিএনসিসি প্রশাসক মোঃ শফিকুল ইসলাম খান মিল্টন।
-​সোমবার (১৪ ডিসেম্বর) সকালে মহামান্য রাষ্ট্রপতি ও মাননীয় প্রধানমন্ত্রীর শ্রদ্ধা নিবেদনের পর ড</description>
-      <source url="https://www.newsbangla24.com/news/289862/%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8%E0%A7%87-%E0%A6%A1%E0%A6%BF%E0%A6%8F%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%B8%E0%A6%BF-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%B6%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87%E0%A6%B0-%E0%A6%B6%E0%A7%8D%E0%A6%B0%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BE-%E0%A6%A8%E0%A6%BF%E0%A6%AC%E0%A7%87%E0%A6%A6%E0%A6%A8">newsbangla24.com</source>
-    </item>
-    <item>
-      <title>কিশোরগঞ্জ সেন্ট্রাল প্রেস ক্লাবের নতুন কমিটি গঠন, আশরাফ সভাপতি-আল আমিন সম্পাদক</title>
-      <link>https://www.newsbangla24.com/news/289861/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8-%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF-%E0%A6%97%E0%A6%A0%E0%A6%A8-%E0%A6%86%E0%A6%B6%E0%A6%B0%E0%A6%BE%E0%A6%AB-%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A6%BF-%E0%A6%86%E0%A6%B2-%E0%A6%86%E0%A6%AE%E0%A6%BF%E0%A6%A8-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%95</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/news/289861/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8-%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF-%E0%A6%97%E0%A6%A0%E0%A6%A8-%E0%A6%86%E0%A6%B6%E0%A6%B0%E0%A6%BE%E0%A6%AB-%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A6%BF-%E0%A6%86%E0%A6%B2-%E0%A6%86%E0%A6%AE%E0%A6%BF%E0%A6%A8-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%95</guid>
-      <pubDate>Mon, 14 Dec 2026 23:36:49 GMT</pubDate>
-      <description>জেলার সাংবাদিকদের প্রধান সংগঠন কিশোরগঞ্জ সেন্ট্রাল প্রেস ক্লাব এর নতুন কার্যকরী পরিষদ গঠন করা হয়েছে। নির্বাচনের মাধ্যমে ২০২৭-২০২৮ সালের জন্য এ নতুন কমিটি গঠন করা হয়। সোমবার (১৪ ডিসেম্বর) সন্ধ্যায় আনুষ্ঠানিকভাবে ১৭ সদস্যবিশিষ্ট নতুন কমিটি ঘোষণা করেন নির্বাচন পরিচালনা কমিটির চেয়ারম্যান আবদুর রহমান রুম</description>
-      <source url="https://www.newsbangla24.com/news/289861/%E0%A6%95%E0%A6%BF%E0%A6%B6%E0%A7%8B%E0%A6%B0%E0%A6%97%E0%A6%9E%E0%A7%8D%E0%A6%9C-%E0%A6%B8%E0%A7%87%E0%A6%A8%E0%A7%8D%E0%A6%9F%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%B2-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8-%E0%A6%95%E0%A7%8D%E0%A6%B2%E0%A6%BE%E0%A6%AC%E0%A7%87%E0%A6%B0-%E0%A6%A8%E0%A6%A4%E0%A7%81%E0%A6%A8-%E0%A6%95%E0%A6%AE%E0%A6%BF%E0%A6%9F%E0%A6%BF-%E0%A6%97%E0%A6%A0%E0%A6%A8-%E0%A6%86%E0%A6%B6%E0%A6%B0%E0%A6%BE%E0%A6%AB-%E0%A6%B8%E0%A6%AD%E0%A6%BE%E0%A6%AA%E0%A6%A4%E0%A6%BF-%E0%A6%86%E0%A6%B2-%E0%A6%86%E0%A6%AE%E0%A6%BF%E0%A6%A8-%E0%A6%B8%E0%A6%AE%E0%A7%8D%E0%A6%AA%E0%A6%BE%E0%A6%A6%E0%A6%95">newsbangla24.com</source>
-    </item>
-    <item>
-      <title>ইউরোপের সংকটের জন্য চীন দায়ী নয়: শি চিনপিং</title>
-      <link>https://www.newsbangla24.com/international/289860/%E0%A6%87%E0%A6%89%E0%A6%B0%E0%A7%8B%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A7%80%E0%A6%A8-%E0%A6%A6%E0%A6%BE%E0%A7%9F%E0%A7%80-%E0%A6%A8%E0%A7%9F-%E0%A6%B6%E0%A6%BF-%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%82</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/international/289860/%E0%A6%87%E0%A6%89%E0%A6%B0%E0%A7%8B%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A7%80%E0%A6%A8-%E0%A6%A6%E0%A6%BE%E0%A7%9F%E0%A7%80-%E0%A6%A8%E0%A7%9F-%E0%A6%B6%E0%A6%BF-%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%82</guid>
-      <pubDate>Mon, 14 Dec 2026 23:20:10 GMT</pubDate>
-      <description>ইউরোপ বর্তমানে যেসব সমস্যার মুখোমুখি হচ্ছে, তার জন্য চীন দায়ী নয় বলে মন্তব্য করেছেন চীনের প্রেসিডেন্ট শি চিনপিং। একই সঙ্গে চীন ও ইউরোপীয় ইউনিয়নের (ইইউ) মধ্যে ক্রমবর্ধমান বাণিজ্য ঘাটতি কমাতে সংলাপ ও আলোচনার মাধ্যমে সমাধানের ওপর গুরুত্ব দিয়েছেন তিনি।
-সোমবার (১৪ ডিসেম্বর) যুক্তরাষ্ট্রের মিয়ামিতে অনুষ্ঠ</description>
-      <source url="https://www.newsbangla24.com/international/289860/%E0%A6%87%E0%A6%89%E0%A6%B0%E0%A7%8B%E0%A6%AA%E0%A7%87%E0%A6%B0-%E0%A6%B8%E0%A6%82%E0%A6%95%E0%A6%9F%E0%A7%87%E0%A6%B0-%E0%A6%9C%E0%A6%A8%E0%A7%8D%E0%A6%AF-%E0%A6%9A%E0%A7%80%E0%A6%A8-%E0%A6%A6%E0%A6%BE%E0%A7%9F%E0%A7%80-%E0%A6%A8%E0%A7%9F-%E0%A6%B6%E0%A6%BF-%E0%A6%9A%E0%A6%BF%E0%A6%A8%E0%A6%AA%E0%A6%BF%E0%A6%82">newsbangla24.com</source>
-    </item>
-    <item>
-      <title>ইন্দোনেশিয়ায় সামরিক হেলিকপ্টার বিধ্বস্ত, নিহত ৬</title>
-      <link>https://www.newsbangla24.com/international/289859/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%AA%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AC</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/international/289859/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%AA%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AC</guid>
-      <pubDate>Mon, 14 Dec 2026 23:03:29 GMT</pubDate>
-      <description>ইন্দোনেশিয়ার পশ্চিম জাভা প্রদেশের পাহাড়ি এলাকায় সামরিক হেলিকপ্টার বিধ্বস্ত হয়ে ছয় সেনাসদস্য নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও একজন। রোববার (১৩ ডিসেম্বর) সেনাবাহিনীর সাত সদস্যকে নিয়ে হেলিকপ্টারটি বিধ্বস্ত হয়।
-সেনাবাহিনীর এক বিবৃতিতে জানানো হয়েছে, পশ্চিম জাভায় সামরিক মহড়া চলাকালে এ দুর্ঘটনা ঘটে। তবে</description>
-      <source url="https://www.newsbangla24.com/international/289859/%E0%A6%87%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A7%8B%E0%A6%A8%E0%A7%87%E0%A6%B6%E0%A6%BF%E0%A7%9F%E0%A6%BE%E0%A7%9F-%E0%A6%B8%E0%A6%BE%E0%A6%AE%E0%A6%B0%E0%A6%BF%E0%A6%95-%E0%A6%B9%E0%A7%87%E0%A6%B2%E0%A6%BF%E0%A6%95%E0%A6%AA%E0%A7%8D%E0%A6%9F%E0%A6%BE%E0%A6%B0-%E0%A6%AC%E0%A6%BF%E0%A6%A7%E0%A7%8D%E0%A6%AC%E0%A6%B8%E0%A7%8D%E0%A6%A4-%E0%A6%A8%E0%A6%BF%E0%A6%B9%E0%A6%A4-%E0%A7%AC">newsbangla24.com</source>
-    </item>
-    <item>
-      <title>ময়মনসিংহে এক বাড়ি নিয়ে আস্ত গ্রাম, বাসিন্দা ছিলেন ২ জন</title>
-      <link>https://www.newsbangla24.com/news/289858/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A4-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%A8-%E0%A6%9C%E0%A6%A8</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/news/289858/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A4-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%A8-%E0%A6%9C%E0%A6%A8</guid>
-      <pubDate>Mon, 14 Dec 2026 21:43:27 GMT</pubDate>
-      <description>একটি বাড়ি নিয়েই আস্ত একটি গ্রাম! নেই একাধিক পাড়া, নেই সারি সারি বসতবাড়ি, নেই আলাদা কোনো জনপদ। অথচ সরকারি ভূমি রেকর্ড ও মানচিত্রে রয়েছে গ্রামটির স্বতন্ত্র পরিচয়। ময়মনসিংহের ঈশ্বরগঞ্জ উপজেলার রাজীবপুর ইউনিয়নের এমনই এক ব্যতিক্রমী গ্রামের নাম উমানাথপুর। একসময় এই গ্রামের একমাত্র বাড়িতে বসবাস কর</description>
-      <source url="https://www.newsbangla24.com/news/289858/%E0%A6%AE%E0%A7%9F%E0%A6%AE%E0%A6%A8%E0%A6%B8%E0%A6%BF%E0%A6%82%E0%A6%B9%E0%A7%87-%E0%A6%8F%E0%A6%95-%E0%A6%AC%E0%A6%BE%E0%A6%A1%E0%A6%BC%E0%A6%BF-%E0%A6%A8%E0%A6%BF%E0%A6%AF%E0%A6%BC%E0%A7%87-%E0%A6%86%E0%A6%B8%E0%A7%8D%E0%A6%A4-%E0%A6%97%E0%A7%8D%E0%A6%B0%E0%A6%BE%E0%A6%AE-%E0%A6%AC%E0%A6%BE%E0%A6%B8%E0%A6%BF%E0%A6%A8%E0%A7%8D%E0%A6%A6%E0%A6%BE-%E0%A6%9B%E0%A6%BF%E0%A6%B2%E0%A7%87%E0%A6%A8-%E0%A7%A8-%E0%A6%9C%E0%A6%A8">newsbangla24.com</source>
-    </item>
-    <item>
-      <title>ফেনীতে কনস্টেবল পদে ৬৪ তরুণ-তরুণীর নাম ঘোষণা</title>
-      <link>https://www.newsbangla24.com/news/289857/%E0%A6%AB%E0%A7%87%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%AC%E0%A6%B2-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A7%AC%E0%A7%AA-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/news/289857/%E0%A6%AB%E0%A7%87%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%AC%E0%A6%B2-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A7%AC%E0%A7%AA-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE</guid>
-      <pubDate>Mon, 14 Dec 2026 21:34:48 GMT</pubDate>
-      <description>ফেনীতে ট্রেইনি রিক্রুট কনস্টেবল (টিআরসি) পদে প্রাথমিকভাবে নির্বাচিত হয়েছেন ৬৪ জন তরুণ-তরুণী। সেবার ব্রতে চাকরি প্রতিপাদ্যে শনিবার (১২ ডিসেম্বর) রাতে ফেনী পুলিশ লাইন্সের ড্রিল শেডে আয়োজিত অনুষ্ঠানে তাদের নাম ঘোষণা করা হয়।
-অনুষ্ঠানে নির্বাচিত প্রার্থীদের ফুল দিয়ে শুভেচ্ছা জানান ফেনীর পুলিশ সুপার মো. জ</description>
-      <source url="https://www.newsbangla24.com/news/289857/%E0%A6%AB%E0%A7%87%E0%A6%A8%E0%A7%80%E0%A6%A4%E0%A7%87-%E0%A6%95%E0%A6%A8%E0%A6%B8%E0%A7%8D%E0%A6%9F%E0%A7%87%E0%A6%AC%E0%A6%B2-%E0%A6%AA%E0%A6%A6%E0%A7%87-%E0%A7%AC%E0%A7%AA-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3-%E0%A6%A4%E0%A6%B0%E0%A7%81%E0%A6%A3%E0%A7%80%E0%A6%B0-%E0%A6%A8%E0%A6%BE%E0%A6%AE-%E0%A6%98%E0%A7%8B%E0%A6%B7%E0%A6%A3%E0%A6%BE">newsbangla24.com</source>
-    </item>
-    <item>
-      <title>হামাসকে দেড় বছরের মধ্যে নির্মূলের অঙ্গীকার ইসরায়েল প্রধানমন্ত্রীর</title>
-      <link>https://www.newsbangla24.com/international/289856/%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A7%9C-%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/international/289856/%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A7%9C-%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0</guid>
-      <pubDate>Mon, 14 Dec 2026 21:02:41 GMT</pubDate>
-      <description>আগামী দেড় বছরের মধ্যে হামাসের সক্ষমতা পুরোপুরি নির্মূল করার অঙ্গীকার ব্যক্ত করেছেন ইসরায়েলের প্রধানমন্ত্রী গাদি আইজেনকট। সোমবার (১৪ ডিসেম্বর) মন্ত্রিসভার বৈঠকে তিনি ক্ষমতা গ্রহণের পর নির্বাচনী প্রচারে দেওয়া প্রতিশ্রুতি পুনর্ব্যক্ত করে এ কথা বলেন। বার্তা সংস্থা এএফপির প্রতিবেদনে এই তথ্য উঠে এসেছে।
-গত</description>
-      <source url="https://www.newsbangla24.com/international/289856/%E0%A6%B9%E0%A6%BE%E0%A6%AE%E0%A6%BE%E0%A6%B8%E0%A6%95%E0%A7%87-%E0%A6%A6%E0%A7%87%E0%A7%9C-%E0%A6%AC%E0%A6%9B%E0%A6%B0%E0%A7%87%E0%A6%B0-%E0%A6%AE%E0%A6%A7%E0%A7%8D%E0%A6%AF%E0%A7%87-%E0%A6%A8%E0%A6%BF%E0%A6%B0%E0%A7%8D%E0%A6%AE%E0%A7%82%E0%A6%B2%E0%A7%87%E0%A6%B0-%E0%A6%85%E0%A6%99%E0%A7%8D%E0%A6%97%E0%A7%80%E0%A6%95%E0%A6%BE%E0%A6%B0-%E0%A6%87%E0%A6%B8%E0%A6%B0%E0%A6%BE%E0%A7%9F%E0%A7%87%E0%A6%B2-%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A6%A7%E0%A6%BE%E0%A6%A8%E0%A6%AE%E0%A6%A8%E0%A7%8D%E0%A6%A4%E0%A7%8D%E0%A6%B0%E0%A7%80%E0%A6%B0">newsbangla24.com</source>
-    </item>
-    <item>
-      <title>সারাদেশে শহীদ বুদ্ধিজীবী দিবস পালিত</title>
-      <link>https://www.newsbangla24.com/news/289855/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%A4</link>
-      <guid isPermaLink="true">https://www.newsbangla24.com/news/289855/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%A4</guid>
-      <pubDate>Mon, 14 Dec 2026 20:48:21 GMT</pubDate>
-      <description>যথাযোগ্য মর্যাদা ও শ্রদ্ধায় সোমবার (১৪ ডিসেম্বর) সারাদেশে শহীদ বুদ্ধিজীবী দিবস পালিত হয়েছে। দৈনিক বাংলার ব্যুরো, জেলা ও উপজেলা প্রতিনিধিদের পাঠানো খবর তুলে ধরা হলো:
-খুলনা ব্যুরো: সরকারি ও বেসরকারি বিভিন্ন সংগঠনের উদ্যোগে যথাযথ মর্যাদায় শহীদ বুদ্ধিজীবী দিবস পালিত হয়েছে। এ উপলক্ষে সোমবার (১৪ ডিসেম্বর)</description>
-      <source url="https://www.newsbangla24.com/news/289855/%E0%A6%B8%E0%A6%BE%E0%A6%B0%E0%A6%BE%E0%A6%A6%E0%A7%87%E0%A6%B6%E0%A7%87-%E0%A6%B6%E0%A6%B9%E0%A7%80%E0%A6%A6-%E0%A6%AC%E0%A7%81%E0%A6%A6%E0%A7%8D%E0%A6%A7%E0%A6%BF%E0%A6%9C%E0%A7%80%E0%A6%AC%E0%A7%80-%E0%A6%A6%E0%A6%BF%E0%A6%AC%E0%A6%B8-%E0%A6%AA%E0%A6%BE%E0%A6%B2%E0%A6%BF%E0%A6%A4">newsbangla24.com</source>
+      <title>দলীয় প্রভাব খাটিয়ে ইউপি নির্বাচনে জয়ী হওয়ার সুযোগ নেই: মীর শাহে আলম স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় প্রতিমন্ত্রী মীর শাহে আলম স্পষ্ট জানিয়েছেন যে, আসন্ন ইউনিয়ন…</title>
+      <link>https://newsbangla24.com/national/289813/দলীয়-প্রভাব-খাটিয়ে-ইউপি-নির্বাচনে-জয়ী-হওয়ার-সুযোগ-নেই-মীর-শাহে-আলম</link>
+      <guid isPermaLink="true">https://newsbangla24.com/national/289813/দলীয়-প্রভাব-খাটিয়ে-ইউপি-নির্বাচনে-জয়ী-হওয়ার-সুযোগ-নেই-মীর-শাহে-আলম</guid>
+      <pubDate>Tue, 15 Dec 2026 16:32:17 +0000</pubDate>
+      <description>দলীয় প্রভাব খাটিয়ে ইউপি নির্বাচনে জয়ী হওয়ার সুযোগ নেই: মীর শাহে আলম স্থানীয় সরকার, পল্লী উন্নয়ন ও সমবায় প্রতিমন্ত্রী মীর শাহে আলম স্পষ্ট জানিয়েছেন যে, আসন্ন ইউনিয়ন…</description>
+      <source url="https://newsbangla24.com/national/289813/দলীয়-প্রভাব-খাটিয়ে-ইউপি-নির্বাচনে-জয়ী-হওয়ার-সুযোগ-নেই-মীর-শাহে-আলম">newsbangla24.com</source>
     </item>
   </channel>
 </rss>
