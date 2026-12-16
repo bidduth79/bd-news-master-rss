@@ -1,130 +1,110 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>পাহাড়বার্তা - আরএসএস ফিড</title>
     <link>https://paharbarta.com</link>
     <description>পাহাড়বার্তা এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Tue, 15 Dec 2026 16:32:10 +0000</lastBuildDate>
-    <item>
-      <title>পাহাড়বার্তা পরিবার</title>
-      <link>https://paharbarta.com/family/</link>
-      <guid isPermaLink="true">https://paharbarta.com/family/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>পাহাড়বার্তা পরিবার</description>
-      <source url="https://paharbarta.com/family/">পাহাড়বার্তা</source>
-    </item>
-    <item>
-      <title>গুরুত্বপূর্ণ লিংক</title>
-      <link>https://paharbarta.com/chtlinks/</link>
-      <guid isPermaLink="true">https://paharbarta.com/chtlinks/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>গুরুত্বপূর্ণ লিংক</description>
-      <source url="https://paharbarta.com/chtlinks/">পাহাড়বার্তা</source>
-    </item>
+    <lastBuildDate>Wed, 16 Dec 2026 07:55:04 +0000</lastBuildDate>
     <item>
       <title>রাজস্থলীতে আগুনে দগ্ধ হয়ে প্রাণ গেল স্কুলছাত্রীর</title>
       <link>https://paharbarta.com/%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a6%b8%e0%a7%8d%e0%a6%a5%e0%a6%b2%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%86%e0%a6%97%e0%a7%81%e0%a6%a8%e0%a7%87-%e0%a6%a6%e0%a6%97%e0%a7%8d%e0%a6%a7-%e0%a6%b9%e0%a6%af/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a6%b8%e0%a7%8d%e0%a6%a5%e0%a6%b2%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%86%e0%a6%97%e0%a7%81%e0%a6%a8%e0%a7%87-%e0%a6%a6%e0%a6%97%e0%a7%8d%e0%a6%a7-%e0%a6%b9%e0%a6%af/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>রাজস্থলীতে আগুনে দগ্ধ হয়ে প্রাণ গেল স্কুলছাত্রীর</description>
+      <pubDate>Tue, 15 Dec 2026 10:59:07 +0000</pubDate>
+      <enclosure url="https://paharbarta.com/wp-content/uploads/1-2-copy-1.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://paharbarta.com/wp-content/uploads/1-2-copy-1.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/1-2-copy-1.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="রাজস্থলীতে আগুনে দগ্ধ হয়ে প্রাণ গেল স্কুলছাত্রীর" /&gt;&lt;/p&gt;&lt;p&gt;রাঙামাটির রাজস্থলীতে শীত নিবারণের জন্য আগুন পোহাতে গিয়ে দগ্ধ হওয়া মনিষা তঞ্চঙ্গ্যা (৯) নামে এক স্কুলছাত্রীর মৃত্যু হয়েছে। আজ মঙ্গলবার (১৫ ডিসেম্বর) সকাল ৮টার দিকে চট্টগ্রাম মেডিকেল কলেজ হাসপাতালে চিকিৎসাধীন অবস্থায় তার মৃত্যু হয়। নিহত মনিষা তঞ্চঙ্গ্যা রাজস্থলী উপজেলার ১ নম্বর ঘিলাছড়ি ইউনিয়নের ঘিলামু&lt;/p&gt;</description>
       <source url="https://paharbarta.com/%e0%a6%b0%e0%a6%be%e0%a6%9c%e0%a6%b8%e0%a7%8d%e0%a6%a5%e0%a6%b2%e0%a7%80%e0%a6%a4%e0%a7%87-%e0%a6%86%e0%a6%97%e0%a7%81%e0%a6%a8%e0%a7%87-%e0%a6%a6%e0%a6%97%e0%a7%8d%e0%a6%a7-%e0%a6%b9%e0%a6%af/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>কাপ্তাইয়ে ৪৫ লাখ টাকার অবৈধ বিদেশি সিগারেট জব্দ</title>
       <link>https://paharbarta.com/%e0%a6%95%e0%a6%be%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a7%aa%e0%a7%ab-%e0%a6%b2%e0%a6%be%e0%a6%96-%e0%a6%9f%e0%a6%be%e0%a6%95%e0%a6%be%e0%a6%b0-%e0%a6%85/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%95%e0%a6%be%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a7%aa%e0%a7%ab-%e0%a6%b2%e0%a6%be%e0%a6%96-%e0%a6%9f%e0%a6%be%e0%a6%95%e0%a6%be%e0%a6%b0-%e0%a6%85/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>কাপ্তাইয়ে ৪৫ লাখ টাকার অবৈধ বিদেশি সিগারেট জব্দ</description>
+      <pubDate>Tue, 15 Dec 2026 09:15:22 +0000</pubDate>
+      <enclosure url="https://paharbarta.com/wp-content/uploads/339788.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://paharbarta.com/wp-content/uploads/339788.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/339788.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="কাপ্তাইয়ে ৪৫ লাখ টাকার অবৈধ বিদেশি সিগারেট জব্দ" /&gt;&lt;/p&gt;&lt;p&gt;রাঙামাটির কাপ্তাইয়ে অভিযান চালিয়ে ১৮ হাজার ৮৪০ প্যাকেট অবৈধ বিদেশি সিগারেট জব্দ করেছে কাপ্তাই ব্যাটালিয়ন (৪১ বিজিবি)। জব্দ করা সিগারেটের আনুমানিক বাজারমূল্য ৪৫ লাখ ৭১ হাজার ৪০০ টাকা। আজ মঙ্গলবার (১৫ ডিসেম্বর) ভোর ৫টা ১৫ মিনিটের দিকে গোয়েন্দা তথ্যের ভিত্তিতে কাপ্তাই উপজেলার বড়ইছড়ি-ঘাগড়া সড়কের বটতলী এ&lt;/p&gt;</description>
       <source url="https://paharbarta.com/%e0%a6%95%e0%a6%be%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a7%aa%e0%a7%ab-%e0%a6%b2%e0%a6%be%e0%a6%96-%e0%a6%9f%e0%a6%be%e0%a6%95%e0%a6%be%e0%a6%b0-%e0%a6%85/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>সরকার ধৈর্য সহকারে কেএনএফ ইস্যু মোকাবেলা করছে : পার্বত্যমন্ত্রী</title>
       <link>https://paharbarta.com/%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0-%e0%a6%a7%e0%a7%88%e0%a6%b0%e0%a7%8d%e0%a6%af-%e0%a6%b8%e0%a6%b9%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0-%e0%a6%a7%e0%a7%88%e0%a6%b0%e0%a7%8d%e0%a6%af-%e0%a6%b8%e0%a6%b9%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>সরকার ধৈর্য সহকারে কেএনএফ ইস্যু মোকাবেলা করছে : পার্বত্যমন্ত্রী</description>
+      <pubDate>Tue, 15 Dec 2026 09:09:37 +0000</pubDate>
+      <enclosure url="https://paharbarta.com/wp-content/uploads/Bandarban-Hill-Minister-Pic-15-Dec-2026-3.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://paharbarta.com/wp-content/uploads/Bandarban-Hill-Minister-Pic-15-Dec-2026-3.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/Bandarban-Hill-Minister-Pic-15-Dec-2026-3.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="সরকার ধৈর্য সহকারে কেএনএফ ইস্যু মোকাবেলা করছে : পার্বত্যমন্ত্রী" /&gt;&lt;/p&gt;&lt;p&gt;সরকার ধৈর্য সহকারে কেএনএফ ইস্যু মোকাবেলা করছে। সরকারের উচ্চ পর্যায় থেকে বিষয়টি তদারকি করা হচ্ছে। আজ মঙ্গলবার (১৫ ডিসেম্বর) সকাল ১১টায় বান্দরবান জেলা প্রশাসকের কার্যালয় প্রাঙ্গণে বিজয় মেলার উদ্বোধনী অনুষ্ঠানে যোগ দিয়ে গিয়ে পার্বত্যমন্ত্রী সা চিং প্রু জেরী একথা বলেন। এসময় পার্বত্যমন্ত্রী সাচিং প্রু জে&lt;/p&gt;</description>
       <source url="https://paharbarta.com/%e0%a6%b8%e0%a6%b0%e0%a6%95%e0%a6%be%e0%a6%b0-%e0%a6%a7%e0%a7%88%e0%a6%b0%e0%a7%8d%e0%a6%af-%e0%a6%b8%e0%a6%b9%e0%a6%95%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>বান্দরবান সীমান্তে কেএনএফের হামলায় বিজিবির ল্যান্স নায়েক গুলিবিদ্ধ</title>
       <link>https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8-%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87-%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8-%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87-%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>বান্দরবান সীমান্তে কেএনএফের হামলায় বিজিবির ল্যান্স নায়েক গুলিবিদ্ধ</description>
+      <pubDate>Tue, 15 Dec 2026 08:45:18 +0000</pubDate>
+      <enclosure url="https://paharbarta.com/wp-content/uploads/গোলাগুলি-1-1.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://paharbarta.com/wp-content/uploads/গোলাগুলি-1-1.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/গোলাগুলি-1-1.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="বান্দরবান সীমান্তে কেএনএফের হামলায় বিজিবির ল্যান্স নায়েক গুলিবিদ্ধ" /&gt;&lt;/p&gt;&lt;p&gt;বান্দরবানের রুমা উপজেলার সীমান্তবর্তী এলাকায় ফের কেএনএফ ও যৌথ বাহিনীর সাথে গোলাগুলির ঘটনা ঘটেছে। বিজিবির গণসংযোগ কর্মকর্তা শরীফুল ইসলাম ঘটনার সত্যতা নিশ্চিত করেন। স্থানীয় সূত্রে জানা যায়, গোলাগুলির ঘটনায় বর্ডার গার্ড বাংলাদেশের (বিজিবি) এক সদস্য গুলিবিদ্ধ হয়ে আহত হয়েছেন। আহত বিজিবি সদস্যের নাম ল্যান&lt;/p&gt;</description>
       <source url="https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8-%e0%a6%b8%e0%a7%80%e0%a6%ae%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a4%e0%a7%87-%e0%a6%95%e0%a7%87%e0%a6%8f%e0%a6%a8%e0%a6%8f/">পাহাড়বার্তা</source>
-    </item>
-    <item>
-      <title>লংগদু বাজারে ভয়াবহ অগ্নিকাণ্ড, পুড়ল অর্ধশতাধিক দোকান ও বসতঘর</title>
-      <link>https://paharbarta.com/%e0%a6%b2%e0%a6%82%e0%a6%97%e0%a6%a6%e0%a7%81-%e0%a6%ac%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%ad%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%ac%e0%a6%b9-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8/</link>
-      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b2%e0%a6%82%e0%a6%97%e0%a6%a6%e0%a7%81-%e0%a6%ac%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%ad%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%ac%e0%a6%b9-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>লংগদু বাজারে ভয়াবহ অগ্নিকাণ্ড, পুড়ল অর্ধশতাধিক দোকান ও বসতঘর</description>
-      <source url="https://paharbarta.com/%e0%a6%b2%e0%a6%82%e0%a6%97%e0%a6%a6%e0%a7%81-%e0%a6%ac%e0%a6%be%e0%a6%9c%e0%a6%be%e0%a6%b0%e0%a7%87-%e0%a6%ad%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%ac%e0%a6%b9-%e0%a6%85%e0%a6%97%e0%a7%8d%e0%a6%a8/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>মুক্তিযোদ্ধা ও শহীদ বুদ্ধিজীবীদের নির্ভুল তালিকা আজও হয়নি</title>
       <link>https://paharbarta.com/%e0%a6%ae%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%bf%e0%a6%af%e0%a7%8b%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be-%e0%a6%93-%e0%a6%b6%e0%a6%b9%e0%a7%80%e0%a6%a6-%e0%a6%ac%e0%a7%81%e0%a6%a6%e0%a7%8d/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%ae%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%bf%e0%a6%af%e0%a7%8b%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be-%e0%a6%93-%e0%a6%b6%e0%a6%b9%e0%a7%80%e0%a6%a6-%e0%a6%ac%e0%a7%81%e0%a6%a6%e0%a7%8d/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>মুক্তিযোদ্ধা ও শহীদ বুদ্ধিজীবীদের নির্ভুল তালিকা আজও হয়নি</description>
+      <pubDate>Mon, 14 Dec 2026 12:57:17 +0000</pubDate>
+      <enclosure url="https://paharbarta.com/wp-content/uploads/Pic-Bandarban-Bouddijibe-Divos-1-copy.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://paharbarta.com/wp-content/uploads/Pic-Bandarban-Bouddijibe-Divos-1-copy.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/Pic-Bandarban-Bouddijibe-Divos-1-copy.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="মুক্তিযোদ্ধা ও শহীদ বুদ্ধিজীবীদের নির্ভুল তালিকা আজও হয়নি" /&gt;&lt;/p&gt;&lt;p&gt;মুক্তিযোদ্ধা ও শহীদ বুদ্ধিজীবীদের নির্ভুল ও পূর্ণাঙ্গ তালিকা আজও প্রণয়ন করা সম্ভব হয়নি বলে আক্ষেপ প্রকাশ করেছেন রাঙামাটিতে শহীদ বুদ্ধিজীবী দিবসের আলোচনা সভায় বক্তারা। তাঁরা বলেন, দুঃখজনকভাবে মুক্তিযোদ্ধা ও বুদ্ধিজীবীদের তালিকায় রাজাকারদের নামও স্থান পেয়েছে। অন্যদিকে প্রকৃত মুক্তিযোদ্ধা ও শহীদ বুদ্ধি&lt;/p&gt;</description>
       <source url="https://paharbarta.com/%e0%a6%ae%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%bf%e0%a6%af%e0%a7%8b%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%be-%e0%a6%93-%e0%a6%b6%e0%a6%b9%e0%a7%80%e0%a6%a6-%e0%a6%ac%e0%a7%81%e0%a6%a6%e0%a7%8d/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>বান্দরবানে শহিদ বুদ্ধিজীবী দিবস পালিত</title>
       <link>https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%b6%e0%a6%b9%e0%a6%bf%e0%a6%a6-%e0%a6%ac%e0%a7%81%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%bf%e0%a6%9c-3/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%b6%e0%a6%b9%e0%a6%bf%e0%a6%a6-%e0%a6%ac%e0%a7%81%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%bf%e0%a6%9c-3/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>বান্দরবানে শহিদ বুদ্ধিজীবী দিবস পালিত</description>
+      <pubDate>Mon, 14 Dec 2026 12:52:27 +0000</pubDate>
+      <enclosure url="https://paharbarta.com/wp-content/uploads/Pic-Bandarban-Bouddijibe-Divos-1.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://paharbarta.com/wp-content/uploads/Pic-Bandarban-Bouddijibe-Divos-1.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/Pic-Bandarban-Bouddijibe-Divos-1.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="বান্দরবানে শহিদ বুদ্ধিজীবী দিবস পালিত" /&gt;&lt;/p&gt;&lt;p&gt;নানা আয়োজনে বান্দরবানে শহিদ বুদ্ধিজীবী দিবস উপলক্ষ্যে সকালে শহিদ বুদ্ধিজীবী স্মৃতিসৌধে ফুল দিয়ে শ্রদ্ধা নিবেদন করেন ও আলোচনা সভা অনুষ্ঠিত হয়েছে। আজ সোমবার (১৪ ডিসেম্বর) সকালে জেলা প্রশাসক সম্মেলন কক্ষে এ সভা অনুষ্ঠিত হয়। অনুষ্ঠানে সভাপতিত্ব করেন জেলা প্রশাসক নাজনীন সুলতানা। এসময় আলোচনা সভায় আরো উপস্&lt;/p&gt;</description>
       <source url="https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87-%e0%a6%b6%e0%a6%b9%e0%a6%bf%e0%a6%a6-%e0%a6%ac%e0%a7%81%e0%a6%a6%e0%a7%8d%e0%a6%a7%e0%a6%bf%e0%a6%9c-3/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>চন্দ্রঘোনায় চোরাই মালামালসহ গ্রেপ্তার ১</title>
       <link>https://paharbarta.com/%e0%a6%9a%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a7%8d%e0%a6%b0%e0%a6%98%e0%a7%8b%e0%a6%a8%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%9a%e0%a7%8b%e0%a6%b0%e0%a6%be%e0%a6%87-%e0%a6%ae%e0%a6%be%e0%a6%b2%e0%a6%be%e0%a6%ae/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%9a%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a7%8d%e0%a6%b0%e0%a6%98%e0%a7%8b%e0%a6%a8%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%9a%e0%a7%8b%e0%a6%b0%e0%a6%be%e0%a6%87-%e0%a6%ae%e0%a6%be%e0%a6%b2%e0%a6%be%e0%a6%ae/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>চন্দ্রঘোনায় চোরাই মালামালসহ গ্রেপ্তার ১</description>
+      <pubDate>Mon, 14 Dec 2026 12:49:30 +0000</pubDate>
+      <enclosure url="https://paharbarta.com/wp-content/uploads/338284.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://paharbarta.com/wp-content/uploads/338284.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/338284.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="চন্দ্রঘোনায় চোরাই মালামালসহ গ্রেপ্তার ১" /&gt;&lt;/p&gt;&lt;p&gt;রাঙামাটির কাপ্তাই উপজেলাধীন চন্দ্রঘোনা থানা পুলিশের অভিযানে চোরাই মালামালসহ মো. মোবারক হোসেন প্রকাশ জিকু (৩৬) নামে এক ব্যক্তিকে গ্রেপ্তার করা হয়েছে। তাঁর দেওয়া তথ্যের ভিত্তিতে বসতবাড়ি থেকে প্রায় ৪০ হাজার টাকা মূল্যের চোরাই মালামাল উদ্ধার করেছে পুলিশ। গত রবিবার (১৩ ডিসেম্বর) রাতে চন্দ্রঘোনা থানাধীন র&lt;/p&gt;</description>
       <source url="https://paharbarta.com/%e0%a6%9a%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a7%8d%e0%a6%b0%e0%a6%98%e0%a7%8b%e0%a6%a8%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%9a%e0%a7%8b%e0%a6%b0%e0%a6%be%e0%a6%87-%e0%a6%ae%e0%a6%be%e0%a6%b2%e0%a6%be%e0%a6%ae/">পাহাড়বার্তা</source>
+    </item>
+    <item>
+      <title>কোলাহল থেমে জল পাহাড়ে এখন ভুতুড়ে নীরবতা</title>
+      <link>https://paharbarta.com/%e0%a6%95%e0%a7%8b%e0%a6%b2%e0%a6%be%e0%a6%b9%e0%a6%b2-%e0%a6%a5%e0%a7%87%e0%a6%ae%e0%a7%87-%e0%a6%9c%e0%a6%b2-%e0%a6%aa%e0%a6%be%e0%a6%b9%e0%a6%be%e0%a6%a1%e0%a6%bc%e0%a7%87-%e0%a6%8f%e0%a6%96/</link>
+      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%95%e0%a7%8b%e0%a6%b2%e0%a6%be%e0%a6%b9%e0%a6%b2-%e0%a6%a5%e0%a7%87%e0%a6%ae%e0%a7%87-%e0%a6%9c%e0%a6%b2-%e0%a6%aa%e0%a6%be%e0%a6%b9%e0%a6%be%e0%a6%a1%e0%a6%bc%e0%a7%87-%e0%a6%8f%e0%a6%96/</guid>
+      <pubDate>Sun, 13 Dec 2026 11:17:37 +0000</pubDate>
+      <enclosure url="https://paharbarta.com/wp-content/uploads/IMG-20261209-WA0021.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://paharbarta.com/wp-content/uploads/IMG-20261209-WA0021.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/IMG-20261209-WA0021.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="কোলাহল থেমে জল পাহাড়ে এখন ভুতুড়ে নীরবতা" /&gt;&lt;/p&gt;&lt;p&gt;ঘাস আর লতাপাতার ভেতর দাঁড়িয়ে আছে মরিচাধরা এক নাগরদোলা। পাশের ঝুলন্ত সেতুর পাটাতন ক্ষয়ে নড়বড়ে। শ্যাওলা জমা পিচ্ছিল পথে পা ফেলতে হয় সাবধানে। দেখে বোঝার উপায় নেই, কয়েক বছর আগেও এখানে ছিল শিশুদের কোলাহল আর দর্শনার্থীর ভিড়। এ চিত্র খাগড়াছড়ির মাটিরাঙ্গা উপজেলা সদরের বিনোদনকেন্দ্র ‘জল পাহাড়’-এর&lt;/p&gt;</description>
+      <source url="https://paharbarta.com/%e0%a6%95%e0%a7%8b%e0%a6%b2%e0%a6%be%e0%a6%b9%e0%a6%b2-%e0%a6%a5%e0%a7%87%e0%a6%ae%e0%a7%87-%e0%a6%9c%e0%a6%b2-%e0%a6%aa%e0%a6%be%e0%a6%b9%e0%a6%be%e0%a6%a1%e0%a6%bc%e0%a7%87-%e0%a6%8f%e0%a6%96/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>রুমায় বার্ষিক উপহার হিসেবে শীতবস্ত্র পেল ৩২০ জন শিশু</title>
       <link>https://paharbarta.com/%e0%a6%b0%e0%a7%81%e0%a6%ae%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a6%bf%e0%a6%95-%e0%a6%89%e0%a6%aa%e0%a6%b9%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%bf%e0%a6%b8/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b0%e0%a7%81%e0%a6%ae%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a6%bf%e0%a6%95-%e0%a6%89%e0%a6%aa%e0%a6%b9%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%bf%e0%a6%b8/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>রুমায় বার্ষিক উপহার হিসেবে শীতবস্ত্র পেল ৩২০ জন শিশু</description>
+      <pubDate>Sun, 13 Dec 2026 11:12:50 +0000</pubDate>
+      <enclosure url="https://paharbarta.com/wp-content/uploads/1000753111.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://paharbarta.com/wp-content/uploads/1000753111.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/1000753111.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="রুমায় বার্ষিক উপহার হিসেবে শীতবস্ত্র পেল ৩২০ জন শিশু" /&gt;&lt;/p&gt;&lt;p&gt;প্রতিকূলতার সাথে লড়াই করে সামনে এগিয়ে গিয়ে বড় হতে হবে এবং অভ্যাসের মাধ্যমে নিজেকে শক্ত করে গড়ে তুলতে হবে। বান্দরবানের ৩৬ বীর রুমা জোন কমান্ডার লেফটেন্যান্ট কর্নেল মেহেদী হাসান প্রধান অতিথির বক্তব্যে পড়ুয়া শিশুদের উদ্দেশ্যে এসব কথা বলেন। আজ রোববার (১৩ ডিসেম্বর) পার্বত্য শিশু উন্নয়ন প্রকল্পের &lt;/p&gt;</description>
       <source url="https://paharbarta.com/%e0%a6%b0%e0%a7%81%e0%a6%ae%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%ac%e0%a6%be%e0%a6%b0%e0%a7%8d%e0%a6%b7%e0%a6%bf%e0%a6%95-%e0%a6%89%e0%a6%aa%e0%a6%b9%e0%a6%be%e0%a6%b0-%e0%a6%b9%e0%a6%bf%e0%a6%b8/">পাহাড়বার্তা</source>
     </item>
     <item>
       <title>কাপ্তাইয়ে ইয়াবার টাকা ভাগাভাগি নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২</title>
       <link>https://paharbarta.com/%e0%a6%95%e0%a6%be%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a6%b0-%e0%a6%9f%e0%a6%be%e0%a6%95%e0%a6%be/</link>
       <guid isPermaLink="true">https://paharbarta.com/%e0%a6%95%e0%a6%be%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a6%b0-%e0%a6%9f%e0%a6%be%e0%a6%95%e0%a6%be/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>কাপ্তাইয়ে ইয়াবার টাকা ভাগাভাগি নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২</description>
+      <pubDate>Sun, 13 Dec 2026 11:04:26 +0000</pubDate>
+      <enclosure url="https://paharbarta.com/wp-content/uploads/ইয়াবা-1.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://paharbarta.com/wp-content/uploads/ইয়াবা-1.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://paharbarta.com/wp-content/uploads/ইয়াবা-1.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="কাপ্তাইয়ে ইয়াবার টাকা ভাগাভাগি নিয়ে দুই পক্ষের সংঘর্ষ, আহত ২" /&gt;&lt;/p&gt;&lt;p&gt;রাঙামাটির কাপ্তাইয়ে ইয়াবা বিক্রির টাকা ভাগাভাগিকে কেন্দ্র করে দুই ব্যক্তির মধ্যে সংঘর্ষ ও ছুরিকাঘাতের ঘটনা ঘটেছে। এতে মো. লিমন (২৬) ও মো. কাশেম (২৫) নামে দুজন আহত হয়েছেন। গতকাল শনিবার (১২ ডিসেম্বর) রাত আনুমানিক ১০টার দিকে কাপ্তাই নতুন বাজারের রাজধানী ক্লাবের সামনে এ ঘটনা ঘটে বলে জানান কাপ্তাই থানার &lt;/p&gt;</description>
       <source url="https://paharbarta.com/%e0%a6%95%e0%a6%be%e0%a6%aa%e0%a7%8d%e0%a6%a4%e0%a6%be%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a7%87-%e0%a6%87%e0%a6%af%e0%a6%bc%e0%a6%be%e0%a6%ac%e0%a6%be%e0%a6%b0-%e0%a6%9f%e0%a6%be%e0%a6%95%e0%a6%be/">পাহাড়বার্তা</source>
-    </item>
-    <item>
-      <title>দ্রুত জিন্মিদের মুক্তি দিতে কেএনএফ এর প্রতি আহবান</title>
-      <link>https://paharbarta.com/%e0%a6%a6%e0%a7%8d%e0%a6%b0%e0%a7%81%e0%a6%a4-%e0%a6%9c%e0%a6%bf%e0%a6%a8%e0%a7%8d%e0%a6%ae%e0%a6%bf%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%a6/</link>
-      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%a6%e0%a7%8d%e0%a6%b0%e0%a7%81%e0%a6%a4-%e0%a6%9c%e0%a6%bf%e0%a6%a8%e0%a7%8d%e0%a6%ae%e0%a6%bf%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%a6/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>দ্রুত জিন্মিদের মুক্তি দিতে কেএনএফ এর প্রতি আহবান</description>
-      <source url="https://paharbarta.com/%e0%a6%a6%e0%a7%8d%e0%a6%b0%e0%a7%81%e0%a6%a4-%e0%a6%9c%e0%a6%bf%e0%a6%a8%e0%a7%8d%e0%a6%ae%e0%a6%bf%e0%a6%a6%e0%a7%87%e0%a6%b0-%e0%a6%ae%e0%a7%81%e0%a6%95%e0%a7%8d%e0%a6%a4%e0%a6%bf-%e0%a6%a6/">পাহাড়বার্তা</source>
-    </item>
-    <item>
-      <title>রাঙামাটিতে সিএইচটি প্রমিলা কাপ ফুটবলে চ্যাম্পিয়ন রাঙামাটি রিজিয়ন</title>
-      <link>https://paharbarta.com/%e0%a6%b0%e0%a6%be%e0%a6%99%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%9f%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%87%e0%a6%9a%e0%a6%9f%e0%a6%bf-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ae%e0%a6%bf/</link>
-      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%b0%e0%a6%be%e0%a6%99%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%9f%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%87%e0%a6%9a%e0%a6%9f%e0%a6%bf-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ae%e0%a6%bf/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>রাঙামাটিতে সিএইচটি প্রমিলা কাপ ফুটবলে চ্যাম্পিয়ন রাঙামাটি রিজিয়ন</description>
-      <source url="https://paharbarta.com/%e0%a6%b0%e0%a6%be%e0%a6%99%e0%a6%be%e0%a6%ae%e0%a6%be%e0%a6%9f%e0%a6%bf%e0%a6%a4%e0%a7%87-%e0%a6%b8%e0%a6%bf%e0%a6%8f%e0%a6%87%e0%a6%9a%e0%a6%9f%e0%a6%bf-%e0%a6%aa%e0%a7%8d%e0%a6%b0%e0%a6%ae%e0%a6%bf/">পাহাড়বার্তা</source>
-    </item>
-    <item>
-      <title>বান্দরবানের বনরুপায় জাহাঙ্গীরের নেতৃত্বে চলছে পাহাড় কাটা</title>
-      <link>https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a6%a8%e0%a6%b0%e0%a7%81%e0%a6%aa%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%9c%e0%a6%be%e0%a6%b9/</link>
-      <guid isPermaLink="true">https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a6%a8%e0%a6%b0%e0%a7%81%e0%a6%aa%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%9c%e0%a6%be%e0%a6%b9/</guid>
-      <pubDate>Tue, 15 Dec 2026 16:32:10 +0000</pubDate>
-      <description>বান্দরবানের বনরুপায় জাহাঙ্গীরের নেতৃত্বে চলছে পাহাড় কাটা</description>
-      <source url="https://paharbarta.com/%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%8d%e0%a6%a6%e0%a6%b0%e0%a6%ac%e0%a6%be%e0%a6%a8%e0%a7%87%e0%a6%b0-%e0%a6%ac%e0%a6%a8%e0%a6%b0%e0%a7%81%e0%a6%aa%e0%a6%be%e0%a6%af%e0%a6%bc-%e0%a6%9c%e0%a6%be%e0%a6%b9/">পাহাড়বার্তা</source>
     </item>
   </channel>
 </rss>
