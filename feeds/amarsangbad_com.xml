@@ -1,108 +1,110 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>ডেইলি আমার সংবাদ - আরএসএস ফিড</title>
     <link>https://www.amarsangbad.com/</link>
     <description>ডেইলি আমার সংবাদ এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Mon, 21 Dec 2026 12:44:58 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 21:32:23 +0000</lastBuildDate>
     <item>
-      <title>সাইবার হামলার ঝুঁকি: ব্যাংক ও সরকারি প্রতিষ্ঠানকে সতর্ক থাকার নির্দেশ</title>
-      <link>https://www.amarsangbad.com/economy/news/368697</link>
-      <guid isPermaLink="true">https://www.amarsangbad.com/economy/news/368697</guid>
-      <pubDate>Mon, 21 Dec 2026 18:37:33 +0600</pubDate>
-      <description>বিশ্বজুড়ে সাইবার হামলার প্রবণতা বাড়ায় দেশের ব্যাংকিং ও সরকারি প্রতিষ্ঠানের নিরাপত্তা জোরদারে সতর্কতামূলক নির্দেশনা দিয়েছে জাতীয় সাইবার নিরাপত্তা সংস্থা (এনসিএসএ)। একই সঙ্গে যাচাই না করে কোনো তথ্য বা সংবাদ প্রচার করে অযথা আতঙ্ক না ছড়ানোর আহ্বান জানানো হয়েছে।
+      <title>বিয়ে করলেন অভিনেত্রী আইশা খান, পাত্র কে</title>
+      <link>https://www.amarsangbad.com/entertainment/news/368714</link>
+      <guid isPermaLink="true">https://www.amarsangbad.com/entertainment/news/368714</guid>
+      <pubDate>Mon, 21 Dec 2026 22:17:23 +0600</pubDate>
+      <description>বিয়ে করেছেন ছোট পর্দার আলোচিত অভিনেত্রী আইশা খান। তাঁর স্বামী তরুণ লেখক ও ক্রিয়েটিভ ডিরেক্টর কিঙ্কর আহসান। বিয়ের খবরের পাশাপাশি স্বামীকে উদ্দেশ করে সামাজিক যোগাযোগমাধ্যমে দেওয়া আইশার একটি আবেগঘন পোস্টও দর্শকদের নজর কেড়েছে।
 
-সোমবার (২১ ডিসেম্বর) প্রকাশিত সংস্</description>
-      <source url="https://www.amarsangbad.com/economy/news/368697">ডেইলি আমার সংবাদ</source>
+সোমবার (২১ ডিসেম্বর) সন্ধ্যায় বিয়ের ছবি শেয়ার করে এক ফেসবুক পোস্টে আ</description>
+      <source url="https://www.amarsangbad.com/entertainment/news/368714">ডেইলি আমার সংবাদ</source>
     </item>
     <item>
-      <title>জিয়াউল আহসানের বিপুল পরিমাণ জমি-ফ্ল্যাট ও ব্যাংক হিসাব অবরুদ্ধ</title>
-      <link>https://www.amarsangbad.com/law-court/news/368696</link>
-      <guid isPermaLink="true">https://www.amarsangbad.com/law-court/news/368696</guid>
-      <pubDate>Mon, 21 Dec 2026 18:29:43 +0600</pubDate>
-      <description>সাবেক সেনা কর্মকর্তা বহিষ্কৃত মেজর জেনারেল জিয়াউল আহসান, তার স্ত্রী ও মেয়ের নামে থাকা বিপুল পরিমাণ স্থাবর-অস্থাবর সম্পদ ক্রোক এবং ব্যাংক হিসাব অবরুদ্ধ করার নির্দেশ দিয়েছেন আদালত। দুর্নীতি দমন কমিশনের (দুদক) আবেদনের পরিপ্রেক্ষিতে সোমবার (২১ ডিসেম্বর) ঢাকা মহানগর সিনিয়র স্পেশাল জজ মো. শাহজাহান কবির এ </description>
-      <source url="https://www.amarsangbad.com/law-court/news/368696">ডেইলি আমার সংবাদ</source>
+      <title>ঢাকার ১৮ রুটে মনোরেল চালুর উদ্যোগ, জুনে কমলাপুর পর্যন্ত চলবে মেট্রোরেল</title>
+      <link>https://www.amarsangbad.com/national/news/368713</link>
+      <guid isPermaLink="true">https://www.amarsangbad.com/national/news/368713</guid>
+      <pubDate>Mon, 21 Dec 2026 21:57:41 +0600</pubDate>
+      <description>রাজধানীর যেসব এলাকা এখনো গণপরিবহন সুবিধার আওতায় আসেনি, সেগুলোকে সরকারি নেটওয়ার্কের সঙ্গে যুক্ত করতে ঢাকার ১৮টি রুটে মনোরেল চালুর উদ্যোগ নিয়েছে সরকার। এ লক্ষ্যে প্রাথমিকভাবে ছয়টি রুট চিহ্নিত করা হয়েছে এবং এর মধ্যে তিনটি রুটকে অগ্রাধিকার দিয়ে প্রথম ধাপের কাজ শুরুর নির্দেশ দিয়েছেন প্রধানমন্ত্রী </description>
+      <source url="https://www.amarsangbad.com/national/news/368713">ডেইলি আমার সংবাদ</source>
     </item>
     <item>
-      <title>জাজান বন্দরে হুতিদের হামলায় ফিলিপিনো কর্মী নিহত, আহত ২</title>
-      <link>https://www.amarsangbad.com/international/news/368695</link>
-      <guid isPermaLink="true">https://www.amarsangbad.com/international/news/368695</guid>
-      <pubDate>Mon, 21 Dec 2026 18:29:22 +0600</pubDate>
-      <description>সৌদি আরবের দক্ষিণাঞ্চলীয় জাজান বন্দরের একটি জেটিতে হুতিদের হামলায় এক ফিলিপিনো প্রবাসী কর্মী নিহত হয়েছেন। এ ঘটনায় আহত হয়েছেন আরও দুজন। রোববার (২০ ডিসেম্বর) এ হামলা ঘটে বলে সোমবার (২১ ডিসেম্বর) সৌদি রাষ্ট্রীয় সংবাদমাধ্যম সৌদি প্রেস এজেন্সির (এসপিএ) বরাতে জানিয়েছে রয়টার্স।
+      <title>মঙ্গলবার যেসব এলাকায় ৯ ঘণ্টা বিদ্যুৎ থাকবে না</title>
+      <link>https://www.amarsangbad.com/bangladesh/news/368712</link>
+      <guid isPermaLink="true">https://www.amarsangbad.com/bangladesh/news/368712</guid>
+      <pubDate>Mon, 21 Dec 2026 21:46:23 +0600</pubDate>
+      <description>রক্ষণাবেক্ষণ কাজের কারণে মঙ্গলবার (২২ ডিসেম্বর) ঢাকা জেলার কেরানীগঞ্জ উপজেলার কলাতিয়ার কয়েকটি এলাকায় টানা ৯ ঘণ্টা বিদ্যুৎ সরবরাহ বন্ধ থাকবে। সোমবার (২১ ডিসেম্বর) এক বিজ্ঞপ্তিতে এ তথ্য জানিয়েছে ঢাকা পল্লী বিদ্যুৎ সমিতি-৪।
 
-সৌদি জ্বালানি মন্ত্র</description>
-      <source url="https://www.amarsangbad.com/international/news/368695">ডেইলি আমার সংবাদ</source>
+বিজ্ঞপ্তিতে জানানো হয়, কলাতিয়া জোনাল অফিসের আওতাধীন কলাতিয়া উপকেন্দ্রের</description>
+      <source url="https://www.amarsangbad.com/bangladesh/news/368712">ডেইলি আমার সংবাদ</source>
     </item>
     <item>
-      <title>রাজধানীর পাঁচ এলাকায় ককটেল-পেট্রোল বোমা বিস্ফোরণ ও দুই বাসে আগুন, আটক ১</title>
-      <link>https://www.amarsangbad.com/bangladesh/news/368694</link>
-      <guid isPermaLink="true">https://www.amarsangbad.com/bangladesh/news/368694</guid>
-      <pubDate>Mon, 21 Dec 2026 18:18:19 +0600</pubDate>
-      <description>রাজধানীর বিভিন্ন এলাকায় ককটেল ও পেট্রোল বোমা নিক্ষেপের পাশাপাশি দুটি বাসে আগুন দিয়েছে দুর্বৃত্তরা। এসব ঘটনায় এখন পর্যন্ত কোনো হতাহতের খবর পাওয়া যায়নি। তবে তেজগাঁওয়ে একটি বাসে আগুন দেওয়ার সময় এক যুবককে হাতেনাতে আটক করে পুলিশের কাছে সোপর্দ করেছেন স্থানীয়রা।
+      <title>দিল্লি ছেড়েছেন শেখ হাসিনা, সবাই প্রস্তুতি নিন</title>
+      <link>https://www.amarsangbad.com/social-media/news/368711</link>
+      <guid isPermaLink="true">https://www.amarsangbad.com/social-media/news/368711</guid>
+      <pubDate>Mon, 21 Dec 2026 21:35:27 +0600</pubDate>
+      <enclosure url="https://www.amarsangbad.com/media/imgAll/2026July/Elias-20261221162248.jpg" length="0" type="image/jpeg" />
+      <media:content url="https://www.amarsangbad.com/media/imgAll/2026July/Elias-20261221162248.jpg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://www.amarsangbad.com/media/imgAll/2026July/Elias-20261221162248.jpg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="দিল্লি ছেড়েছেন শেখ হাসিনা, সবাই প্রস্তুতি নিন" /&gt;&lt;/p&gt;&lt;p&gt;মৃত্যুদণ্ডপ্রাপ্ত আসামি ও ক্ষমতাচ্যুত প্রধানমন্ত্রী শেখ হাসিনা দিল্লি ছেড়ে সড়কপথে বাংলাদেশ সীমান্তের দিকে রওনা হয়েছেন বলে দাবি করেছেন প্রবাসী সাংবাদিক ইলিয়াস হোসাইন।
 
-রোববার (২০ ডিসেম্বর) সন্ধ্যা থেকে সোমবার (২</description>
-      <source url="https://www.amarsangbad.com/bangladesh/news/368694">ডেইলি আমার সংবাদ</source>
+সোমবার (২১ ডিসেম্বর) নিজের ইউটিউব চ্যানেলে প্রকাশিত এক ভিডিও বার্তায় তিনি এ কথা জানান এবং সরকার, গোয়েন্দা সংস্থা ও রাজনৈতিক দলগ&lt;/p&gt;</description>
+      <source url="https://www.amarsangbad.com/social-media/news/368711">ডেইলি আমার সংবাদ</source>
     </item>
     <item>
-      <title>গুইমারায় বিজিবি ও সীপকসের শীতবস্ত্র বিতরণ</title>
-      <link>https://www.amarsangbad.com/country/news/368693</link>
-      <guid isPermaLink="true">https://www.amarsangbad.com/country/news/368693</guid>
-      <pubDate>Mon, 21 Dec 2026 18:08:30 +0600</pubDate>
-      <description>খাগড়াছড়ির গুইমারায় শীতার্ত মানুষের মাঝে শীতবস্ত্র বিতরণ করেছে বর্ডার গার্ড বাংলাদেশ (বিজিবি) ও সীমান্ত পরিবার কল্যাণ সমিতি (সীপকস)।
-
-সোমবার (২১ ডিসেম্বর) দুপুরে গুইমারা বিজিবি সেক্টর সদর দপ্তর ও শহীদ মামুনুর রহমান বিজিবি হাসপাতালের উদ্যোগে স্থানীয় ১০০ জন অসহায় ও দুস্থ ব্যক্তির হাতে শীতবস্ত্র তু</description>
-      <source url="https://www.amarsangbad.com/country/news/368693">ডেইলি আমার সংবাদ</source>
+      <title>হাম উপসর্গে ২৪ ঘণ্টায় ৬ জনের মৃত্যু, নতুন আক্রান্ত ৯২৯</title>
+      <link>https://www.amarsangbad.com/national/news/368710</link>
+      <guid isPermaLink="true">https://www.amarsangbad.com/national/news/368710</guid>
+      <pubDate>Mon, 21 Dec 2026 21:23:45 +0600</pubDate>
+      <description>দেশে গত ২৪ ঘণ্টায় হাম উপসর্গে আরও ছয়জনের মৃত্যু হয়েছে; মারা যাওয়া সবাই ঢাকা বিভাগের বাসিন্দা। এ নিয়ে গত ১৫ মার্চ থেকে এ পর্যন্ত হাম ও এর উপসর্গে মোট মৃত্যু বেড়ে ১ হাজার ৪৮০ জনে দাঁড়াল, যার মধ্যে নিশ্চিত হামে ১০৭ জন ও উপসর্গ নিয়ে ১ হাজার ৩৭৩ জন মারা</description>
+      <source url="https://www.amarsangbad.com/national/news/368710">ডেইলি আমার সংবাদ</source>
     </item>
     <item>
-      <title>মধুপুরে বড়দিন ও থার্টি ফার্স্ট নাইট উপলক্ষে প্রস্তুতি সভা</title>
-      <link>https://www.amarsangbad.com/country/news/368692</link>
-      <guid isPermaLink="true">https://www.amarsangbad.com/country/news/368692</guid>
-      <pubDate>Mon, 21 Dec 2026 18:06:50 +0600</pubDate>
-      <description>টাঙ্গাইলের মধুপুরে বড়দিন ও থার্টি ফার্স্ট নাইট-২০২৬ শান্তিপূর্ণভাবে উদযাপন ও আইনশৃঙ্খলা স্বাভাবিক রাখতে প্রস্তুতিমূলক সভা করেছে উপজেলা প্রশাসন।
+      <title>পররাষ্ট্রনীতি সংক্রান্ত বক্তব্য দিতে লাগবে পূর্ব-পরামর্শ</title>
+      <link>https://www.amarsangbad.com/national/news/368709</link>
+      <guid isPermaLink="true">https://www.amarsangbad.com/national/news/368709</guid>
+      <pubDate>Mon, 21 Dec 2026 21:20:50 +0600</pubDate>
+      <description>প্রধানমন্ত্রী ও পররাষ্ট্রমন্ত্রী ছাড়া অন্য কেউ সাধারণভাবে পররাষ্ট্র মন্ত্রণালয়ের পূর্ব-পরামর্শ ছাড়া পররাষ্ট্রনীতি সংক্রান্ত বক্তব্য দিতে পারবেন না। ভিয়েনা কনভেনশন ১৯৬১-এর ৪১(২) অনুচ্ছেদ ও সরকারের কার্যপ্রণালি বিধিমালা অনুসরণে এ নির্দেশনা এসেছে।
 
-সোমবার (২১ ডিসেম্বর) বিকেল ৪টায় উপজেলা পরিষদের চতুর্থ তলার সম্মেলনকক্ষে এ সভা হয়।
-
-সভায় গির্জাগুলোর নিরাপত্তা, আইনশৃঙ্খলা নিয়ন্ত্রণ, নিরবচ্ছিন্ন বিদ্য</description>
-      <source url="https://www.amarsangbad.com/country/news/368692">ডেইলি আমার সংবাদ</source>
+সোমবার (২১ ডিসেম্বর) সচিবালয়ে প্রধানমন্ত্রী তারেক</description>
+      <source url="https://www.amarsangbad.com/national/news/368709">ডেইলি আমার সংবাদ</source>
     </item>
     <item>
-      <title>ব্রিগেডিয়ার জেনারেল (অব.) মোয়াজ্জেমের ৮ দিনের রিমান্ড</title>
-      <link>https://www.amarsangbad.com/national/news/368691</link>
-      <guid isPermaLink="true">https://www.amarsangbad.com/national/news/368691</guid>
-      <pubDate>Mon, 21 Dec 2026 18:05:30 +0600</pubDate>
-      <description>বিদেশি গোয়েন্দা সংস্থার সঙ্গে সম্পৃক্ততা এবং রাষ্ট্রবিরোধী ষড়যন্ত্রে জড়িত থাকার অভিযোগে করা মামলায় অবসরপ্রাপ্ত ব্রিগেডিয়ার জেনারেল ড. মোয়াজ্জেম হোসেনের আট দিনের রিমান্ড মঞ্জুর করেছেন আদালত। ঢাকার শাহবাগ থানায় সন্ত্রাসবিরোধী ও বিস্ফোরক দ্রব্য নিয়ন্ত্রণ আইনে করা মামলায় সোমবার (২১ ডিসেম্বর) এ আদেশ দেওয়</description>
-      <source url="https://www.amarsangbad.com/national/news/368691">ডেইলি আমার সংবাদ</source>
+      <title>হবিগঞ্জে প্রায় ২০০ রোগীকে বিনামূল্যে চক্ষু চিকিৎসা দিল মীর ফজলুল বারী ফাউন্ডেশন</title>
+      <link>https://www.amarsangbad.com/country/news/368708</link>
+      <guid isPermaLink="true">https://www.amarsangbad.com/country/news/368708</guid>
+      <pubDate>Mon, 21 Dec 2026 21:18:07 +0600</pubDate>
+      <description>হবিগঞ্জের মীরপুর এলাকায় প্রায় ২০০ রোগীকে বিনামূল্যে চক্ষু চিকিৎসাসেবা দিয়েছে মীর ফজলুল বারী ফাউন্ডেশন। এ কার্যক্রমে ৪০ জনের ছানি অপারেশন ও লেন্স সংযোজনের ব্যবস্থা করা হয়েছে এবং ১০০ জনকে চশমা দেওয়া হয়েছে।
+
+বিভিন্ন স্থান থেকে আসা চক্ষু বিশেষজ্ঞদের নিয়ে এ সেবা দেওয়া হয়। এতে নারী-পুরুষসহ নানা ব</description>
+      <source url="https://www.amarsangbad.com/country/news/368708">ডেইলি আমার সংবাদ</source>
     </item>
     <item>
-      <title>সোনারগাঁয়ে হত্যা মামলার আসামির বাসা থেকে বিদেশি পিস্তল ও গুলি উদ্ধার</title>
-      <link>https://www.amarsangbad.com/country/news/368690</link>
-      <guid isPermaLink="true">https://www.amarsangbad.com/country/news/368690</guid>
-      <pubDate>Mon, 21 Dec 2026 18:04:46 +0600</pubDate>
-      <description>নারায়ণগঞ্জের সোনারগাঁয়ে হত্যা মামলায় কারাগারে থাকা এক আসামির ভাড়া বাসা থেকে একটি সচল বিদেশি পিস্তল ও ছয় রাউন্ড গুলি উদ্ধার করেছে পুলিশ।
+      <title>ফুলছড়িতে কেএনএফের হামলার প্রতিবাদ ও ভারতের আধিপত্যবাদবিরোধী বিক্ষোভ</title>
+      <link>https://www.amarsangbad.com/country/news/368707</link>
+      <guid isPermaLink="true">https://www.amarsangbad.com/country/news/368707</guid>
+      <pubDate>Mon, 21 Dec 2026 21:16:29 +0600</pubDate>
+      <description>পার্বত্য চট্টগ্রামে কুকি-চিন ন্যাশনাল ফ্রন্টের (কেএনএফ) হামলায় সেনাবাহিনী ও বিজিবি সদস্য নিহত হওয়ার প্রতিবাদ এবং ভারতের আধিপত্যবাদের বিরুদ্ধে বিক্ষোভ মিছিল ও সমাবেশ করেছে সচেতন নাগরিক অধিকার ফোরাম, ফুলছড়ি।
 
-সোমবার (২১ ডিসেম্বর) দুপুরে উপজেলার কাঁচপুর ইউনিয়নের সেনপাড়া এলাকায় অভিযান চালিয়ে এসব উদ্ধার করা হয়।
-
-ওই আসামির নাম রমজান আলী বাবু; তিনি সেনপাড়ার আহমেদ </description>
-      <source url="https://www.amarsangbad.com/country/news/368690">ডেইলি আমার সংবাদ</source>
+সোমবার (২১ ডিসেম্বর) দুপুরে গাইবান্ধার ফুলছড়ি উপজেলার কালিরবাজারে উপজেলা পরিষদের সামনে এ </description>
+      <source url="https://www.amarsangbad.com/country/news/368707">ডেইলি আমার সংবাদ</source>
     </item>
     <item>
-      <title>স্বাধীনতা ও গণতন্ত্রের প্রশ্নে এক চুল ছাড় নয়: এমপি খোকন তালুকদার</title>
-      <link>https://www.amarsangbad.com/country/news/368689</link>
-      <guid isPermaLink="true">https://www.amarsangbad.com/country/news/368689</guid>
-      <pubDate>Mon, 21 Dec 2026 18:02:38 +0600</pubDate>
-      <description>স্বাধীনতা ও গণতন্ত্রের প্রশ্নে এক চুলও ছাড় দেওয়া হবে না বলে মন্তব্য করেছেন মাদারীপুর-৩ আসনের সংসদ সদস্য আনিসুর রহমান খোকন তালুকদার। সোমবার (২১ ডিসেম্বর) বিকেলে মাদারীপুর সদর উপজেলার মস্তফাপুর বাসস্ট্যান্ড এলাকায় লকডাউনের বিরুদ্ধে বিক্ষোভ মিছিল শেষে সংক্ষিপ্ত সমাবেশে প্রধান অতিথির বক্তব্যে তিনি এ </description>
-      <source url="https://www.amarsangbad.com/country/news/368689">ডেইলি আমার সংবাদ</source>
+      <title>আইপিএলের বদলি পুলে তাসকিন-হৃদয়সহ ১২ বাংলাদেশি ক্রিকেটার</title>
+      <link>https://www.amarsangbad.com/sports/news/368706</link>
+      <guid isPermaLink="true">https://www.amarsangbad.com/sports/news/368706</guid>
+      <pubDate>Mon, 21 Dec 2026 20:51:21 +0600</pubDate>
+      <description>আইপিএল ২০২৭-এর মিনি নিলাম শেষে টুর্নামেন্টের মাঝপথে বদলি খেলোয়াড় নেওয়ার জন্য ফ্র্যাঞ্চাইজিগুলোর কাছে &amp;lsquo;রেজিস্টার্ড অ্যাভেইলেবল প্লেয়ার্স পুল&amp;rsquo; (আরএপিপি) পাঠিয়েছে বিসিসিআই। সোমবার (২১ ডিসেম্বর) পাঠানো ১,১৮৮ ক্রিকেটারের এ তালিকায় জায়গা পেয়েছেন ১২ জন বাংলাদেশি।
+
+ক্রিকবাজের তথ্য অনুযায</description>
+      <source url="https://www.amarsangbad.com/sports/news/368706">ডেইলি আমার সংবাদ</source>
     </item>
     <item>
-      <title>পোরশায় সীমান্ত নিরাপত্তা জোরদারে বিজিবির জনসচেতনতামূলক সভা</title>
-      <link>https://www.amarsangbad.com/country/news/368688</link>
-      <guid isPermaLink="true">https://www.amarsangbad.com/country/news/368688</guid>
-      <pubDate>Mon, 21 Dec 2026 18:01:11 +0600</pubDate>
-      <description>সীমান্ত অপরাধ প্রতিরোধ ও সার্বিক নিরাপত্তা জোরদারে জনসচেতনতামূলক সভা করেছে নওগাঁ ব্যাটালিয়ন (১৬ বিজিবি)। সোমবার (২১ ডিসেম্বর) বিকেল সাড়ে ৪টায় নওগাঁর পোরশার বিজিবি নীতপুর ক্যাম্প প্রাঙ্গণে এ সভা অনুষ্ঠিত হয়।
+      <title>কেকেআরের নতুন অধিনায়ক বেন স্টোকস</title>
+      <link>https://www.amarsangbad.com/sports/news/368705</link>
+      <guid isPermaLink="true">https://www.amarsangbad.com/sports/news/368705</guid>
+      <pubDate>Mon, 21 Dec 2026 20:49:21 +0600</pubDate>
+      <enclosure url="https://www.amarsangbad.com/media/imgAll/2026July/download-20261221144906.jfif" length="0" type="image/jpeg" />
+      <media:content url="https://www.amarsangbad.com/media/imgAll/2026July/download-20261221144906.jfif" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://www.amarsangbad.com/media/imgAll/2026July/download-20261221144906.jfif" style="max-width:100%;height:auto;margin-bottom:10px;" alt="কেকেআরের নতুন অধিনায়ক বেন স্টোকস" /&gt;&lt;/p&gt;&lt;p&gt;আইপিএলের ফ্র্যাঞ্চাইজি কলকাতা নাইট রাইডার্সের (কেকেআর) অধিনায়ক হিসেবে দায়িত্ব পেয়েছেন ইংল্যান্ডের সাবেক অলরাউন্ডার বেন স্টোকস। মিনি নিলামে ১৪ কোটি রুপিতে তাঁকে দলে ভেড়ানোর পর এবার নেতৃত্বের ভারও তাঁর হাতে তুলে দিয়েছে দলটি।
 
-সভায় জানানো হয়, বর্তমান পরিস্থিতি বিবেচনায় টহল, গোয়েন্দা নজরদারি ও বিশেষ অভিযান বাড়</description>
-      <source url="https://www.amarsangbad.com/country/news/368688">ডেইলি আমার সংবাদ</source>
+আগের অধিনায়ক অজিঙ্কা রাহানের অবসরের পর থেকেই নতুন নেতৃত্বে খুঁজছিল কেক&lt;/p&gt;</description>
+      <source url="https://www.amarsangbad.com/sports/news/368705">ডেইলি আমার সংবাদ</source>
     </item>
   </channel>
 </rss>
