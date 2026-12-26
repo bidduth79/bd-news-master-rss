@@ -1,11 +1,21 @@
 <?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<rss xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Bangladesh Today - আরএসএস ফিড</title>
     <link>https://thebangladeshtoday.com</link>
     <description>Bangladesh Today এর সর্বশেষ খবর</description>
     <language>bn</language>
-    <lastBuildDate>Sat, 26 Dec 2026 16:06:23 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 20:41:36 +0000</lastBuildDate>
+    <item>
+      <title>‘Art in the Park’: Month-long Exhibition of Works by 16 Artists and Architects Begins in Gulshan</title>
+      <link>https://thebangladeshtoday.com/bangladesh/2026/12/26/40949</link>
+      <guid isPermaLink="true">https://thebangladeshtoday.com/bangladesh/2026/12/26/40949</guid>
+      <pubDate>Sat, 26 Dec 2026 20:26:16 +0000</pubDate>
+      <enclosure url="https://thebangladeshtoday.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-6.45.10-PM-1024x682.jpeg" length="0" type="image/jpeg" />
+      <media:content url="https://thebangladeshtoday.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-6.45.10-PM-1024x682.jpeg" medium="image" />
+      <description>&lt;p&gt;&lt;img src="https://thebangladeshtoday.com/wp-content/uploads/2026/12/WhatsApp-Image-2026-12-26-at-6.45.10-PM-1024x682.jpeg" style="max-width:100%;height:auto;margin-bottom:10px;" alt="‘Art in the Park’: Month-long Exhibition of Works by 16 Artists and Architects Begins in Gulshan" /&gt;&lt;/p&gt;&lt;p&gt;A special month-long exhibition titled ‘Art in the Park’ organised by jointly by the Gulshan Society and the Bengal Institute, commenced on Saturday afternoon at Justice Shahabuddin Ahmed Park in the capital’s Gulshan-2 area. Held in an open-air, public space, the exhibition features various artwork&lt;/p&gt;</description>
+      <source url="https://thebangladeshtoday.com/bangladesh/2026/12/26/40949">Bangladesh Today</source>
+    </item>
     <item>
       <title>Teachers won’t have to take to streets to realise legitimate their demands: Milon</title>
       <link>https://thebangladeshtoday.com/national/2026/12/26/40946</link>
@@ -77,14 +87,6 @@
       <pubDate>Sat, 26 Dec 2026 15:34:10 +0000</pubDate>
       <description>DAMASCUS: Syrian forces said on Friday they had arrested a former deputy defence minister under ousted president Bashar al-Assad, the latest such move as the new authorities pursue figures under the former ruler. Internal security forces arrested “former general Talal Mustafa Tlass” and his son Must</description>
       <source url="https://thebangladeshtoday.com/sports/2026/12/26/40922">Bangladesh Today</source>
-    </item>
-    <item>
-      <title>Illegal coal mine blast kills eight in India: reports</title>
-      <link>https://thebangladeshtoday.com/international/2026/12/26/40919</link>
-      <guid isPermaLink="true">https://thebangladeshtoday.com/international/2026/12/26/40919</guid>
-      <pubDate>Sat, 26 Dec 2026 15:32:24 +0000</pubDate>
-      <description>NEW DELHI: An explosion at an illegal coal mine in northeastern India killed at least eight workers, media reports said Saturday, the second mining disaster in the country in two weeks. The blast occurred Thursday at a so-called “rat-hole” mine in Meghalaya state’s East Jaintia district, where miner</description>
-      <source url="https://thebangladeshtoday.com/international/2026/12/26/40919">Bangladesh Today</source>
     </item>
   </channel>
 </rss>
